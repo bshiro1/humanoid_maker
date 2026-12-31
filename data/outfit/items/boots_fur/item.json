@@ -1,0 +1,33 @@
+{
+ "id": "boots_fur",
+ "label": "Tall fur boots",
+ "slot": "shoes",
+ "tags": [
+  "winter",
+  "eskimo",
+  "barbarian"
+ ],
+ "shaft": true,
+ "ref": "template",
+ "metres": 1.59149,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "heel": 0.0,
+ "colors": [
+  "#e0b885"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "teddy"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Umongus",
+ "title": "Fur Boots",
+ "url": "http://www.makehumancommunity.org/clothes/fur_boots.html",
+ "source": "mh-clothes-footwear-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

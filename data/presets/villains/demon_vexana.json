@@ -1,0 +1,24 @@
+{
+ "humanoid": 1,
+ "id": "demon_vexana",
+ "name": "Vexana",
+ "label": "Demon general",
+ "tags": [
+  "villains",
+  "villain",
+  "demon",
+  "horns",
+  "fantasy",
+  "warrior"
+ ],
+ "about": "Has never lost a battle, only patience.",
+ "seed": 12,
+ "facts": {
+  "fallback_look": "little_black_dress",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "demon"
+ }
+}

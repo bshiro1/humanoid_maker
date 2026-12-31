@@ -1,0 +1,38 @@
+{
+ "id": "flats_leopard",
+ "label": "Leopard flats",
+ "slot": "shoes",
+ "cut": "female",
+ "tags": [
+  "print"
+ ],
+ "ref": "template",
+ "metres": 0.75561,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "heel": 0.0,
+ "colors": [
+  "#543520",
+  "#b5854b",
+  "#930000"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "satin"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Flats",
+ "url": "http://www.makehumancommunity.org/clothes/flats.html",
+ "source": "mh-clothes-footwear-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2
+ ]
+}

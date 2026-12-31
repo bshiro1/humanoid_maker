@@ -1,0 +1,59 @@
+{
+ "metres": 0.40561,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "shoes_maryjane",
+ "slot": "shoes",
+ "heel": 0.022,
+ "gap": 0.001,
+ "label": "Mary Janes",
+ "tags": [
+  "mary janes",
+  "mary jane",
+  "everyday",
+  "vintage",
+  "elegant",
+  "1950s",
+  "strap"
+ ],
+ "cut": "female",
+ "sole": 0.006,
+ "colors": [
+  "#171616",
+  "#c9ad8c",
+  "#b9bcc2"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 1
+  },
+  {
+   "name": "silver",
+   "fabric": "silver",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

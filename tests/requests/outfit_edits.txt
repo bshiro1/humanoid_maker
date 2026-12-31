@@ -1,0 +1,26 @@
+# w a woman, m a man, k a knight, p a policeman | the wish | what is worn afterwards (see outfits.txt); nothing but the clothes may change
+w | put her in winter clothes | boots_winter
+w | dress her for a funeral | dress_shift suit_skirt
+w | give her elegant clothes | dress_keyhole dress_evening dress_lace_panel gown_navy
+w | she should wear something warm | boots_winter
+w | change into gym clothes | tshirt_cropped_sport halter_top leggings
+w | make her clothes dirty | +dirt
+w | make her clothes black | top.color=#0b0b0c
+w | dress her in traditional japanese clothes | kimono
+w | change her outfit to a wedding dress | gown_fluted
+w | make her clothes baggy | fit>0
+w | her clothes should be tighter | fit<0
+m | dress him for a wedding | suit_navy suit_slim
+m | dress him smartly | suit_navy suit_slim suit_double_breasted blazer
+m | put him in rags | trousers_harem +torn
+m | give him work clothes | belt_tools
+m | make him a firefighter | jacket_paramedic
+m | make him look rich | suit_navy suit_slim suit_double_breasted jacket_dinner
+m | make him look poor | +pilling
+m | baggy clothes | fit>0
+m | dress him like a pirate | shirt_boho
+m | he should be dressed for the beach | swim_shorts_blue swim_shorts_paisley
+m | make his outfit dirty and torn | +dirt +torn
+k | put him in casual clothes | -armor_plate
+k | make his armor dirty | armor_plate +dirt
+p | in civilian clothes | -belt_duty

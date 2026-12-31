@@ -1,0 +1,51 @@
+{
+ "id": "helmet_viking",
+ "label": "Horned viking helmet",
+ "slot": "head",
+ "tags": [
+  "viking",
+  "barbarian",
+  "costume"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.36528,
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#7f7f7e",
+  "#cdb992",
+  "#8a6c40"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "battered_steel",
+   "dye": 1,
+   "color": "#7f7f7e"
+  },
+  {
+   "name": "horn",
+   "fabric": "bone",
+   "dye": 2,
+   "color": "#cdb992"
+  },
+  {
+   "name": "trim",
+   "fabric": "brass",
+   "dye": 3,
+   "color": "#8a6c40"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "MGgames",
+ "title": "helmet_horn",
+ "url": "http://www.makehumancommunity.org/clothes/maciekg_horned_helmet.html",
+ "source": "mh-clothes-helmets-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

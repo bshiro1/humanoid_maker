@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "dwarf_borin",
+ "name": "Borin Copperpot",
+ "label": "Dwarf smith",
+ "tags": [
+  "fantasy",
+  "dwarf",
+  "craft",
+  "beard"
+ ],
+ "about": "Short temper, long beard, warm forge.",
+ "seed": 8,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "dwarf"
+ }
+}

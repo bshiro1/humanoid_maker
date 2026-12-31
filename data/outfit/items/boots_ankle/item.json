@@ -1,0 +1,55 @@
+{
+ "metres": 0.47448,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "boots_ankle",
+ "slot": "shoes",
+ "heel": 0.048,
+ "gap": 0.001,
+ "label": "Suede ankle boots",
+ "tags": [
+  "everyday",
+  "autumn",
+  "elegant"
+ ],
+ "cut": "female",
+ "sole": 0.006,
+ "colors": [
+  "#6a4a36",
+  "#c0a07c",
+  "#3a2a1e"
+ ],
+ "regions": [
+  {
+   "name": "suede",
+   "fabric": "suede",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 3
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

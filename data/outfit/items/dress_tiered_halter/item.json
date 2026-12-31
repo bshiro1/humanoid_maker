@@ -1,0 +1,57 @@
+{
+ "id": "dress_tiered_halter",
+ "label": "Tiered halter dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#5b1a66"
+  },
+  {
+   "name": "skirt",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#5b1a66"
+  }
+ ],
+ "gap": 0.0022,
+ "tags": [
+  "halter dress",
+  "tiered dress",
+  "ruffles",
+  "ruffled dress",
+  "frills",
+  "layered skirt",
+  "dance dress",
+  "latin",
+  "salsa",
+  "flamenco",
+  "party dress",
+  "summer",
+  "backless",
+  "knee-length"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 2.24945,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "Tiered halter dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 82186,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

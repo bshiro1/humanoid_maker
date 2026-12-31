@@ -1,0 +1,63 @@
+{
+ "metres": 0.99369,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "kabuto",
+ "label": "Samurai helmet (kabuto)",
+ "slot": "head",
+ "tags": [
+  "samurai",
+  "kabuto",
+  "helmet",
+  "japanese",
+  "japan",
+  "warrior",
+  "shogun",
+  "ronin",
+  "feudal",
+  "horns",
+  "crest",
+  "history",
+  "fantasy"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "hair": "hide",
+ "colors": [
+  "#1d1517",
+  "#891e21",
+  "#c29844"
+ ],
+ "regions": [
+  {
+   "name": "vinyl",
+   "fabric": "vinyl",
+   "dye": 1
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 3
+  },
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project",
+ "crisp": true
+}

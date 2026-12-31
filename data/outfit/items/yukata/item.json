@@ -1,0 +1,59 @@
+{
+ "id": "yukata",
+ "label": "Yukata",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#28364f"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "twill",
+   "color": "#b9ad97"
+  },
+  {
+   "name": "white",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#e9e6de"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "yukata",
+  "kimono",
+  "japanese",
+  "samurai",
+  "ronin",
+  "summer festival",
+  "onsen",
+  "traditional",
+  "japan"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 2.37957,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Yukata",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 74170,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

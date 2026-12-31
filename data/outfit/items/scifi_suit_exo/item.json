@@ -1,0 +1,73 @@
+{
+ "id": "scifi_suit_exo",
+ "label": "Exo suit",
+ "slot": "one_piece",
+ "ref": "male",
+ "metres": 1.85336,
+ "thickness": 0.002,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "cordura",
+   "color": "#3a3f45",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "cordura",
+   "color": "#1c1e21",
+   "dye": 2
+  },
+  {
+   "name": "plate",
+   "fabric": "plastic",
+   "color": "#c9ccc8",
+   "dye": 2
+  },
+  {
+   "name": "rail",
+   "fabric": "polished_metal",
+   "color": "#7e858b",
+   "dye": 0
+  },
+  {
+   "name": "light",
+   "fabric": "gloss_plastic",
+   "color": "#5fd0ff",
+   "dye": 3,
+   "glow": 4.0
+  },
+  {
+   "name": "flex",
+   "fabric": "rubber",
+   "color": "#17181a",
+   "dye": 0
+  }
+ ],
+ "colors": [
+  "#3a3f45",
+  "#1c1e21",
+  "#5fd0ff"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "sci-fi",
+  "space",
+  "exoskeleton",
+  "engineer",
+  "robot",
+  "mech",
+  "cyberpunk"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work",
+ "layer": 12
+}

@@ -1,0 +1,54 @@
+{
+ "id": "dress_shift",
+ "label": "Sheath dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#26303f"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "dress",
+  "sheath dress",
+  "shift dress",
+  "office dress",
+  "work dress",
+  "day dress",
+  "business",
+  "cocktail dress",
+  "knee-length dress",
+  "sleeveless",
+  "classic",
+  "elegant",
+  "tailored",
+  "smart",
+  "little black dress",
+  "simple dress",
+  "plain dress"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.14498,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "Sheath dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 47312,
+  "2": 19999,
+  "3": 4499,
+  "4": 1300
+ }
+}

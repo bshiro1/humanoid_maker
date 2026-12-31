@@ -1,0 +1,33 @@
+{
+ "id": "sneakers_slipon",
+ "label": "Slip-on sneakers",
+ "slot": "shoes",
+ "tags": [
+  "casual",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 0.5691,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "heel": 0.0,
+ "colors": [
+  "#0c0b0a",
+  "#e5e5e2"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "comfortable sneakers",
+ "url": "http://www.makehumancommunity.org/clothes/comfortable_sneakers.html",
+ "source": "mh-clothes-footwear-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

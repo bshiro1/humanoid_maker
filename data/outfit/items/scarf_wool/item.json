@@ -1,0 +1,45 @@
+{
+ "id": "scarf_wool",
+ "label": "Wool scarf",
+ "slot": "neckwear",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "chunky_knit",
+   "color": "#a3282c"
+  }
+ ],
+ "gap": 0.004,
+ "layer": 58,
+ "tags": [
+  "scarf",
+  "wool scarf",
+  "knitted",
+  "winter",
+  "warm",
+  "neck",
+  "christmas"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 0.95433,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0044,
+ "title": "Wool scarf",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 35936,
+  "2": 14000,
+  "3": 4500,
+  "4": 1299
+ }
+}

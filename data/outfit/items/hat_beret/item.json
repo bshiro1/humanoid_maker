@@ -1,0 +1,50 @@
+{
+ "metres": 0.63413,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_beret",
+ "label": "Beret",
+ "slot": "head",
+ "tags": [
+  "beret",
+  "french",
+  "painter",
+  "artist",
+  "poet",
+  "mime",
+  "revolutionary",
+  "retro",
+  "wool"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#7a1f2c",
+  "#1a1718"
+ ],
+ "regions": [
+  {
+   "name": "felt",
+   "fabric": "felt",
+   "dye": 1
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

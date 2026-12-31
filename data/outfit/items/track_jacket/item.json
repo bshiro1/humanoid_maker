@@ -1,0 +1,69 @@
+{
+ "id": "track_jacket",
+ "label": "Track jacket",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "stretch",
+   "color": "#27365a"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "rib_fine",
+   "color": "#27365a"
+  },
+  {
+   "name": "zip",
+   "dye": 0,
+   "fabric": "steel",
+   "color": "#a9adb2"
+  },
+  {
+   "name": "zip_tape",
+   "dye": 0,
+   "fabric": "canvas",
+   "color": "#22252a"
+  },
+  {
+   "name": "stripe",
+   "dye": 2,
+   "fabric": "jersey",
+   "color": "#e9e7e0"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "track jacket",
+  "tracksuit",
+  "sport",
+  "training",
+  "retro",
+  "gym",
+  "zip"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.35601,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0028,
+ "title": "Track jacket",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 72740,
+  "2": 20000,
+  "3": 4500,
+  "4": 1542
+ }
+}

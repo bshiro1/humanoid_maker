@@ -1,0 +1,58 @@
+{
+ "metres": 0.41503,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "crutch",
+ "label": "Forearm crutch",
+ "slot": "held",
+ "tags": [
+  "crutch",
+  "crutches",
+  "injured",
+  "patient",
+  "hospital",
+  "disabled",
+  "broken-leg",
+  "hurt",
+  "walking-aid",
+  "elbow"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "crutch",
+ "tip": 0.84,
+ "colors": [
+  "#b7bbc0",
+  "#2a2c2f"
+ ],
+ "regions": [
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 1
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

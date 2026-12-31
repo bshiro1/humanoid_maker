@@ -1,0 +1,103 @@
+{
+ "metres": 1.14138,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "tank_scuba",
+ "label": "Diving bottle with harness",
+ "slot": "back",
+ "tags": [
+  "scuba",
+  "diver",
+  "diving",
+  "oxygen",
+  "underwater",
+  "sea",
+  "ocean",
+  "regulator",
+  "harness",
+  "frogman"
+ ],
+ "stiff": [
+  "pack_gloss_plastic",
+  "pack_rubber",
+  "pack_steel",
+  "pack_cordura",
+  "pack_webbing"
+ ],
+ "moves": "cloth",
+ "gap": 0.002,
+ "thickness": 0.002,
+ "see_through": true,
+ "colors": [
+  "#d2a81f",
+  "#17191b"
+ ],
+ "regions": [
+  {
+   "name": "pack_gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 1
+  },
+  {
+   "name": "pack_rubber",
+   "fabric": "rubber",
+   "dye": 0
+  },
+  {
+   "name": "pack_steel",
+   "fabric": "steel",
+   "dye": 0
+  },
+  {
+   "name": "pack_cordura",
+   "fabric": "cordura",
+   "dye": 2
+  },
+  {
+   "name": "pack_webbing",
+   "fabric": "webbing",
+   "dye": 2
+  },
+  {
+   "name": "cordura",
+   "fabric": "cordura",
+   "dye": 2
+  },
+  {
+   "name": "webbing",
+   "fabric": "webbing",
+   "dye": 2
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 0
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 0
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 0
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

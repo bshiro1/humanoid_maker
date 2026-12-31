@@ -1,0 +1,35 @@
+{
+ "metres": 0.16369,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "necklace_beads",
+ "label": "Long wooden beads",
+ "slot": "necklace",
+ "tags": [
+  "boho",
+  "hippie",
+  "summer"
+ ],
+ "moves": "cloth",
+ "gap": 0.0003,
+ "see_through": true,
+ "colors": [
+  "#6d4526"
+ ],
+ "regions": [
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

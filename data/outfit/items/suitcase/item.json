@@ -1,0 +1,56 @@
+{
+ "metres": 1.20257,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "suitcase",
+ "label": "Old travelling suitcase",
+ "slot": "held",
+ "tags": [
+  "suitcase",
+  "luggage",
+  "trunk",
+  "travel",
+  "traveller",
+  "tourist",
+  "vintage",
+  "refugee",
+  "emigrant",
+  "salesman",
+  "holiday",
+  "valise"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "hang",
+ "tip": 0.425,
+ "colors": [
+  "#7e512e",
+  "#3f2415",
+  "#ac8744"
+ ],
+ "regions": [
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

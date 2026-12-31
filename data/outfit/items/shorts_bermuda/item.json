@@ -1,0 +1,61 @@
+{
+ "id": "shorts_bermuda",
+ "label": "Bermuda shorts",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#b9a27c"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "plastic",
+   "color": "#6b5a45"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#cbb894"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "bermuda shorts",
+  "bermudas",
+  "chino shorts",
+  "knee shorts",
+  "walking shorts",
+  "golf shorts",
+  "khaki shorts",
+  "summer",
+  "tourist",
+  "smart casual",
+  "shorts"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.10304,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Bermuda shorts",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 35882,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

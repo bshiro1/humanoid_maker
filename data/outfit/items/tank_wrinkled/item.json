@@ -1,0 +1,33 @@
+{
+ "id": "tank_wrinkled",
+ "label": "Creased tank top",
+ "slot": "top",
+ "cut": "male",
+ "tags": [
+  "worker",
+  "action",
+  "summer"
+ ],
+ "ref": "template",
+ "metres": 1.08214,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#d9d9d9"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "m_wifebeater_elv1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_male_athletic_tank1.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

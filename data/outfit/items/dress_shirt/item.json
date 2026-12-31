@@ -1,0 +1,57 @@
+{
+ "id": "dress_shirt",
+ "label": "Dress shirt",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#e9edf2"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "pearl",
+   "color": "#efeae0"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#e9e6df"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "shirt",
+  "formal",
+  "business",
+  "button up",
+  "white shirt",
+  "collar",
+  "long sleeve"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.36334,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0014,
+ "title": "Dress shirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 69116,
+  "2": 19999,
+  "3": 4500,
+  "4": 1300
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "shirt_black_casual",
+ "label": "Black casual shirt",
+ "slot": "top",
+ "cut": "male",
+ "tags": [
+  "everyday",
+  "evening"
+ ],
+ "ref": "template",
+ "metres": 1.50144,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#1f1f1f",
+  "#292929"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  },
+  {
+   "name": "hardware",
+   "fabric": "plastic",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "mens_shirt_untuck_elvbhp1f",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_male_shirt_untucked_bd1.html",
+ "source": "mh-clothes-longsleeve-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

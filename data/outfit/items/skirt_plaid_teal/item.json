@@ -1,0 +1,36 @@
+{
+ "id": "skirt_plaid_teal",
+ "label": "Pleated plaid skirt",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "preppy",
+  "punk"
+ ],
+ "ref": "template",
+ "metres": 1.22674,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#264b54",
+  "#5ec0d7"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "pleated_skirtelv1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_pleated_plaid_mini_skirt.html",
+ "source": "mh-clothes-skirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2
+ ]
+}

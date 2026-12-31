@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "fairy_lumi",
+ "name": "Lumi",
+ "label": "Meadow fairy",
+ "tags": [
+  "fantasy",
+  "fairy",
+  "magic",
+  "wings"
+ ],
+ "about": "Pays for honey with good weather.",
+ "seed": 2,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "upper_body"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "fairy"
+ }
+}

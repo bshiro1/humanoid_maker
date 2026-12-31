@@ -1,0 +1,37 @@
+{
+ "metres": 0.23752,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "bow_tie_silk",
+ "label": "Black silk bow tie",
+ "slot": "neckwear",
+ "tags": [
+  "formal",
+  "evening",
+  "tuxedo",
+  "wedding"
+ ],
+ "moves": "cloth",
+ "gap": 0.002,
+ "thickness": 0.002,
+ "colors": [
+  "#16171b"
+ ],
+ "regions": [
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

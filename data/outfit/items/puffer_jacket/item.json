@@ -1,0 +1,63 @@
+{
+ "id": "puffer_jacket",
+ "label": "Puffer jacket",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "nylon",
+   "color": "#23282f"
+  },
+  {
+   "name": "rib",
+   "fabric": "nylon",
+   "dye": 1,
+   "color": "#23282f"
+  },
+  {
+   "name": "zip",
+   "fabric": "steel",
+   "color": "#a9adb2",
+   "dye": 0
+  },
+  {
+   "name": "zip_tape",
+   "fabric": "canvas",
+   "color": "#22252a",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "puffer",
+  "down jacket",
+  "quilted",
+  "winter",
+  "padded",
+  "warm",
+  "streetwear"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.37336,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0024,
+ "title": "Puffer jacket",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 74436,
+  "2": 20000,
+  "3": 5306,
+  "4": 1299
+ }
+}

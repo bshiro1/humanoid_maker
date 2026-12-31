@@ -1,0 +1,209 @@
+# a 30 year old woman with ... | controls or words it must set (numbers within .2)
+horns | {"horns.style": "swept"}
+ram horns | {"horns.style": "ram"}
+big curved horns | {"horns.style": "swept", "horns.length": 0.4}
+small demon horns | {"horns.style": "short"}
+antlers | {"horns.style": "branches"}
+a unicorn horn | {"horns.style": "single"}
+goat horns | {"horns.style": "goat"}
+a tail | {"tail.style": "cat"}
+a cat tail | {"tail.style": "cat"}
+a devil tail | {"tail.style": "devil"}
+a fox tail | {"tail.style": "fox"}
+cat ears | {"animal_ears.style": "cat"}
+cat ears and a tail | {"tail.style": "cat", "animal_ears.style": "cat"}
+fox ears | {"animal_ears.style": "fox"}
+wolf ears | {"animal_ears.style": "wolf"}
+bunny ears | {"animal_ears.style": "rabbit"}
+elf ears | {"ears.pointed": 1.0}
+pointed ears | {"ears.pointed": 1.0}
+pointy ears | {"ears.pointed": 1.0}
+fangs | {"teeth.fangs": 0.55}
+vampire fangs | {"teeth.fangs": 0.55}
+sharp teeth | {"teeth.sharp": 0.8}
+tusks | {"teeth.tusks": 0.55}
+claws | {"nails.claws": 0.55}
+black claws | {"nails.claws": 0.55, "nails.claw_color": "#0b0b0c"}
+long sharp nails | {"nails": "long sharp"}
+gills | {"fantasy.gills": 0.55}
+scales | {"fantasy.skin": "scales", "fantasy.skin_area": "patches", "fantasy.skin_amount": 0.7}
+scales on her arms | {"fantasy.skin": "scales", "fantasy.skin_area": "limbs"}
+green scales | {"fantasy.skin": "scales", "fantasy.skin_area": "patches", "fantasy.skin_amount": 0.7, "fantasy.skin_color": "#2f7a3b"}
+fur | {"fantasy.skin": "fur", "fantasy.skin_area": "patches", "fantasy.skin_amount": 0.7}
+gills on her neck | {"fantasy.gills": 0.55}
+a forked tongue | {"tongue.forked": true}
+snake eyes | {"eyes": "snake eyes"}
+cat eyes | {"eyes": "cat eyes"}
+reptile eyes | {"eyes": "reptile eyes"}
+glowing eyes | {"eyes": "glowing eyes"}
+glowing blue eyes | {"eyes": "glowing blue eyes"}
+black eyes without whites | {"eyes.color": "black", "eyes.sclera": "black"}
+white eyes | {"eyes": "white eyes"}
+blind white eyes | {"eyes": "blind white eyes"}
+one blind eye | {"eyes.blind": 0.85, "eyes.special_side": "left"}
+a glass eye | {"eyes.artificial": "glass", "eyes.special_side": "left"}
+a robotic eye | {"eyes.artificial": "camera", "eyes.special_side": "left"}
+heterochromia | {"eyes.color": "blue", "eyes.right_color": "brown"}
+one blue eye and one green eye | {"eyes": "blue eyes", "right_eye": "green"}
+a prosthetic leg | {"cyber.legs": "left"}
+a prosthetic arm | {"cyber.arms": "left"}
+a metal arm | {"cyber.arms": "left"}
+two robot arms | {"cyber.arms": "both"}
+robotic legs | {"cyber.legs": "both"}
+a peg leg | {"cyber.legs": "left"}
+one arm | {"cyber.arms": "left"}
+glowing tattoos | {"fantasy.glow": "runes", "fantasy.glow_strength": 1.2}
+glowing veins | {"fantasy.glow": "veins", "fantasy.glow_strength": 1.2}
+glowing blue veins | {"fantasy.glow": "veins", "fantasy.glow_strength": 1.2, "fantasy.glow_color": "#3a8bff"}
+glowing runes on her skin | {"fantasy.glow": "runes", "fantasy.glow_strength": 1.2}
+circuit lines on her skin | {"fantasy.glow": "circuits", "fantasy.glow_strength": 0.45}
+cracks in the skin | {"fantasy.glow": "cracks", "fantasy.glow_strength": 0.45}
+stone skin | {"fantasy.skin": "stone"}
+metal skin | {"fantasy.skin": "metal"}
+bark skin | {"fantasy.skin": "bark"}
+blue skin | {"skin": "blue skin"}
+green skin | {"skin": "green skin"}
+purple skin | {"skin": "purple skin"}
+grey skin | {"skin": "grey skin"}
+red skin | {"skin": "red skin"}
+pale skin | {"skin": "pale skin"}
+deathly pale skin | {"skin": "deathly pale skin"}
+sunburnt skin | {"skin": "sunburnt skin"}
+tanned skin | {"skin": "tanned skin"}
+olive skin | {"skin": "olive skin"}
+ebony skin | {"skin": "ebony skin"}
+porcelain skin | {"skin": "porcelain skin"}
+vitiligo | {"marks.vitiligo": 0.6}
+albinism | {"skin.tone": "albino", "hair.color": "white", "brows.color": "white", "lashes.color": "white", "eyes.color": "ice_blue"}
+freckles | {"freckles.amount": 0.55}
+a lot of freckles | {"freckles.amount": 0.9}
+a mole on her cheek | {"marks.beauty": "left_cheek"}
+a beauty mark | {"marks.beauty": "left_cheek"}
+acne | {"marks.acne": 0.5}
+acne scars | {"marks.acne_scars": 0.55}
+a scar across the eye | {"scars": ["scar across the eye"]}
+a scar on her cheek | {"scars": ["scar on her cheek"]}
+burn scars on her face | {"scar.burn": 0.65}
+a big burn on the left side of the face | {"scar.burn": 0.81, "scars.side": "left"}
+stitches on the forehead | {"scar.forehead": 0.75, "scars.freshness": 0.7}
+a black eye | {"bruise.eye_left": 0.7}
+a bloody nose | {"blood.nose": 0.55}
+a split lip | {"bruise.lip": 0.6, "scar.lip": 0.5, "scars.freshness": 0.9}
+a bruised cheek | {"bruise.cheek": 0.55}
+a broken nose | {"nose.broken": 0.6, "nose.crooked": 0.4}
+wrinkles | {"wrinkles.amount": 0.55}
+deep wrinkles | {"wrinkles.amount": 0.85}
+crow's feet | {"wrinkles.crow": 0.5}
+dimples | {"cheeks.dimples": 0.55}
+a dimpled chin | {"chin.cleft": 0.7}
+a cleft chin | {"chin.cleft": 0.7}
+a double chin | {"chin.double": 0.7}
+a strong jaw | {"jaw.width": 0.6, "jaw.definition": 0.4}
+a weak chin | {"chin.projection": -0.55, "chin.height": -0.35}
+high cheekbones | {"cheekbones.height": 0.5, "cheekbones.prominence": 0.5}
+hollow cheeks | {"cheeks.hollow": 0.6, "cheeks.fullness": -0.4}
+chubby cheeks | {"cheeks.fullness": 0.6, "cheeks.apple": 0.3}
+rosy cheeks | {"skin.blush": 0.8}
+full lips | {"lips.fullness": 0.6}
+thin lips | {"lips.fullness": -0.6}
+a big nose | {"nose.size": 0.6}
+a hooked nose | {"nose.bridge_curve": 0.65, "nose.tip_height": -0.3, "nose.projection": 0.25}
+a button nose | {"nose.shape": "button"}
+a crooked nose | {"nose.shape": "crooked"}
+a wide nose | {"nose.width": 0.65}
+big ears | {"ears.size": 0.6}
+bushy eyebrows | {"brows.style": "bushy"}
+thin eyebrows | {"brows.thickness": -0.6}
+a unibrow | {"brows.style": "unibrow"}
+shaved eyebrows | {"brows.style": "none"}
+long eyelashes | {"lashes.length": 0.6}
+almond eyes | {"eyes": "almond eyes"}
+hooded eyes | {"eyes": "hooded eyes"}
+droopy eyes | {"eyes": "droopy eyes"}
+big eyes | {}
+small eyes | {}
+bloodshot eyes | {"eyes": "bloodshot eyes"}
+tired eyes | {"eyes": "tired eyes"}
+bags under the eyes | {"under_eyes.bags": 0.5, "marks.dark_circles": 0.3}
+monolids | {"eyes.shape": "monolid"}
+yellow teeth | {"teeth.yellowing": 0.6}
+crooked teeth | {"teeth.crooked": 0.7}
+a gap between her front teeth | {"teeth.gap": 0.6}
+gold teeth | {"teeth.metal": "all", "teeth.metal_kind": "gold"}
+a gold tooth | {"teeth.metal": "one", "teeth.metal_kind": "gold"}
+missing teeth | {"teeth.missing": 0.5}
+braces | {"teeth.braces": "both"}
+perfect white teeth | {"teeth.whiteness": 0.7}
+a nose ring | {"clothes": ["nose ring"]}
+a septum piercing | {"clothes": ["septum piercing"]}
+a lip piercing | {"clothes": ["lip piercing"]}
+an eyebrow piercing | {"clothes": ["eyebrow piercing"]}
+pierced ears | {"earrings.item": "earrings_studs"}
+many ear piercings | {"earrings.item": "earrings_punk"}
+a neck tattoo | {"tattoos": ["neck tattoo"]}
+sleeve tattoos | {"tattoos": ["sleeve tattoos"]}
+a dragon tattoo on her back | {"tattoos": ["dragon tattoo on her back"]}
+a face tattoo | {"tattoos": ["face tattoo"]}
+a skull tattoo on her hand | {"tattoos": ["skull tattoo on her hand"]}
+tribal tattoos | {"tattoos": ["tribal tattoos"]}
+a tattoo of a rose on the shoulder | {"tattoos": ["tattoo of a rose on the shoulder"]}
+long nails | {"nails": "long"}
+red nails | {"nails": "red"}
+black nail polish | {"nails": "black"}
+dirty fingernails | {"nails": "dirty"}
+a big belly | {"belly.size": 0.7}
+a beer belly | {"belly.size": 0.7}
+a six pack | {"belly.abs": 0.55}
+abs | {"belly.abs": 0.8, "body.definition": 0.35}
+broad shoulders | {"shoulders.width": 0.65}
+narrow shoulders | {"shoulders.width": -0.55}
+long legs | {"legs.length": 0.6}
+short legs | {"legs.length": -0.6}
+muscular arms | {"arms.upper_size": 0.5, "arms.biceps": 0.7, "arms.triceps": 0.4}
+thin arms | {"arms.upper_size": -0.55}
+big hands | {"hands.size": 0.6}
+large feet | {"feet.size": 0.6}
+wide hips | {"hips.width": 0.6}
+a slim waist | {"waist.width": -0.6}
+a long neck | {"neck.length": 0.6}
+a thick neck | {"neck.thickness": 0.6, "neck.trapezius": 0.3}
+a hunched back | {"back.hunch": 0.65, "pose.slouch": 0.4}
+veiny arms | {"marks.veins": 0.7}
+hairy arms | {"bodyhair.arms": 0.7}
+hairy chest | {"bodyhair.chest": 0.7}
+sweaty skin | {"skin": "sweaty skin"}
+wet skin | {"skin": "wet skin"}
+muddy face | {"marks.mud": 0.6}
+a dirty face | {"marks.dirt": 0.6}
+blood on her face | {"blood.splatter": 0.55}
+blood on her hands | {"blood.hands": 0.55}
+covered in blood | {"blood.splatter": 0.75, "blood.hands": 0.7, "outfit.blood": 0.6}
+covered in mud | {"marks.mud": 0.7, "outfit.mud": 0.8}
+soot on the face | {"marks.dirt": 0.7}
+warpaint | {"face_paint.design": "war_stripes"}
+red war paint on the cheeks | {"face_paint.design": "war_stripes", "face_paint.color": "#b3161f"}
+clown makeup | {"makeup.look": "clown"}
+skull makeup | {"makeup.look": "skull"}
+smoky eyes | {"makeup": "smoky eyes"}
+red lipstick | {"makeup": "red lipstick"}
+black lipstick | {"makeup": "black lipstick"}
+blue eyeshadow | {"makeup": "blue eyeshadow"}
+winged eyeliner | {"makeup": "winged eyeliner"}
+glitter | {"glitter.amount": 0.55}
+no makeup | {"makeup": "none"}
+running mascara | {"eyeliner.smudge": 0.9}
+tears | {"expression": "tears"}
+tears in her eyes | {"eyes.tears": 0.65, "eyes.wetness": 0.85, "eyes.redness": 0.25}
+an angry look | {"expression.mood": "angry"}
+a sad smile | {"expression": "sad, smile"}
+a wide grin | {"expression": "wide grin"}
+her tongue out | {"expression.tongueOut": 0.9, "expression.jawOpen": 0.25}
+closed eyes | {"eyes": "closed eyes"}
+a third eye | {}
+six fingers | {}
+goosebumps | {}
+big eyes | {"eyes.size": 0.6}
+a huge nose | {"nose.size": 0.87}
+hair tucked behind her ears | {"hair.tuck": "both"}
+a side braid | {"hair.style": "side_braid"}
+dark blond hair | {"hair.color": "dark_blond"}

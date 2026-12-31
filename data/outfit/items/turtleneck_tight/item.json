@@ -1,0 +1,43 @@
+{
+ "id": "turtleneck_tight",
+ "label": "Fitted turtleneck",
+ "slot": "top",
+ "ref": "female",
+ "metres": 1.2755,
+ "thickness": 0.0013,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_fine",
+   "color": "#2a2b30",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "rib_fine",
+   "color": "#2a2b30",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#2a2b30"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "turtleneck",
+  "long sleeves",
+  "winter",
+  "elegant",
+  "knit"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

@@ -1,0 +1,56 @@
+{
+ "metres": 1.51547,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "cape_fur",
+ "label": "Cape with fur collar",
+ "slot": "back",
+ "tags": [
+  "king",
+  "viking",
+  "winter",
+  "northern",
+  "fantasy"
+ ],
+ "moves": "cloth",
+ "gap": 0.004,
+ "thickness": 0.003,
+ "colors": [
+  "#2b2f3a",
+  "#3a2a20",
+  "#6f5a45"
+ ],
+ "regions": [
+  {
+   "name": "coat_wool",
+   "fabric": "coat_wool",
+   "dye": 1
+  },
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 2
+  },
+  {
+   "name": "fur_long",
+   "fabric": "fur_long",
+   "dye": 3
+  },
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

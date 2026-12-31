@@ -1,0 +1,22 @@
+{
+ "name": "Kind Grandmother",
+ "about": "Old age done well: age first, then small details. Tier 2.",
+ "params": {
+  "age": 78,
+  "sex": "female",
+  "height": 158,
+  "bmi": 27,
+  "hair": "white low bun",
+  "eyes": "grey",
+  "wrinkles.smile": 0.4,
+  "wrinkles.crow": 0.4,
+  "marks.age_spots": 0.4,
+  "glasses": "round",
+  "clothes": {
+   "cardigan": "burgundy",
+   "dress": "navy dress",
+   "shoes": "loafers"
+  },
+  "mood": "friendly"
+ }
+}

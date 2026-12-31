@@ -1,0 +1,35 @@
+{
+ "id": "helmet_horned_black",
+ "label": "Horned black helmet",
+ "slot": "head",
+ "tags": [
+  "fantasy",
+  "knight",
+  "villain"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 1.35593,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#222222"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "black_metal"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "culturalibre",
+ "title": "warrior_helmet_02",
+ "url": "http://www.makehumancommunity.org/clothes/culturalibre_warrior_helmet_02.html",
+ "source": "mh-clothes-helmets-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

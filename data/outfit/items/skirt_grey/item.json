@@ -1,0 +1,31 @@
+{
+ "id": "skirt_grey",
+ "label": "Grey business skirt",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "office"
+ ],
+ "ref": "template",
+ "metres": 1.07445,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#434843"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "coat_wool"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "female_elegantsuit01",
+ "url": "http://www.makehumancommunity.org/clothes/female_elegantsuit01.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+}

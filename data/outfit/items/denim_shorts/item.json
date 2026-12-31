@@ -1,0 +1,63 @@
+{
+ "id": "denim_shorts",
+ "label": "Denim shorts",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "denim",
+   "color": "#6f8aa3"
+  },
+  {
+   "name": "metal",
+   "fabric": "brass",
+   "color": "#8a6a3f",
+   "dye": 0
+  },
+  {
+   "name": "rivets",
+   "fabric": "copper",
+   "color": "#a8693f",
+   "dye": 0
+  },
+  {
+   "name": "label",
+   "fabric": "leather_worn",
+   "color": "#7a4a2a",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0018,
+ "thread": "#b5762f",
+ "tags": [
+  "shorts",
+  "denim",
+  "summer",
+  "casual",
+  "jean shorts",
+  "jorts"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 0.97867,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0026,
+ "title": "Denim shorts",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 31458,
+  "2": 20000,
+  "3": 4499,
+  "4": 1316
+ }
+}

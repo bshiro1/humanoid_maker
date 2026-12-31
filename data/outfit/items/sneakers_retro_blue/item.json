@@ -1,0 +1,35 @@
+{
+ "id": "sneakers_retro_blue",
+ "label": "Retro blue sneakers",
+ "slot": "shoes",
+ "tags": [
+  "casual",
+  "sport",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 0.69412,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "heel": 0.0,
+ "colors": [
+  "#1f3256",
+  "#bdb5c0",
+  "#2a2926"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "suede"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "shoes06",
+ "url": "http://www.makehumancommunity.org/clothes/shoes06.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

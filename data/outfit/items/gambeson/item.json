@@ -1,0 +1,78 @@
+{
+ "id": "gambeson",
+ "label": "Gambeson",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#b9a47e"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#b9a47e"
+  },
+  {
+   "name": "leather",
+   "dye": 2,
+   "fabric": "leather_worn",
+   "color": "#4a301d"
+  },
+  {
+   "name": "metal",
+   "dye": 0,
+   "fabric": "steel",
+   "color": "#9b9b96"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#7d6b4b"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "gambeson",
+  "aketon",
+  "padded jack",
+  "arming jacket",
+  "quilted armour",
+  "padded armour",
+  "medieval",
+  "soldier",
+  "archer",
+  "squire",
+  "man at arms",
+  "knight",
+  "guard",
+  "militia",
+  "jerkin",
+  "peasant soldier"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.54674,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0048,
+ "title": "Gambeson",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 57900,
+  "2": 20000,
+  "3": 4499,
+  "4": 1300
+ }
+}

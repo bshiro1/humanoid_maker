@@ -1,0 +1,52 @@
+{
+ "id": "hero_suit_classic",
+ "label": "Hero suit, classic",
+ "slot": "one_piece",
+ "ref": "male",
+ "metres": 1.77691,
+ "thickness": 0.0013,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch",
+   "color": "#164a5c",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "stretch",
+   "color": "#d99a2b",
+   "dye": 2
+  },
+  {
+   "name": "light",
+   "fabric": "stretch",
+   "color": "#ece6d8",
+   "dye": 3
+  }
+ ],
+ "colors": [
+  "#164a5c",
+  "#d99a2b",
+  "#ece6d8"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "superhero",
+  "comic",
+  "costume",
+  "action",
+  "tight"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work",
+ "layer": 12
+}

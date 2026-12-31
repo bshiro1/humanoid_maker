@@ -1,0 +1,51 @@
+{
+ "id": "sweater_crew",
+ "label": "Knitted sweater",
+ "slot": "mid",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "sweater_knit",
+   "color": "#7a6a55"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_knit",
+   "dye": 1,
+   "color": "#7a6a55"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "sweater",
+  "jumper",
+  "knit",
+  "wool",
+  "crew neck",
+  "winter",
+  "casual"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.31347,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0044,
+ "title": "Knitted sweater",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 50912,
+  "2": 19999,
+  "3": 4500,
+  "4": 1300
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "glasses_rimless",
+ "label": "Rimless glasses",
+ "slot": "eyewear",
+ "tags": [
+  "office",
+  "scientist"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.001,
+ "see_through": true,
+ "ref": "template",
+ "metres": 0.11821,
+ "maps": {
+  "alpha": "alpha.png",
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#0f1422",
+  "#dfe8ee"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "steel"
+  },
+  {
+   "name": "lens",
+   "fabric": "glass",
+   "color": "#dfe8ee",
+   "dye": 0
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "spamrakuen",
+ "title": "Sagerfrog's Glasses 04",
+ "url": "http://www.makehumancommunity.org/clothes/sagerfrogs_glasses_04.html",
+ "source": "mh-clothes-glasses-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

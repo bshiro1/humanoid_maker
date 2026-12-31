@@ -1,0 +1,38 @@
+{
+ "id": "dress_coral_ruffle",
+ "label": "Strapless ruffle sundress",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "summer",
+  "floral"
+ ],
+ "ref": "template",
+ "metres": 1.68006,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#e95f5a",
+  "#dac9af",
+  "#000000"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Bodice Dress with Lace Ruffle Skirt",
+ "url": "http://www.makehumancommunity.org/clothes/bodice_dress_with_lace_ruffle_skirt.html",
+ "source": "mh-clothes-dresses-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2
+ ],
+ "plain_when_dyed": true
+}

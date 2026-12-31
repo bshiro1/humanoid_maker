@@ -1,0 +1,32 @@
+{
+ "id": "tshirt_tucked",
+ "label": "Tucked T-shirt",
+ "slot": "top",
+ "tags": [
+  "casual",
+  "everyday"
+ ],
+ "tuck": true,
+ "ref": "template",
+ "metres": 1.10114,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#818181"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "T-shirt_basic_tucked",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_basic_tucked_t-shirt.html",
+ "source": "mh-clothes-shirts-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

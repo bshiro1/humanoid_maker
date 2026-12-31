@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "name": "Ilsabet",
+ "seed": 177217285,
+ "params": {
+  "identity.sex": 0.0,
+  "identity.age": 46.0,
+  "identity.european": 1.0,
+  "body.bmi": 28.5,
+  "body.muscle": -0.25,
+  "belly.size": 0.2,
+  "face.fullness": 0.2,
+  "hair.style": "low_bun",
+  "hair.color": "brown",
+  "hair.grey": -0.8,
+  "beard.grey": -0.5,
+  "outfit.look": "villager_her",
+  "hat.item": "none",
+  "expression.mood": "tired",
+  "bottom.color": "#4c5a36"
+ }
+}

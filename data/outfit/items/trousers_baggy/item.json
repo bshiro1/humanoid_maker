@@ -1,0 +1,33 @@
+{
+ "id": "trousers_baggy",
+ "label": "Baggy black trousers",
+ "slot": "bottom",
+ "cut": "male",
+ "tags": [
+  "street",
+  "hip_hop",
+  "goth"
+ ],
+ "ref": "template",
+ "metres": 1.40497,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#1d1d1d"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "twill"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Mindfront (Sweden)",
+ "title": "M_Trousers_02",
+ "url": "http://www.makehumancommunity.org/clothes/mindfront_male_trousers_2.html",
+ "source": "mh-clothes-pants-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

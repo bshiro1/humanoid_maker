@@ -1,0 +1,16 @@
+{
+ "name": "Village Blacksmith",
+ "about": "A role with a ready outfit, and a build. Tier 3.",
+ "params": {
+  "age": 45,
+  "sex": "male",
+  "build": "burly",
+  "arms": "big",
+  "hair": "bald",
+  "beard": "full ginger",
+  "outfit.look": "blacksmith",
+  "marks.sweat": 0.4,
+  "marks.dirt": 0.3,
+  "pose": "hammer"
+ }
+}

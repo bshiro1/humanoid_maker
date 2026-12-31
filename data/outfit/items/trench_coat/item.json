@@ -1,0 +1,56 @@
+{
+ "id": "trench_coat",
+ "label": "Trench coat",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#b8a27e"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "plastic",
+   "color": "#4a3828"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#8f7a58"
+  }
+ ],
+ "gap": 0.0035,
+ "tags": [
+  "trench coat",
+  "coat",
+  "detective",
+  "belted",
+  "raincoat",
+  "spy",
+  "classic"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.90928,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0032,
+ "title": "Trench coat",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 79816,
+  "2": 19999,
+  "3": 4500,
+  "4": 1300
+ }
+}

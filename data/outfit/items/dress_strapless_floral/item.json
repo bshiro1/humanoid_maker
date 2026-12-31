@@ -1,0 +1,39 @@
+{
+ "id": "dress_strapless_floral",
+ "label": "Strapless flower dress",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "summer",
+  "party"
+ ],
+ "ref": "template",
+ "metres": 1.49796,
+ "maps": {
+  "alpha": "alpha.png",
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#080702",
+  "#8e0e4e",
+  "#706c88"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Strapless Ruffle Top Dress",
+ "url": "http://www.makehumancommunity.org/clothes/strapless_ruffle_top_dress.html",
+ "source": "mh-clothes-dresses-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2,
+  3
+ ]
+}

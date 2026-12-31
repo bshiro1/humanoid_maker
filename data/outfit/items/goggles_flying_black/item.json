@@ -1,0 +1,73 @@
+{
+ "metres": 0.31381,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "alpha": "alpha.png",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "goggles_flying_black",
+ "label": "Flying goggles, black",
+ "slot": "eyewear",
+ "tags": [
+  "goggles",
+  "flying",
+  "aviator",
+  "aviation",
+  "pilot",
+  "steampunk",
+  "biplane",
+  "airship",
+  "mechanic",
+  "desert",
+  "wasteland",
+  "post",
+  "apocalyptic",
+  "rider",
+  "motorcycle",
+  "explorer",
+  "inventor",
+  "welder",
+  "brass",
+  "retro"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0002,
+ "see_through": true,
+ "push": false,
+ "hair": "tuck",
+ "colors": [
+  "#2b2d31",
+  "#1c1b1d",
+  "#23262b"
+ ],
+ "regions": [
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 2
+  },
+  {
+   "name": "black_metal",
+   "fabric": "black_metal",
+   "dye": 1
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project",
+ "crisp": true
+}

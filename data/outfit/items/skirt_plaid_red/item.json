@@ -1,0 +1,38 @@
+{
+ "id": "skirt_plaid_red",
+ "label": "Red plaid skirt",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "preppy",
+  "punk"
+ ],
+ "ref": "template",
+ "metres": 2.77046,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#e90202",
+  "#7e7373",
+  "#fdbaba"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "MTKnife",
+ "title": "Pleated_miniskirt",
+ "url": "http://www.makehumancommunity.org/clothes/mtknife_pleated_mini_skirt.html",
+ "source": "mh-clothes-skirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2,
+  3
+ ]
+}

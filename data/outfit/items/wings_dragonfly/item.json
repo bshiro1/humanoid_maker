@@ -1,0 +1,37 @@
+{
+ "id": "wings_dragonfly",
+ "label": "Dragonfly wings",
+ "slot": "back",
+ "tags": [
+  "fairy",
+  "fantasy"
+ ],
+ "moves": "rigid",
+ "bone": "spine_3",
+ "see_through": true,
+ "push": false,
+ "ref": "template",
+ "metres": 2.10633,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#382e2f",
+  "#ccb2bf",
+  "#9e408d"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "georgette"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Static Wings1 Dragonfly",
+ "url": "http://www.makehumancommunity.org/clothes/static_wings1_dragonfly.html",
+ "source": "mh-fantasy-parts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

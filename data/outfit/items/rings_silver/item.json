@@ -1,0 +1,36 @@
+{
+ "metres": 1.52772,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "rings_silver",
+ "label": "Silver rings on both hands",
+ "slot": "ring",
+ "tags": [
+  "rock",
+  "boho",
+  "punk"
+ ],
+ "gap": 5e-05,
+ "see_through": true,
+ "moves": "parts",
+ "colors": [
+  "#c8cbd0"
+ ],
+ "regions": [
+  {
+   "name": "silver",
+   "fabric": "silver",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

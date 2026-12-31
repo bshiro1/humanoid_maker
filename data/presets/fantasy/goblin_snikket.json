@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "goblin_snikket",
+ "name": "Snikket",
+ "label": "Goblin merchant",
+ "tags": [
+  "fantasy",
+  "goblin",
+  "small",
+  "merchant"
+ ],
+ "about": "Every price is final until you walk away.",
+ "seed": 5,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "goblin"
+ }
+}

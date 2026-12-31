@@ -1,0 +1,73 @@
+{
+ "id": "sari",
+ "label": "Sari",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#a3142a"
+  },
+  {
+   "name": "skirt",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#a3142a"
+  },
+  {
+   "name": "choli",
+   "dye": 3,
+   "fabric": "satin",
+   "color": "#c2912f"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "floral_jacquard",
+   "color": "#d9b04e"
+  }
+ ],
+ "gap": 0.0022,
+ "tags": [
+  "sari",
+  "saree",
+  "indian",
+  "bollywood",
+  "indian dress",
+  "south asian",
+  "bengali",
+  "tamil",
+  "sri lankan",
+  "bride",
+  "wedding",
+  "diwali",
+  "festive",
+  "silk sari",
+  "nivi",
+  "traditional",
+  "hindu"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 2.07547,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "Sari",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 63680,
+  "2": 19999,
+  "3": 4499,
+  "4": 1300
+ }
+}

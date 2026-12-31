@@ -1,0 +1,62 @@
+{
+ "id": "joggers",
+ "label": "Joggers",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "fleece",
+   "color": "#6f757c"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_knit",
+   "dye": 1,
+   "color": "#6f757c"
+  },
+  {
+   "name": "cord",
+   "fabric": "canvas",
+   "color": "#e4e1da",
+   "dye": 2
+  },
+  {
+   "name": "metal",
+   "fabric": "steel",
+   "color": "#b9bcc0",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "joggers",
+  "sweatpants",
+  "track pants",
+  "gym",
+  "casual",
+  "loungewear"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.46642,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0036,
+ "title": "Joggers",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 54792,
+  "2": 19999,
+  "3": 4499,
+  "4": 1507
+ }
+}

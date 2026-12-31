@@ -1,0 +1,60 @@
+{
+ "id": "dress_camisole",
+ "label": "Camisole dress with full skirt",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#5d4f86",
+   "pattern": "ditsy"
+  },
+  {
+   "name": "skirt",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#5d4f86"
+  }
+ ],
+ "gap": 0.0022,
+ "tags": [
+  "camisole dress",
+  "strappy dress",
+  "summer dress",
+  "sundress",
+  "floral dress",
+  "midi dress",
+  "full skirt",
+  "gathered skirt",
+  "thin straps",
+  "holiday",
+  "beach",
+  "picnic",
+  "everyday",
+  "casual",
+  "boho"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.84483,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "Camisole dress with full skirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 59648,
+  "2": 20000,
+  "3": 4500,
+  "4": 1299
+ }
+}

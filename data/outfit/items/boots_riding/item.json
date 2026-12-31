@@ -1,0 +1,51 @@
+{
+ "metres": 0.6945,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "boots_riding",
+ "slot": "shoes",
+ "heel": 0.018,
+ "gap": 0.001,
+ "label": "Riding boots",
+ "tags": [
+  "riding",
+  "historic",
+  "pirate",
+  "steampunk"
+ ],
+ "shaft": true,
+ "sole": 0.006,
+ "colors": [
+  "#17130f",
+  "#35271d",
+  "#3a2a1e"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,43 @@
+{
+ "metres": 0.73352,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "ring_solitaire",
+ "label": "Ring with a cut stone",
+ "slot": "ring",
+ "tags": [
+  "wedding",
+  "engagement",
+  "gem"
+ ],
+ "bone": "left_hand_ring_1",
+ "gap": 5e-05,
+ "see_through": true,
+ "moves": "rigid",
+ "colors": [
+  "#d8b265",
+  "#f7fbfd"
+ ],
+ "regions": [
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 1
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

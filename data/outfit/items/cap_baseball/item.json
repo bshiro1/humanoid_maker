@@ -1,0 +1,40 @@
+{
+ "metres": 0.57533,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "cap_baseball",
+ "label": "Baseball cap",
+ "slot": "head",
+ "tags": [
+  "casual",
+  "sport",
+  "summer",
+  "street"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#24314b",
+  "#24314b"
+ ],
+ "regions": [
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

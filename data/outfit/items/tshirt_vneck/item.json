@@ -1,0 +1,49 @@
+{
+ "id": "tshirt_vneck",
+ "label": "V-neck T-shirt",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "jersey",
+   "color": "#39424e"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "rib_fine",
+   "color": "#39424e"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "tee",
+  "v-neck",
+  "casual",
+  "cotton",
+  "short sleeve"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.1351,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "V-neck T-shirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 52192,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

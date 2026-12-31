@@ -1,0 +1,53 @@
+{
+ "metres": 0.88517,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_cowboy_black",
+ "label": "Black cowboy hat",
+ "slot": "head",
+ "tags": [
+  "cowboy",
+  "outlaw",
+  "gunslinger",
+  "western",
+  "country",
+  "sheriff"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#1f1d1d",
+  "#101010",
+  "#c9ccd0"
+ ],
+ "regions": [
+  {
+   "name": "felt",
+   "fabric": "felt",
+   "dye": 1
+  },
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 2
+  },
+  {
+   "name": "silver",
+   "fabric": "silver",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,115 @@
+{
+ "metres": 1.80156,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "armor_cuirass",
+ "label": "Breastplate with shoulders",
+ "slot": "armor",
+ "tags": [
+  "knight",
+  "medieval",
+  "fantasy",
+  "guard",
+  "soldier"
+ ],
+ "moves": "cloth",
+ "gap": 0.004,
+ "thickness": 0.0016,
+ "plates": true,
+ "colors": [
+  "#858990",
+  "#b59759",
+  "#3a2416"
+ ],
+ "ride": [
+  {
+   "spine_3": 0.8,
+   "spine_2": 0.2
+  },
+  {
+   "neck": 0.3,
+   "spine_3": 0.7
+  },
+  {
+   "spine_1": 0.7,
+   "hips": 0.3
+  },
+  {
+   "spine_1": 0.2,
+   "hips": 0.8
+  },
+  {
+   "hips": 1
+  },
+  {
+   "hips": 1
+  },
+  {
+   "left_leg*": 1
+  },
+  {
+   "left_shoulder": 0.62,
+   "left_arm": 0.38
+  },
+  {
+   "left_shoulder": 0.4,
+   "left_arm": 0.6
+  },
+  {
+   "left_shoulder": 0.18,
+   "left_arm": 0.82
+  },
+  {
+   "left_arm": 1
+  },
+  {
+   "right_leg*": 1
+  },
+  {
+   "right_shoulder": 0.62,
+   "right_arm": 0.38
+  },
+  {
+   "right_shoulder": 0.4,
+   "right_arm": 0.6
+  },
+  {
+   "right_shoulder": 0.18,
+   "right_arm": 0.82
+  },
+  {
+   "right_arm": 1
+  }
+ ],
+ "regions": [
+  {
+   "name": "polished_metal",
+   "fabric": "polished_metal",
+   "dye": 1
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 2
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project",
+ "crisp": true
+}

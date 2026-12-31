@@ -1,0 +1,48 @@
+{
+ "id": "socks_ankle",
+ "label": "Ankle socks",
+ "slot": "socks",
+ "ref": "template",
+ "metres": 0.51469,
+ "thickness": 0.0013,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_fine",
+   "color": "#ecebe7",
+   "dye": 1
+  },
+  {
+   "name": "cuff",
+   "fabric": "rib_fine",
+   "color": "#ecebe7",
+   "dye": 1
+  },
+  {
+   "name": "heel",
+   "fabric": "jersey",
+   "color": "#c9c8c5",
+   "dye": 2
+  }
+ ],
+ "colors": [
+  "#ecebe7",
+  "#c9c8c5"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "socks",
+  "ankle",
+  "short",
+  "sport"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

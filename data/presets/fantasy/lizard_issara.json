@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "lizard_issara",
+ "name": "Issara",
+ "label": "Lizardfolk shaman",
+ "tags": [
+  "fantasy",
+  "lizardfolk",
+  "reptile",
+  "scales",
+  "magic"
+ ],
+ "about": "Reads the weather in the mud.",
+ "seed": 5,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "lizardfolk"
+ }
+}

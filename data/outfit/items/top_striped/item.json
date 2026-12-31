@@ -1,0 +1,38 @@
+{
+ "id": "top_striped",
+ "label": "Striped cropped top",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "casual",
+  "french",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 1.43301,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#282828",
+  "#ececec"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "EWS",
+ "title": "Striped_Shirt",
+ "url": "http://www.makehumancommunity.org/clothes/ews_striped_shirt.html",
+ "source": "mh-clothes-longsleeve-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "overalls_denim",
+ "label": "Denim dungarees with T-shirt",
+ "slot": "one_piece",
+ "cut": "male",
+ "tags": [
+  "worker",
+  "farmer",
+  "mechanic",
+  "plumber"
+ ],
+ "ref": "template",
+ "metres": 1.9558,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#3f5673",
+  "#ffffff",
+  "#3f4a7b"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "denim"
+  },
+  {
+   "name": "shirt",
+   "fabric": "jersey",
+   "dye": 2
+  },
+  {
+   "name": "metal",
+   "fabric": "brass",
+   "dye": 0,
+   "repaint": true,
+   "color": "#b08d4f"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "male_worksuit01",
+ "url": "http://www.makehumancommunity.org/clothes/male_worksuit01.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "gives_way": {
+  "top": [
+   "shirt"
+  ]
+ }
+}

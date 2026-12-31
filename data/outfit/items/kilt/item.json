@@ -1,0 +1,66 @@
+{
+ "id": "kilt",
+ "label": "Kilt with sporran",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#8e1b20"
+  },
+  {
+   "name": "belt",
+   "dye": 2,
+   "fabric": "leather",
+   "color": "#231a15"
+  },
+  {
+   "name": "metal",
+   "dye": 0,
+   "fabric": "steel",
+   "color": "#b4b4ae"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#51141a"
+  }
+ ],
+ "gap": 0.0018,
+ "cut": "any",
+ "tags": [
+  "kilt",
+  "tartan",
+  "scottish",
+  "highlander",
+  "scotland",
+  "bagpiper",
+  "celtic",
+  "clan"
+ ],
+ "pattern": "tartan",
+ "layer": 31,
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.58383,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Kilt with sporran",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 81686,
+  "2": 19999,
+  "3": 4499,
+  "4": 1476
+ }
+}

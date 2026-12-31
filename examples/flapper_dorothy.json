@@ -1,0 +1,16 @@
+{
+ "name": "Flapper Dorothy",
+ "about": "The twenties: bob, dark lips, fringe dress. Tier 2.",
+ "params": {
+  "age": 26,
+  "sex": "female",
+  "outfit.look": "flapper",
+  "hair": "black french bob",
+  "lipstick": "dark red matte",
+  "eyeliner": "smudged",
+  "brows": "thin",
+  "skin": "fair",
+  "pose": "dance",
+  "mood": "flirty"
+ }
+}

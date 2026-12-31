@@ -1,0 +1,73 @@
+{
+ "id": "hanfu",
+ "label": "Hanfu",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 3,
+   "fabric": "georgette",
+   "color": "#eef0ea"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "floral_jacquard",
+   "color": "#4f7f86"
+  },
+  {
+   "name": "belt",
+   "dye": 2,
+   "fabric": "satin",
+   "color": "#b8d2cf"
+  },
+  {
+   "name": "skirt",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#8fb5b3"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "hanfu",
+  "chinese",
+  "chinese dress",
+  "wuxia",
+  "xianxia",
+  "han dynasty",
+  "tang",
+  "ming",
+  "imperial",
+  "traditional chinese",
+  "wide sleeves",
+  "ruqun",
+  "goddess",
+  "fairy",
+  "ancient china",
+  "historical"
+ ],
+ "cut": "any",
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 3.53989,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0016,
+ "title": "Hanfu",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 82736,
+  "2": 20000,
+  "3": 4303,
+  "4": 1150
+ }
+}

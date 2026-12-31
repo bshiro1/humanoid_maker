@@ -1,0 +1,35 @@
+{
+ "id": "necklace_pearl",
+ "label": "Pearl necklace",
+ "slot": "necklace",
+ "tags": [
+  "elegant",
+  "wedding",
+  "classic"
+ ],
+ "gap": 0.002,
+ "ref": "template",
+ "metres": 0.16998,
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#f2ebe2"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "pearl",
+   "color": "#f2ebe2",
+   "dye": 1
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Pearl Necklace",
+ "url": "http://www.makehumancommunity.org/clothes/pearl_necklace.html",
+ "source": "mh-clothes-jewelry-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

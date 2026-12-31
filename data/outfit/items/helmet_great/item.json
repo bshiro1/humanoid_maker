@@ -1,0 +1,53 @@
+{
+ "metres": 0.94475,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "helmet_great",
+ "label": "Great helm",
+ "slot": "head",
+ "tags": [
+  "knight",
+  "medieval",
+  "armour",
+  "crusader"
+ ],
+ "hair": "hide",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#80848a",
+  "#b69449"
+ ],
+ "regions": [
+  {
+   "name": "polished_metal",
+   "fabric": "polished_metal",
+   "dye": 1
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 2
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project",
+ "crisp": true
+}

@@ -1,0 +1,50 @@
+{
+ "id": "gloves_tactical",
+ "label": "Tactical gloves",
+ "slot": "gloves",
+ "ref": "template",
+ "metres": 0.52762,
+ "thickness": 0.0012,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "nubuck",
+   "color": "#24262a",
+   "dye": 1
+  },
+  {
+   "name": "cuff",
+   "fabric": "webbing",
+   "color": "#17181b",
+   "dye": 2
+  },
+  {
+   "name": "guard",
+   "fabric": "plastic",
+   "color": "#1a1b1e",
+   "dye": 0
+  }
+ ],
+ "colors": [
+  "#24262a",
+  "#17181b"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "gloves",
+  "military",
+  "police",
+  "shooter",
+  "soldier",
+  "knuckle guard"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

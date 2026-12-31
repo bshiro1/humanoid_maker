@@ -1,0 +1,41 @@
+{
+ "id": "shorts_retro",
+ "label": "Retro shorts with scarf belt",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "1950s",
+  "pin_up",
+  "summer"
+ ],
+ "ref": "template",
+ "metres": 1.092,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#22292d",
+  "#924c4b",
+  "#bba1a9"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "satin"
+  },
+  {
+   "name": "scarf",
+   "fabric": "gingham",
+   "dye": 2
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "retro_girlyshort1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_retro_girly_shorts1.html",
+ "source": "mh-clothes-shorts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

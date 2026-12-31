@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "foxfolk_fenwick",
+ "name": "Fenwick",
+ "label": "Foxfolk storyteller",
+ "tags": [
+  "fantasy",
+  "foxfolk",
+  "fox",
+  "beast",
+  "fur"
+ ],
+ "about": "Half of it is even true.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "foxfolk"
+ }
+}

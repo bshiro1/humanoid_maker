@@ -1,0 +1,39 @@
+{
+ "id": "shorts_denim_dark",
+ "label": "Dark denim shorts",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "summer",
+  "casual"
+ ],
+ "ref": "template",
+ "metres": 0.89578,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#434960",
+  "#a79a8d"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "denim"
+  },
+  {
+   "name": "hardware",
+   "fabric": "brass",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "ShortJeans",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_female_short_jeans.html",
+ "source": "mh-clothes-shorts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

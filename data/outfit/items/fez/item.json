@@ -1,0 +1,60 @@
+{
+ "metres": 0.4888,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "fez",
+ "label": "Fez with tassel",
+ "slot": "head",
+ "tags": [
+  "fez",
+  "tarboosh",
+  "ottoman",
+  "turkish",
+  "moroccan",
+  "egyptian",
+  "shriner",
+  "circus",
+  "monkey",
+  "ringmaster",
+  "hat",
+  "felt",
+  "tassel"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#8e1a22",
+  "#17161a",
+  "#c9a558"
+ ],
+ "regions": [
+  {
+   "name": "felt",
+   "fabric": "felt",
+   "dye": 1
+  },
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 2
+  },
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

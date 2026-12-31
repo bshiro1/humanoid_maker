@@ -1,0 +1,77 @@
+{
+ "id": "scifi_suit_pilot",
+ "label": "Star pilot suit",
+ "slot": "one_piece",
+ "ref": "male",
+ "metres": 1.79686,
+ "thickness": 0.002,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "twill",
+   "color": "#48525c",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "twill",
+   "color": "#2a2e33",
+   "dye": 2
+  },
+  {
+   "name": "panel",
+   "fabric": "ripstop",
+   "color": "#d8d3c6",
+   "dye": 2
+  },
+  {
+   "name": "orange",
+   "fabric": "nylon",
+   "color": "#d2632a",
+   "dye": 3
+  },
+  {
+   "name": "strap",
+   "fabric": "webbing",
+   "color": "#1f2226",
+   "dye": 0
+  },
+  {
+   "name": "light",
+   "fabric": "gloss_plastic",
+   "color": "#8fe9ff",
+   "dye": 0,
+   "glow": 3.0
+  },
+  {
+   "name": "pad",
+   "fabric": "rubber",
+   "color": "#23262a",
+   "dye": 0
+  }
+ ],
+ "colors": [
+  "#48525c",
+  "#2a2e33",
+  "#d2632a"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "sci-fi",
+  "space",
+  "pilot",
+  "astronaut",
+  "flight suit"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work",
+ "layer": 12
+}

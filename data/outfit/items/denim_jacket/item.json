@@ -1,0 +1,64 @@
+{
+ "id": "denim_jacket",
+ "label": "Denim jacket",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "denim",
+   "color": "#46617f"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "pearl",
+   "color": "#efeae0"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#e9e6df"
+  },
+  {
+   "name": "metal",
+   "dye": 0,
+   "fabric": "copper",
+   "color": "#a1744c"
+  }
+ ],
+ "gap": 0.0035,
+ "thread": "#c08a45",
+ "tags": [
+  "denim jacket",
+  "jean jacket",
+  "trucker jacket",
+  "casual",
+  "western",
+  "streetwear",
+  "jeans"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.32885,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0028,
+ "title": "Denim jacket",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 64648,
+  "2": 19999,
+  "3": 4500,
+  "4": 1300
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "jacket_women",
+ "label": "Women's fitted suit jacket",
+ "slot": "outer",
+ "cut": "female",
+ "tags": [
+  "business",
+  "office",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 1.43265,
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#2b2f3c"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch",
+   "color": "#2b2f3c",
+   "dye": 1
+  },
+  {
+   "name": "hardware",
+   "fabric": "plastic",
+   "dye": 0,
+   "color": "#1c1f29"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Fem_Suit2",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_female_suit_2.html",
+ "source": "mh-clothes-suits-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+}

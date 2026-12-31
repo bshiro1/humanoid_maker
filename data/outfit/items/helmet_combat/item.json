@@ -1,0 +1,70 @@
+{
+ "metres": 0.67519,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "helmet_combat",
+ "label": "Modern combat helmet",
+ "slot": "head",
+ "tags": [
+  "soldier",
+  "military",
+  "tactical"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#4c4f3c",
+  "#1d1f1e",
+  "#3a3c30"
+ ],
+ "regions": [
+  {
+   "name": "canvas",
+   "fabric": "canvas",
+   "dye": 1
+  },
+  {
+   "name": "neoprene",
+   "fabric": "neoprene",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 2
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 2
+  },
+  {
+   "name": "black_metal",
+   "fabric": "black_metal",
+   "dye": 2
+  },
+  {
+   "name": "webbing",
+   "fabric": "webbing",
+   "dye": 3
+  },
+  {
+   "name": "padded_leather",
+   "fabric": "padded_leather",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

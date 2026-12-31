@@ -1,0 +1,66 @@
+{
+ "id": "kimono",
+ "label": "Kimono",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "satin",
+   "color": "#f6efe4"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "floral_jacquard",
+   "color": "#c9a24a"
+  },
+  {
+   "name": "white",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#f4f1ea"
+  },
+  {
+   "name": "cord",
+   "dye": 3,
+   "fabric": "satin",
+   "color": "#2f5d4a"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "kimono",
+  "japanese",
+  "geisha",
+  "traditional",
+  "tea ceremony",
+  "obi",
+  "japan",
+  "festival"
+ ],
+ "pattern": "floral",
+ "cut": "female",
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 2.35344,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Kimono",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 75640,
+  "2": 19999,
+  "3": 4500,
+  "4": 1299
+ }
+}

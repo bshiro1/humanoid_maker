@@ -1,0 +1,33 @@
+{
+ "id": "dress_tube_knit",
+ "label": "Strapless knit dress",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "party",
+  "simple"
+ ],
+ "ref": "template",
+ "metres": 1.0695,
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#b9ada0"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_knit",
+   "color": "#b9ada0",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "Tube dress ",
+ "url": "http://www.makehumancommunity.org/clothes/tube_dress.html",
+ "source": "mh-clothes-dresses-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

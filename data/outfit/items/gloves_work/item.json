@@ -1,0 +1,49 @@
+{
+ "id": "gloves_work",
+ "label": "Work gloves",
+ "slot": "gloves",
+ "ref": "template",
+ "metres": 0.51997,
+ "thickness": 0.0017,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "suede",
+   "color": "#b98a4e",
+   "dye": 1
+  },
+  {
+   "name": "cuff",
+   "fabric": "canvas",
+   "color": "#4a5a6e",
+   "dye": 2
+  },
+  {
+   "name": "back",
+   "fabric": "canvas",
+   "color": "#4a5a6e",
+   "dye": 2
+  }
+ ],
+ "colors": [
+  "#b98a4e",
+  "#4a5a6e"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "gloves",
+  "worker",
+  "builder",
+  "garden",
+  "leather"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

@@ -1,0 +1,50 @@
+{
+ "id": "tshirt",
+ "label": "T-shirt",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "jersey",
+   "color": "#dcdad4"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_fine",
+   "dye": 1,
+   "color": "#dcdad4"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "tee",
+  "crew neck",
+  "casual",
+  "cotton",
+  "short sleeve",
+  "basic"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.22246,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "T-shirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 54496,
+  "2": 20000,
+  "3": 4500,
+  "4": 1299
+ }
+}

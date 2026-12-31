@@ -1,0 +1,73 @@
+{
+ "metres": 2.05648,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "quiver",
+ "label": "Quiver with arrows",
+ "slot": "back",
+ "tags": [
+  "archer",
+  "medieval",
+  "fantasy",
+  "hunter",
+  "elf"
+ ],
+ "stiff": [
+  "quiver_leather_worn",
+  "quiver_wood",
+  "quiver_feathers",
+  "quiver_gloss_plastic"
+ ],
+ "moves": "cloth",
+ "gap": 0.002,
+ "thickness": 0.002,
+ "see_through": true,
+ "colors": [
+  "#5a3820",
+  "#b08a58",
+  "#b8a59c"
+ ],
+ "regions": [
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  },
+  {
+   "name": "quiver_leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  },
+  {
+   "name": "quiver_wood",
+   "fabric": "wood",
+   "dye": 2
+  },
+  {
+   "name": "quiver_gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 3
+  },
+  {
+   "name": "quiver_feathers",
+   "fabric": "feathers",
+   "dye": 3
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

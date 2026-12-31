@@ -1,0 +1,33 @@
+{
+ "id": "scrubs_trousers",
+ "label": "Scrub trousers",
+ "slot": "bottom",
+ "tags": [
+  "surgeon",
+  "doctor",
+  "nurse",
+  "hospital"
+ ],
+ "ref": "template",
+ "metres": 1.12555,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#6094af"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "WojackOWL",
+ "title": "Scrub Pants",
+ "url": "http://www.makehumancommunity.org/clothes/scrub_pants.html",
+ "source": "mh-clothes-medical-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

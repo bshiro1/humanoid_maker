@@ -1,0 +1,85 @@
+{
+ "id": "dress_victorian",
+ "label": "Victorian dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#3b2436"
+  },
+  {
+   "name": "skirt",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#3b2436"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "velvet",
+   "color": "#1d1119"
+  },
+  {
+   "name": "lace",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#efe9dc"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "brass",
+   "color": "#a88a4c"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#2b1a28"
+  }
+ ],
+ "gap": 0.0022,
+ "tags": [
+  "victorian dress",
+  "victorian",
+  "edwardian",
+  "gothic",
+  "governess",
+  "19th century",
+  "period dress",
+  "historical dress",
+  "high collar",
+  "steampunk",
+  "haunted",
+  "lady",
+  "long sleeves",
+  "floor-length",
+  "mourning",
+  "widow",
+  "old-fashioned"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 2.847,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Victorian dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 89102,
+  "2": 20000,
+  "3": 4500,
+  "4": 1300
+ }
+}

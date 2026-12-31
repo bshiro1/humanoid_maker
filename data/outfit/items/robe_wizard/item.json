@@ -1,0 +1,94 @@
+{
+ "id": "robe_wizard",
+ "label": "Wizard robe",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "flannel",
+   "color": "#2b4379"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "satin",
+   "color": "#b8963f"
+  },
+  {
+   "name": "sash",
+   "dye": 2,
+   "fabric": "satin",
+   "color": "#b8963f"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "robe",
+  "wizard",
+  "mage",
+  "sorcerer",
+  "long robe",
+  "magic",
+  "fantasy",
+  "priest",
+  "wizard robe"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 2.80473,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Wizard robe",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 68180,
+  "2": 19999,
+  "3": 4379,
+  "4": 1229
+ },
+ "gives_way": {
+  "belt_leather": [
+   "sash"
+  ],
+  "belt_leather_black": [
+   "sash"
+  ],
+  "belt_studded": [
+   "sash"
+  ],
+  "belt_waist": [
+   "sash"
+  ],
+  "belt_western": [
+   "sash"
+  ],
+  "belt_canvas": [
+   "sash"
+  ],
+  "belt_tools": [
+   "sash"
+  ],
+  "belt_duty": [
+   "sash"
+  ],
+  "belt_gun": [
+   "sash"
+  ],
+  "corset_belt": [
+   "sash"
+  ],
+  "bag_waist": [
+   "sash"
+  ]
+ }
+}

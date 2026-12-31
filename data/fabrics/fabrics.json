@@ -1,0 +1,1442 @@
+{
+ "melange": {
+  "label": "Grey-flecked sweat cloth",
+  "kind": "cotton",
+  "size": 0.2734,
+  "color": "#b4b1aa",
+  "rough": 0.663,
+  "source": {
+   "title": "Jogging Melange",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/jogging_melange",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.00014
+ },
+ "poplin": {
+  "label": "Shirt poplin",
+  "kind": "cotton",
+  "size": 0.28591,
+  "color": "#b7d464",
+  "rough": 0.808,
+  "source": {
+   "title": "Stretch Poplin",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/stretch_poplin",
+   "changes": "resized, recompressed"
+  },
+  "relief": 6.4e-05
+ },
+ "linen": {
+  "label": "Linen",
+  "kind": "linen",
+  "size": 0.271,
+  "color": "#92acce",
+  "rough": 0.718,
+  "source": {
+   "title": "Rough Linen",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rough_linen",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000142
+ },
+ "denim": {
+  "label": "Denim",
+  "kind": "denim",
+  "size": 0.2711,
+  "color": "#4c6a87",
+  "rough": 0.789,
+  "source": {
+   "title": "Denim Fabric 04",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/denim_fabric_04",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000129
+ },
+ "denim_dark": {
+  "label": "Heavy denim",
+  "kind": "denim",
+  "size": 0.25408,
+  "color": "#1f242f",
+  "rough": 0.809,
+  "source": {
+   "title": "Denim Fabric 06",
+   "author": "Greg Zaal, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/denim_fabric_06",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000364
+ },
+ "twill": {
+  "label": "Smooth twill",
+  "kind": "cotton",
+  "size": 0.266,
+  "color": "#c5af99",
+  "rough": 0.665,
+  "source": {
+   "title": "Terlenka",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/terlenka",
+   "changes": "resized, recompressed"
+  },
+  "relief": 8.5e-05
+ },
+ "stretch": {
+  "label": "Stretch suiting",
+  "kind": "wool",
+  "size": 0.26448,
+  "color": "#f7ac2a",
+  "rough": 0.893,
+  "source": {
+   "title": "Bi Stretch",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/bi_stretch",
+   "changes": "resized, recompressed"
+  },
+  "relief": 4.4e-05
+ },
+ "herringbone": {
+  "label": "Herringbone wool",
+  "kind": "wool",
+  "size": 0.27289,
+  "color": "#7a7672",
+  "rough": 0.861,
+  "source": {
+   "title": "Poly Wool Herringbone",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/poly_wool_herringbone",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000185
+ },
+ "coat_wool": {
+  "label": "Coat wool",
+  "kind": "wool",
+  "size": 0.27365,
+  "color": "#ce6606",
+  "rough": 0.811,
+  "source": {
+   "title": "Caban",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/caban",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000232
+ },
+ "boucle": {
+  "label": "Boucle wool",
+  "kind": "wool",
+  "size": 0.35244,
+  "color": "#877d71",
+  "rough": 0.657,
+  "source": {
+   "title": "Wool Boucle",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wool_boucle",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000651
+ },
+ "corduroy": {
+  "label": "Corduroy",
+  "kind": "velvet",
+  "size": 0.26655,
+  "color": "#8d9481",
+  "rough": 0.737,
+  "source": {
+   "title": "Ribbed Corduroy",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/ribbed_corduroy",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000364
+ },
+ "velvet": {
+  "label": "Velvet",
+  "kind": "velvet",
+  "size": 0.27886,
+  "color": "#ae2e48",
+  "rough": 0.726,
+  "source": {
+   "title": "Velour Velvet",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/velour_velvet",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000329
+ },
+ "satin": {
+  "label": "Satin",
+  "kind": "satin",
+  "size": 0.26555,
+  "color": "#dbac76",
+  "rough": 0.496,
+  "source": {
+   "title": "Crepe Satin",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/crepe_satin",
+   "changes": "resized, recompressed"
+  },
+  "relief": 4e-05
+ },
+ "georgette": {
+  "label": "Crepe georgette",
+  "kind": "silk",
+  "size": 0.2634,
+  "color": "#86dec9",
+  "rough": 0.849,
+  "source": {
+   "title": "Crepe Georgette",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/crepe_georgette",
+   "changes": "resized, recompressed"
+  },
+  "relief": 3.1e-05
+ },
+ "fleece": {
+  "label": "Polar fleece",
+  "kind": "fleece",
+  "size": 0.27239,
+  "color": "#d1ad85",
+  "rough": 0.729,
+  "source": {
+   "title": "Polar Fleece",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/polar_fleece",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.00033
+ },
+ "teddy": {
+  "label": "Teddy fur",
+  "kind": "fleece",
+  "size": 0.33335,
+  "color": "#e9d3bc",
+  "rough": 0.702,
+  "source": {
+   "title": "Curly Teddy Natural",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/curly_teddy_natural",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.001357
+ },
+ "terry": {
+  "label": "Terry towel",
+  "kind": "fleece",
+  "size": 0.36513,
+  "color": "#074997",
+  "rough": 0.687,
+  "source": {
+   "title": "Terry Cloth",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/terry_cloth",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000514
+ },
+ "waffle": {
+  "label": "Waffle pique",
+  "kind": "cotton",
+  "size": 0.27879,
+  "color": "#e19c07",
+  "rough": 0.696,
+  "source": {
+   "title": "Waffle Pique Cotton",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/waffle_pique_cotton",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.00083
+ },
+ "suede": {
+  "label": "Suede",
+  "kind": "suede",
+  "size": 0.28206,
+  "color": "#155f6c",
+  "rough": 0.714,
+  "source": {
+   "title": "Scuba Suede",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/scuba_suede",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000126
+ },
+ "burlap": {
+  "label": "Burlap",
+  "kind": "linen",
+  "size": 0.26798,
+  "color": "#907b5c",
+  "rough": 0.584,
+  "source": {
+   "title": "Hessian 230",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hessian_230",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000474
+ },
+ "gingham": {
+  "label": "Woven gingham",
+  "kind": "cotton",
+  "size": 0.29023,
+  "color": "#939f96",
+  "rough": 0.647,
+  "source": {
+   "title": "Gingham Check",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/gingham_check",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000287
+ },
+ "floral_jacquard": {
+  "label": "Floral jacquard",
+  "kind": "satin",
+  "size": 0.31827,
+  "color": "#444348",
+  "rough": 0.716,
+  "source": {
+   "title": "Floral Jacquard",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/floral_jacquard",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000502
+ },
+ "quatrefoil": {
+  "label": "Quatrefoil jacquard",
+  "kind": "satin",
+  "size": 0.28196,
+  "color": "#930420",
+  "rough": 0.716,
+  "source": {
+   "title": "Quatrefoil Jacquard Fabric",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/quatrefoil_jacquard_fabric",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000258
+ },
+ "chainmail": {
+  "label": "Chainmail",
+  "kind": "metal",
+  "size": 0.12,
+  "color": "#636567",
+  "rough": 0.277,
+  "source": {
+   "title": "Chainmail004",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Chainmail004",
+   "changes": "resized, recompressed"
+  },
+  "metal": 0.994,
+  "relief": 0.000409
+ },
+ "carbon": {
+  "label": "Carbon fibre",
+  "kind": "coated",
+  "size": 0.04,
+  "color": "#302f32",
+  "rough": 0.234,
+  "source": {
+   "title": "Fabric004",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Fabric004",
+   "changes": "resized, recompressed"
+  },
+  "metal": 1.0,
+  "relief": 0.000224
+ },
+ "quilted_fur": {
+  "label": "Quilted fur",
+  "kind": "fleece",
+  "size": 0.6,
+  "color": "#f4f4f3",
+  "rough": 0.533,
+  "source": {
+   "title": "Fabric048",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Fabric048",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.00614
+ },
+ "chunky_knit": {
+  "label": "Chunky knit",
+  "kind": "knit",
+  "size": 0.22,
+  "color": "#d69462",
+  "rough": 0.584,
+  "source": {
+   "title": "Fabric068",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Fabric068",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000601
+ },
+ "felt": {
+  "label": "Felt",
+  "kind": "wool",
+  "size": 0.125,
+  "color": "#bbbbbb",
+  "rough": 0.86,
+  "relief": 0.000189,
+  "source": {
+   "title": "Felt",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "madras": {
+  "label": "Madras check",
+  "kind": "cotton",
+  "size": 0.3,
+  "color": "#b5959b",
+  "rough": 0.654,
+  "source": {
+   "title": "Fabric080",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Fabric080",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000382
+ },
+ "rib_knit": {
+  "label": "Ribbed knit",
+  "kind": "knit",
+  "size": 0.0576,
+  "color": "#a05237",
+  "rough": 0.85,
+  "relief": 0.002585,
+  "source": {
+   "title": "Ribbed knit",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "leather_croc": {
+  "label": "Crocodile leather",
+  "kind": "leather",
+  "size": 0.3,
+  "color": "#3a3736",
+  "rough": 0.292,
+  "source": {
+   "title": "Leather008",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Leather008",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.007102
+ },
+ "leather_worn": {
+  "label": "Worn leather",
+  "kind": "leather",
+  "size": 0.35,
+  "color": "#744a38",
+  "rough": 0.78,
+  "source": {
+   "title": "Leather033C",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Leather033C",
+   "changes": "resized, recompressed, crackle calmed, made matt"
+  },
+  "relief": 0.000117
+ },
+ "leather": {
+  "label": "Smooth leather",
+  "kind": "leather",
+  "size": 0.25,
+  "color": "#271c1a",
+  "rough": 0.424,
+  "source": {
+   "title": "Leather034D",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Leather034D",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000161
+ },
+ "leather_grain": {
+  "label": "Grained leather",
+  "kind": "leather",
+  "size": 0.2,
+  "color": "#643829",
+  "rough": 0.397,
+  "source": {
+   "title": "Leather037",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Leather037",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.00012
+ },
+ "nubuck": {
+  "label": "Nubuck",
+  "kind": "suede",
+  "size": 0.25,
+  "color": "#fcc478",
+  "rough": 0.593,
+  "source": {
+   "title": "Leather039",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Leather039",
+   "changes": "resized, recompressed"
+  },
+  "relief": 9.2e-05
+ },
+ "steel": {
+  "label": "Brushed steel",
+  "kind": "metal",
+  "size": 0.3,
+  "color": "#929598",
+  "rough": 0.469,
+  "source": {
+   "title": "Metal009",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Metal009",
+   "changes": "resized, recompressed"
+  },
+  "metal": 1.0,
+  "relief": 4.7e-05
+ },
+ "gold": {
+  "label": "Gold",
+  "kind": "metal",
+  "size": 0.3,
+  "color": "#f3d691",
+  "rough": 0.118,
+  "source": {
+   "title": "Metal042A",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Metal042A",
+   "changes": "resized, recompressed"
+  },
+  "metal": 1.0,
+  "relief": 1.1e-05
+ },
+ "rusty": {
+  "label": "Rusty painted metal",
+  "kind": "metal",
+  "size": 0.5,
+  "color": "#a68e7f",
+  "rough": 0.59,
+  "source": {
+   "title": "Metal053C",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Metal053C",
+   "changes": "resized, recompressed"
+  },
+  "metal": 0.544,
+  "relief": 0.000106
+ },
+ "rubber": {
+  "label": "Rubber",
+  "kind": "rubber",
+  "size": 0.2,
+  "color": "#2b2c32",
+  "rough": 0.591,
+  "source": {
+   "title": "Rubber004",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Rubber004",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.000206
+ },
+ "rib_fine": {
+  "label": "Fine ribbed knit",
+  "kind": "knit",
+  "size": 0.048,
+  "color": "#d9d3c7",
+  "rough": 0.82,
+  "relief": 0.001386,
+  "source": {
+   "title": "Fine ribbed knit",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "rib_wide": {
+  "label": "Wide ribbed knit",
+  "kind": "knit",
+  "size": 0.084,
+  "color": "#5d6670",
+  "rough": 0.85,
+  "relief": 0.003865,
+  "source": {
+   "title": "Wide ribbed knit",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "sweater_knit": {
+  "label": "Classic sweater knit",
+  "kind": "knit",
+  "size": 0.096,
+  "color": "#cfc4b0",
+  "rough": 0.85,
+  "relief": 0.001222,
+  "source": {
+   "title": "Classic sweater knit",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "cable_knit": {
+  "label": "Cable knit",
+  "kind": "knit",
+  "size": 0.09,
+  "color": "#e6dcc8",
+  "rough": 0.86,
+  "relief": 0.012577,
+  "tall": 0.08956,
+  "source": {
+   "title": "Cable knit",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "fisherman_knit": {
+  "label": "Fisherman knit",
+  "kind": "knit",
+  "size": 0.09,
+  "color": "#2d3b50",
+  "rough": 0.87,
+  "relief": 0.007478,
+  "source": {
+   "title": "Fisherman knit",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "pique": {
+  "label": "Polo pique",
+  "kind": "cotton",
+  "size": 0.04,
+  "color": "#e9e9e6",
+  "rough": 0.8,
+  "relief": 0.00075,
+  "source": {
+   "title": "Polo pique",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "open_knit": {
+  "label": "Open crochet knit",
+  "kind": "openwork",
+  "size": 0.08,
+  "color": "#e4d9c3",
+  "rough": 0.8,
+  "relief": 0.00285,
+  "alpha": 0.922,
+  "source": {
+   "title": "Open crochet knit",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "neoprene": {
+  "label": "Neoprene",
+  "kind": "neoprene",
+  "size": 0.026,
+  "color": "#1b1d20",
+  "rough": 0.62,
+  "relief": 3.4e-05,
+  "source": {
+   "title": "Neoprene",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "athletic_mesh": {
+  "label": "Athletic mesh",
+  "kind": "mesh",
+  "size": 0.036,
+  "color": "#e8eaec",
+  "rough": 0.58,
+  "relief": 0.000708,
+  "alpha": 0.72,
+  "source": {
+   "title": "Athletic mesh",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "oxford": {
+  "label": "Oxford cloth",
+  "kind": "cotton",
+  "size": 0.032,
+  "color": "#d5d9dd",
+  "rough": 0.78,
+  "relief": 0.000433,
+  "source": {
+   "title": "Oxford cloth",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "chambray": {
+  "label": "Chambray",
+  "kind": "cotton",
+  "size": 0.036,
+  "color": "#abb5c1",
+  "rough": 0.8,
+  "relief": 0.00028,
+  "source": {
+   "title": "Chambray",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "flannel": {
+  "label": "Brushed flannel",
+  "kind": "flannel",
+  "size": 0.044,
+  "color": "#8a8f96",
+  "rough": 0.92,
+  "relief": 0.00065,
+  "source": {
+   "title": "Brushed flannel",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "tweed": {
+  "label": "Tweed",
+  "kind": "wool",
+  "size": 0.0768,
+  "color": "#6a5d49",
+  "rough": 0.9,
+  "relief": 0.001373,
+  "source": {
+   "title": "Tweed",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "houndstooth_wool": {
+  "label": "Woven houndstooth",
+  "kind": "wool",
+  "size": 0.0512,
+  "color": "#a09d96",
+  "rough": 0.88,
+  "relief": 0.000734,
+  "source": {
+   "title": "Woven houndstooth",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "seersucker": {
+  "label": "Seersucker",
+  "kind": "cotton",
+  "size": 0.048,
+  "color": "#caced3",
+  "rough": 0.8,
+  "relief": 0.00163,
+  "source": {
+   "title": "Seersucker",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "ripstop": {
+  "label": "Ripstop nylon",
+  "kind": "nylon",
+  "size": 0.02,
+  "color": "#4d5a45",
+  "rough": 0.493,
+  "relief": 0.000267,
+  "source": {
+   "title": "Ripstop nylon",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "canvas": {
+  "label": "Canvas",
+  "kind": "denim",
+  "size": 0.048,
+  "color": "#b9a582",
+  "rough": 0.88,
+  "relief": 0.00053,
+  "source": {
+   "title": "Canvas",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "cordura": {
+  "label": "Pack nylon",
+  "kind": "nylon",
+  "size": 0.04,
+  "color": "#2b2d2b",
+  "rough": 0.6,
+  "relief": 0.000394,
+  "source": {
+   "title": "Pack nylon",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "webbing": {
+  "label": "Webbing",
+  "kind": "nylon",
+  "size": 0.04,
+  "color": "#26282a",
+  "rough": 0.52,
+  "relief": 0.001083,
+  "source": {
+   "title": "Webbing",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "straw": {
+  "label": "Woven straw",
+  "kind": "straw",
+  "size": 0.084,
+  "color": "#d2b16f",
+  "rough": 0.55,
+  "relief": 0.001927,
+  "source": {
+   "title": "Woven straw",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "gauze": {
+  "label": "Bandage gauze",
+  "kind": "openwork",
+  "size": 0.04,
+  "color": "#efeae0",
+  "rough": 0.9,
+  "relief": 0.000914,
+  "alpha": 0.625,
+  "source": {
+   "title": "Bandage gauze",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "organza": {
+  "label": "Organza",
+  "kind": "sheer",
+  "size": 0.02,
+  "color": "#eef0f2",
+  "rough": 0.38,
+  "relief": 0.000161,
+  "alpha": 0.59,
+  "source": {
+   "title": "Organza",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "chiffon": {
+  "label": "Chiffon",
+  "kind": "sheer",
+  "size": 0.02,
+  "color": "#d9b7bf",
+  "rough": 0.62,
+  "relief": 0.000626,
+  "alpha": 0.788,
+  "source": {
+   "title": "Chiffon",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "tulle": {
+  "label": "Tulle",
+  "kind": "sheer",
+  "size": 0.024,
+  "color": "#f2f0ee",
+  "rough": 0.55,
+  "relief": 0.000186,
+  "alpha": 0.222,
+  "source": {
+   "title": "Tulle",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "surgical": {
+  "label": "Surgical paper cloth",
+  "kind": "paper",
+  "size": 0.024,
+  "color": "#8fc3d6",
+  "rough": 0.716,
+  "relief": 0.00025,
+  "source": {
+   "title": "Surgical paper cloth",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "fishnet": {
+  "label": "Fishnet",
+  "kind": "openwork",
+  "size": 0.04,
+  "color": "#141416",
+  "rough": 0.6,
+  "relief": 0.001772,
+  "alpha": 0.24,
+  "source": {
+   "title": "Fishnet",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "lace_floral": {
+  "label": "Rose lace",
+  "kind": "openwork",
+  "size": 0.1,
+  "color": "#f1ece2",
+  "rough": 0.62,
+  "relief": 0.000753,
+  "alpha": 0.345,
+  "source": {
+   "title": "Rose lace",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "lace_chantilly": {
+  "label": "Chantilly lace",
+  "kind": "openwork",
+  "size": 0.12,
+  "color": "#151417",
+  "rough": 0.62,
+  "relief": 0.000744,
+  "alpha": 0.227,
+  "source": {
+   "title": "Chantilly lace",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "lace_geometric": {
+  "label": "Ring lace",
+  "kind": "openwork",
+  "size": 0.048,
+  "color": "#efe9de",
+  "rough": 0.66,
+  "relief": 0.000927,
+  "alpha": 0.634,
+  "source": {
+   "title": "Ring lace",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "sequins": {
+  "label": "Sequins",
+  "kind": "sequin",
+  "size": 0.088,
+  "color": "#c9a34a",
+  "rough": 0.176,
+  "relief": 0.003059,
+  "tall": 0.08963,
+  "metal": 0.999,
+  "source": {
+   "title": "Sequins",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "lame": {
+  "label": "Glitter lame",
+  "kind": "sequin",
+  "size": 0.024,
+  "color": "#c8c9cf",
+  "rough": 0.243,
+  "relief": 0.000318,
+  "metal": 1.0,
+  "source": {
+   "title": "Glitter lame",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "holo_foil": {
+  "label": "Holographic foil",
+  "kind": "foil",
+  "size": 0.2,
+  "color": "#c1c0bf",
+  "rough": 0.13,
+  "relief": 0.006589,
+  "metal": 1.0,
+  "source": {
+   "title": "Holographic foil",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "quilted_diamond": {
+  "label": "Quilted nylon, diamonds",
+  "kind": "nylon",
+  "size": 0.1697,
+  "color": "#3a4236",
+  "rough": 0.5,
+  "relief": 0.005419,
+  "source": {
+   "title": "Quilted nylon, diamonds",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "puffer": {
+  "label": "Puffer nylon",
+  "kind": "nylon",
+  "size": 0.24,
+  "color": "#20242c",
+  "rough": 0.42,
+  "relief": 0.012824,
+  "source": {
+   "title": "Puffer nylon",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "quilted_onion": {
+  "label": "Quilted nylon, onion",
+  "kind": "nylon",
+  "size": 0.14,
+  "color": "#6a5f45",
+  "rough": 0.5,
+  "relief": 0.005011,
+  "source": {
+   "title": "Quilted nylon, onion",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "padded_leather": {
+  "label": "Padded leather",
+  "kind": "leather",
+  "size": 0.2546,
+  "color": "#1c1a19",
+  "rough": 0.443,
+  "relief": 0.006502,
+  "source": {
+   "title": "Padded leather",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "embossed_leather": {
+  "label": "Tooled leather",
+  "kind": "leather",
+  "size": 0.16,
+  "color": "#6b4226",
+  "rough": 0.588,
+  "relief": 0.001398,
+  "source": {
+   "title": "Tooled leather",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "snakeskin": {
+  "label": "Snake skin",
+  "kind": "leather",
+  "size": 0.096,
+  "color": "#928062",
+  "rough": 0.419,
+  "relief": 0.000497,
+  "source": {
+   "title": "Snake skin",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "fur_short": {
+  "label": "Short fake fur",
+  "kind": "fur",
+  "size": 0.07,
+  "color": "#8d7a66",
+  "rough": 0.55,
+  "relief": 0.003797,
+  "source": {
+   "title": "Short fake fur",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "fur_long": {
+  "label": "Long fake fur",
+  "kind": "fur",
+  "size": 0.14,
+  "color": "#c9bfb2",
+  "rough": 0.5,
+  "relief": 0.005197,
+  "source": {
+   "title": "Long fake fur",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "feathers": {
+  "label": "Feathers",
+  "kind": "feather",
+  "size": 0.12,
+  "color": "#e9e6e1",
+  "rough": 0.52,
+  "relief": 0.002367,
+  "source": {
+   "title": "Feathers",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "scale_mail": {
+  "label": "Scale mail",
+  "kind": "metal",
+  "size": 0.16,
+  "color": "#b1b0ae",
+  "rough": 0.351,
+  "relief": 0.005454,
+  "metal": 0.969,
+  "source": {
+   "title": "Scale mail",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "plate_steel": {
+  "label": "Polished plate steel",
+  "kind": "metal",
+  "size": 0.3,
+  "color": "#c6c6c6",
+  "rough": 0.251,
+  "relief": 0.001478,
+  "metal": 1.0,
+  "source": {
+   "title": "Polished plate steel",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "battered_steel": {
+  "label": "Battered steel",
+  "kind": "metal",
+  "size": 0.3,
+  "color": "#a9a7a4",
+  "rough": 0.428,
+  "relief": 0.004011,
+  "metal": 0.957,
+  "source": {
+   "title": "Battered steel",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "brushed_gold": {
+  "label": "Brushed gold",
+  "kind": "metal",
+  "size": 0.12,
+  "color": "#e4ca97",
+  "rough": 0.274,
+  "relief": 1.6e-05,
+  "metal": 1.0,
+  "source": {
+   "title": "Brushed gold",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "wood": {
+  "label": "Oak wood",
+  "kind": "wood",
+  "size": 0.28,
+  "color": "#ac7e4e",
+  "rough": 0.466,
+  "relief": 0.000139,
+  "source": {
+   "title": "Oak wood",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "bone": {
+  "label": "Bone",
+  "kind": "bone",
+  "size": 0.14,
+  "color": "#d8caae",
+  "rough": 0.462,
+  "relief": 0.001069,
+  "source": {
+   "title": "Bone",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "bubble": {
+  "label": "Bubble plastic",
+  "kind": "film",
+  "size": 0.06,
+  "color": "#eef4f6",
+  "rough": 0.1,
+  "relief": 0.004036,
+  "tall": 0.06242,
+  "alpha": 0.215,
+  "source": {
+   "title": "Bubble plastic",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "jersey_slub": {
+  "label": "Slub jersey",
+  "kind": "cotton",
+  "size": 0.2637,
+  "color": "#c2ab9d",
+  "rough": 0.802,
+  "source": {
+   "title": "Cotton Jersey",
+   "author": "colormass, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/cotton_jersey",
+   "changes": "resized, recompressed"
+  },
+  "relief": 5.4e-05
+ },
+ "jersey": {
+  "label": "Cotton jersey",
+  "kind": "cotton",
+  "size": 0.0468,
+  "color": "#c9c4ba",
+  "rough": 0.82,
+  "relief": 0.000174,
+  "source": {
+   "title": "Cotton jersey",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "lycra": {
+  "label": "Lycra",
+  "kind": "lycra",
+  "size": 0.0208,
+  "color": "#20242c",
+  "rough": 0.46,
+  "relief": 4.7e-05,
+  "source": {
+   "title": "Lycra",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "nylon": {
+  "label": "Nylon taffeta",
+  "kind": "nylon",
+  "size": 0.02,
+  "color": "#2c3440",
+  "rough": 0.44,
+  "relief": 0.00014,
+  "source": {
+   "title": "Nylon taffeta",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "moss_knit": {
+  "label": "Moss stitch knit",
+  "kind": "knit",
+  "size": 0.3,
+  "color": "#a05237",
+  "rough": 0.784,
+  "source": {
+   "title": "Fabric085",
+   "author": "ambientCG (Lennart Demes)",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/a/Fabric085",
+   "changes": "resized, recompressed"
+  },
+  "relief": 0.001385
+ },
+ "fringe": {
+  "label": "Silk fringe",
+  "kind": "openwork",
+  "size": 0.0288,
+  "color": "#c9b48a",
+  "rough": 0.5,
+  "relief": 0.002164,
+  "tall": 0.04801,
+  "alpha": 0.741,
+  "source": {
+   "title": "Silk fringe",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ },
+ "fringe_suede": {
+  "label": "Suede fringe",
+  "kind": "openwork",
+  "size": 0.0288,
+  "color": "#8a5a3a",
+  "rough": 0.93,
+  "relief": 0.001793,
+  "tall": 0.04801,
+  "alpha": 0.875,
+  "source": {
+   "title": "Suede fringe",
+   "author": "Humanoid Maker",
+   "licence": "Apache-2.0",
+   "url": "",
+   "changes": "generated by tools/fabric_made.py"
+  }
+ }
+}

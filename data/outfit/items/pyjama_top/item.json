@@ -1,0 +1,65 @@
+{
+ "id": "pyjama_top",
+ "label": "Pyjama shirt",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#eef1f5"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "pearl",
+   "color": "#efeae0"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#e9e6df"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "satin",
+   "color": "#2f4a78"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "pyjamas",
+  "pajamas",
+  "sleepwear",
+  "nightwear",
+  "bed",
+  "striped",
+  "sleepover"
+ ],
+ "pattern": "shirt_stripes",
+ "pattern_color": "#7f9cc6",
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.4604,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0016,
+ "title": "Pyjama shirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 68776,
+  "2": 20000,
+  "3": 4618,
+  "4": 1425
+ }
+}

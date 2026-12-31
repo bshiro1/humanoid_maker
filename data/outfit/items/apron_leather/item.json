@@ -1,0 +1,41 @@
+{
+ "id": "apron_leather",
+ "label": "Leather work apron",
+ "slot": "outer",
+ "layer": 48,
+ "tags": [
+  "blacksmith",
+  "craftsman",
+  "barista"
+ ],
+ "gap": 0.003,
+ "ref": "template",
+ "metres": 0.96588,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#835d48",
+  "#9e9d98"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather_grain"
+  },
+  {
+   "name": "hardware",
+   "fabric": "brass",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Mens Apron1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_mens_apron1.html",
+ "source": "mh-accessories-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

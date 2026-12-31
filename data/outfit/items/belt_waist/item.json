@@ -1,0 +1,45 @@
+{
+ "metres": 0.45525,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "belt_waist",
+ "label": "Wide waist belt",
+ "slot": "belt",
+ "layer": 46,
+ "tags": [
+  "dress",
+  "retro"
+ ],
+ "cut": "female",
+ "moves": "cloth",
+ "gap": 0.002,
+ "thickness": 0.003,
+ "see_through": true,
+ "colors": [
+  "#391f16",
+  "#ceae66"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

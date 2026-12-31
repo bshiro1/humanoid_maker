@@ -1,0 +1,31 @@
+{
+ "id": "trousers_viking",
+ "label": "Viking trousers",
+ "slot": "bottom",
+ "tags": [
+  "viking",
+  "medieval",
+  "barbarian"
+ ],
+ "ref": "template",
+ "metres": 1.14266,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#523a27"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather_worn"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "RehmanPolanski",
+ "title": "Pants Viking",
+ "url": "http://www.makehumancommunity.org/clothes/pants_viking.html",
+ "source": "mh-clothes-viking-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "horns_ridged",
+ "label": "Ridged horns",
+ "slot": "head",
+ "tags": [
+  "demon",
+  "fantasy"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "push": false,
+ "ref": "template",
+ "metres": 0.38488,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#260000"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Gazelle horns 2",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_gazelle_horns_2.html",
+ "source": "mh-fantasy-parts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

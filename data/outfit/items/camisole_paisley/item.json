@@ -1,0 +1,35 @@
+{
+ "id": "camisole_paisley",
+ "label": "Paisley camisole",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "summer"
+ ],
+ "ref": "template",
+ "metres": 1.04417,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#9e437b",
+  "#554a4b"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Camisole_Top",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_camisole_top.html",
+ "source": "mh-clothes-shirts-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2
+ ]
+}

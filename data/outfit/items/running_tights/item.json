@@ -1,0 +1,56 @@
+{
+ "id": "running_tights",
+ "label": "Running tights",
+ "slot": "bottom",
+ "ref": "male",
+ "metres": 1.23264,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra",
+   "color": "#1c1f26",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "lycra",
+   "color": "#15171c",
+   "dye": 2
+  },
+  {
+   "name": "panel",
+   "fabric": "pique",
+   "color": "#2a3040",
+   "dye": 3
+  },
+  {
+   "name": "reflect",
+   "fabric": "nylon",
+   "color": "#c9ced3",
+   "dye": 0
+  }
+ ],
+ "colors": [
+  "#1c1f26",
+  "#15171c",
+  "#2a3040"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "sport",
+  "running",
+  "gym",
+  "panels"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

@@ -1,0 +1,60 @@
+{
+ "metres": 0.5495,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "alpha": "alpha.png",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "watch_leather",
+ "label": "Watch with leather strap",
+ "slot": "watch",
+ "tags": [
+  "classic",
+  "dress"
+ ],
+ "moves": "rigid",
+ "bone": "left_elbow",
+ "gap": 0.0004,
+ "see_through": true,
+ "colors": [
+  "#492b1b",
+  "#f3f7f9",
+  "#d3b06a"
+ ],
+ "regions": [
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 3
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 2
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 3
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 2
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,20 @@
+This character was made with Humanoid Maker.
+
+Please name these authors in the credits of your game (their CC-BY licence asks for it):
+
+- "Leather bracelet" by culturalibre (CC-BY-4.0), http://www.makehumancommunity.org/clothes/leather_bracelet.html. Changed: refitted to a new body, new uv layout, new levels of detail. Used for: Clothing: Braided leather bracelet
+- "Medieval Dress (non-historical)" by punkduck (CC-BY-4.0), http://www.makehumancommunity.org/clothes/medieval_dress_nonhistorical.html. Changed: refitted to a new body, new uv layout, new levels of detail. Used for: Clothing: Medieval gown
+
+Also used, free to use without naming anybody (the Apache licence text has to stay with the model files):
+
+- "ANSUR II survey" by US Army Natick Soldier Research, Development and Engineering Center (Public release), https://www.openlab.psu.edu/ansur2/. Changed: Only averages (regressions) of the measurements are used, no person's data is included. Used for: Which body belongs to which height and weight
+- "Fabric068" by ambientCG (Lennart Demes) (CC0-1.0), https://ambientcg.com/a/Fabric068. Changed: resized, recompressed. Used for: Fabric: Chunky knit
+- "GNM v4.0" by Google LLC (Apache-2.0), https://github.com/google/GNM. Changed: Joined into one mesh with new eyes, eyelids, texture layout, levels of detail, skin weights and sculpted controls. Used for: Body, head, teeth and their range of shapes
+- "Leather033C" by ambientCG (Lennart Demes) (CC0-1.0), https://ambientcg.com/a/Leather033C. Changed: resized, recompressed, crackle calmed, made matt. Used for: Fabric: Worn leather
+- "Leather034D" by ambientCG (Lennart Demes) (CC0-1.0), https://ambientcg.com/a/Leather034D. Changed: resized, recompressed. Used for: Fabric: Smooth leather
+- "MakeHuman base mesh and targets" by The MakeHuman team (CC0-1.0), https://github.com/makehumancommunity/makehuman. Changed: Shape differences carried over to another mesh. Used for: Muscle and age shapes of the body, base mesh that clothes are fitted from
+- "Rubber004" by ambientCG (Lennart Demes) (CC0-1.0), https://ambientcg.com/a/Rubber004. Changed: resized, recompressed. Used for: Fabric: Rubber
+- "Universal Animation Library and Universal Animation Library 2 (Standard)" by Quaternius (CC0 1.0), https://quaternius.com/packs/universalanimationlibrary.html. Changed: smoothed a little, fitted to the Humanoid Maker skeleton, feet locked, some joined. Downloaded from the mirror github.com/WaviestSun/atelier-packs; the licence file in the packs says CC0 1.0. Used for: Animations
+- "Velour Velvet" by colormass, Rico Cilliers (CC0-1.0), https://polyhaven.com/a/velour_velvet. Changed: resized, recompressed. Used for: Fabric: Velvet
+
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0

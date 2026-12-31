@@ -1,0 +1,32 @@
+{
+ "id": "tshirt_white",
+ "label": "White T-shirt",
+ "slot": "top",
+ "cut": "male",
+ "tags": [
+  "casual",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 1.16904,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#cfcfcf"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "male_casualsuit06",
+ "url": "http://www.makehumancommunity.org/clothes/male_casualsuit06.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+}

@@ -1,0 +1,81 @@
+{
+ "id": "coat_duffle",
+ "label": "Duffle coat",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "coat_wool",
+   "color": "#b08a55"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "coat_wool",
+   "color": "#b08a55"
+  },
+  {
+   "name": "cord",
+   "dye": 2,
+   "fabric": "canvas",
+   "color": "#3a2d20"
+  },
+  {
+   "name": "leather",
+   "dye": 2,
+   "fabric": "leather",
+   "color": "#3a271a"
+  },
+  {
+   "name": "toggle",
+   "dye": 0,
+   "fabric": "wood",
+   "color": "#6b4a2c"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#7d6038"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "duffle coat",
+  "duffel coat",
+  "toggle coat",
+  "toggles",
+  "hooded coat",
+  "wool coat",
+  "winter",
+  "british",
+  "camel coat",
+  "montgomery",
+  "student",
+  "school",
+  "bear"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.62026,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0048,
+ "title": "Duffle coat",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 62372,
+  "2": 20000,
+  "3": 4499,
+  "4": 1300
+ }
+}

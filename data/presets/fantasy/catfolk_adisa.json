@@ -1,0 +1,24 @@
+{
+ "humanoid": 1,
+ "id": "catfolk_adisa",
+ "name": "Adisa",
+ "label": "Lion of the high plains",
+ "tags": [
+  "fantasy",
+  "catfolk",
+  "cat",
+  "lion",
+  "beast",
+  "fur"
+ ],
+ "about": "Settles quarrels by yawning.",
+ "seed": 5,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "catfolk"
+ }
+}

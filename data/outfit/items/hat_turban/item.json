@@ -1,0 +1,45 @@
+{
+ "metres": 0.69672,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_turban",
+ "label": "Turban",
+ "slot": "head",
+ "tags": [
+  "turban",
+  "desert",
+  "nomad",
+  "merchant",
+  "arabian",
+  "persian",
+  "indian",
+  "ottoman",
+  "wrapped",
+  "cloth",
+  "traveller"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#e4ddcd"
+ ],
+ "regions": [
+  {
+   "name": "linen",
+   "fabric": "linen",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

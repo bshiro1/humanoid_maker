@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "ghoul_tabitha",
+ "name": "Tabitha",
+ "label": "Ghoul of the old chapel",
+ "tags": [
+  "villains",
+  "villain",
+  "ghoul",
+  "undead",
+  "horror"
+ ],
+ "about": "Still sings in the choir.",
+ "seed": 2,
+ "facts": {
+  "fallback_look": "little_black_dress",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "ghoul"
+ }
+}

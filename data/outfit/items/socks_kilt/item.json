@@ -1,0 +1,30 @@
+{
+ "id": "socks_kilt",
+ "label": "Kilt hose",
+ "slot": "socks",
+ "tags": [
+  "scottish",
+  "hiking"
+ ],
+ "ref": "template",
+ "metres": 0.75149,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#fdfcce"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_knit"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "namuhekam",
+ "title": "Kilt Hose",
+ "url": "http://www.makehumancommunity.org/clothes/kilt_hose.html",
+ "source": "mh-clothes-underwear-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

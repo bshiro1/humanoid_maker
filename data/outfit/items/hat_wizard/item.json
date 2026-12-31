@@ -1,0 +1,37 @@
+{
+ "id": "hat_wizard",
+ "label": "Wizard hat",
+ "slot": "head",
+ "tags": [
+  "wizard",
+  "fantasy",
+  "magic"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.90014,
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#2f3c63"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "felt",
+   "color": "#2f3c63",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "MGgames",
+ "title": "wizard_hat",
+ "url": "http://www.makehumancommunity.org/clothes/maciekg_wizard_hat.html",
+ "source": "mh-clothes-hats-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

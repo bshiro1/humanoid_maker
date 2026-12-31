@@ -1,0 +1,69 @@
+{
+ "id": "toga",
+ "label": "Toga over a tunic",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 2,
+   "fabric": "linen",
+   "color": "#ece7da"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#ece7da"
+  },
+  {
+   "name": "toga",
+   "dye": 1,
+   "fabric": "flannel",
+   "color": "#e9e2d0"
+  },
+  {
+   "name": "border",
+   "dye": 3,
+   "fabric": "flannel",
+   "color": "#6a2238"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "toga",
+  "roman",
+  "senator",
+  "emperor",
+  "consul",
+  "citizen",
+  "ancient rome",
+  "greek philosopher",
+  "himation",
+  "antique",
+  "history",
+  "caesar",
+  "orator"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 3.57601,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "Toga over a tunic",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 86656,
+  "2": 20000,
+  "3": 4499,
+  "4": 1300
+ }
+}

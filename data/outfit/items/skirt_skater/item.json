@@ -1,0 +1,49 @@
+{
+ "id": "skirt_skater",
+ "label": "Skater skirt",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "jersey",
+   "color": "#22242b"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "skater skirt",
+  "circle skirt",
+  "flared skirt",
+  "short skirt",
+  "mini",
+  "figure skating",
+  "ice skating",
+  "dance",
+  "cheerleader",
+  "tennis",
+  "sport"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 0.77392,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0012,
+ "title": "Skater skirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 17856,
+  "2": 13392,
+  "3": 4500,
+  "4": 1300
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "metres": 0.49919,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "clogs",
+ "slot": "shoes",
+ "heel": 0.018,
+ "gap": 0.001,
+ "label": "Wooden clogs",
+ "tags": [
+  "everyday",
+  "farmer",
+  "chef",
+  "historic"
+ ],
+ "see_through": true,
+ "sole": 0.03,
+ "colors": [
+  "#2a2320",
+  "#b98a58",
+  "#a87d50"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "suede",
+   "dye": 2
+  },
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 3
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

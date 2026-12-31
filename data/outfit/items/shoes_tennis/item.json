@@ -1,0 +1,33 @@
+{
+ "id": "shoes_tennis",
+ "label": "Tennis shoes",
+ "slot": "shoes",
+ "tags": [
+  "sport"
+ ],
+ "ref": "template",
+ "metres": 0.58868,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "heel": 0.0,
+ "colors": [
+  "#e6e6e2",
+  "#4761d9"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "nylon"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "tennis shoes",
+ "url": "http://www.makehumancommunity.org/clothes/tennis_shoes.html",
+ "source": "mh-clothes-pd-tennis-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

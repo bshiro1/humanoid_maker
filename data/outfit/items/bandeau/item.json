@@ -1,0 +1,43 @@
+{
+ "id": "bandeau",
+ "label": "Bandeau",
+ "slot": "underwear_top",
+ "ref": "female",
+ "metres": 0.49039,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "color": "#8f8a92",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "twill",
+   "color": "#84808a",
+   "dye": 2
+  }
+ ],
+ "colors": [
+  "#8f8a92",
+  "#84808a"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "female",
+ "tags": [
+  "underwear",
+  "base",
+  "plain",
+  "strapless"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

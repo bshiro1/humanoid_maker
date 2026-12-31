@@ -1,0 +1,62 @@
+{
+ "metres": 0.69649,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_turban_jewel",
+ "label": "Turban with jewel and plume",
+ "slot": "head",
+ "tags": [
+  "turban",
+  "sultan",
+  "vizier",
+  "maharaja",
+  "prince",
+  "genie",
+  "royal",
+  "arabian",
+  "persian",
+  "oriental"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#5a1f49",
+  "#f4efe2",
+  "#1d6b57"
+ ],
+ "regions": [
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 1
+  },
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 2
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 3
+  },
+  {
+   "name": "pearl",
+   "fabric": "pearl",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "fairy_bracken",
+ "name": "Bracken",
+ "label": "Fairy of the old oak",
+ "tags": [
+  "fantasy",
+  "fairy",
+  "magic",
+  "wings",
+  "forest"
+ ],
+ "about": "Keeps the acorns counted.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "upper_body"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "fairy"
+ }
+}

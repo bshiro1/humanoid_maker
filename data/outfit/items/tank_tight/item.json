@@ -1,0 +1,43 @@
+{
+ "id": "tank_tight",
+ "label": "Fitted tank top",
+ "slot": "top",
+ "ref": "female",
+ "metres": 0.91927,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "color": "#2b2d33",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "jersey",
+   "color": "#2b2d33",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#2b2d33"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "tank",
+  "sleeveless",
+  "summer",
+  "gym",
+  "everyday"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

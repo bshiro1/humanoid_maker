@@ -1,0 +1,32 @@
+{
+ "id": "jeans_washed",
+ "label": "Washed blue jeans",
+ "slot": "bottom",
+ "cut": "male",
+ "tags": [
+  "casual",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 1.24966,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#3f5f7b"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "denim"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "male_casualsuit02",
+ "url": "http://www.makehumancommunity.org/clothes/male_casualsuit02.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+}

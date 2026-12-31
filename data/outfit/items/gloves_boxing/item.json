@@ -1,0 +1,50 @@
+{
+ "metres": 0.45765,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "gloves_boxing",
+ "label": "Boxing gloves",
+ "slot": "gloves",
+ "tags": [
+  "astronaut",
+  "space",
+  "spacesuit",
+  "nasa",
+  "life-support",
+  "oxygen",
+  "moon",
+  "mars",
+  "apollo",
+  "eva",
+  "cosmonaut",
+  "pack",
+  "tank",
+  "hose",
+  "orbit"
+ ],
+ "moves": "parts",
+ "gap": 0.001,
+ "hides": "fingers",
+ "colors": [
+  "#a1181d",
+  "#e9e6df"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

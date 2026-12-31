@@ -1,0 +1,35 @@
+{
+ "metres": 0.15539,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "necklace_curb",
+ "label": "Silver curb chain",
+ "slot": "necklace",
+ "tags": [
+  "chain",
+  "street",
+  "hip-hop"
+ ],
+ "moves": "cloth",
+ "gap": 0.0003,
+ "see_through": true,
+ "colors": [
+  "#cfd2d6"
+ ],
+ "regions": [
+  {
+   "name": "silver",
+   "fabric": "silver",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

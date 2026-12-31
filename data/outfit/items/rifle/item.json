@@ -1,0 +1,80 @@
+{
+ "metres": 0.70325,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "rifle",
+ "label": "Rifle",
+ "slot": "held",
+ "tags": [
+  "rifle",
+  "gun",
+  "assault",
+  "carbine",
+  "musket",
+  "shotgun",
+  "soldier",
+  "guard",
+  "military",
+  "army",
+  "sniper",
+  "hunter",
+  "weapon",
+  "firearm"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "trigger",
+ "carry": "gun",
+ "tip": 0.62,
+ "as": "rifle",
+ "stance": "rifle_ready",
+ "points": [
+  0.994,
+  -0.061,
+  -0.087
+ ],
+ "colors": [
+  "#2b2d31",
+  "#33362f",
+  "#72767c"
+ ],
+ "regions": [
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 2
+  },
+  {
+   "name": "black_metal",
+   "fabric": "black_metal",
+   "dye": 1
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 2
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 0
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

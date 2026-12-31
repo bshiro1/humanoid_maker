@@ -1,0 +1,52 @@
+{
+ "metres": 0.66756,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "helmet_brodie",
+ "label": "Steel helmet of the First World War",
+ "slot": "head",
+ "tags": [
+  "brodie",
+  "tommy",
+  "helmet",
+  "british",
+  "doughboy",
+  "trench",
+  "ww1",
+  "war",
+  "steel",
+  "history",
+  "military"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#55543c",
+  "#4a3322"
+ ],
+ "regions": [
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 1
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 0
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

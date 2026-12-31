@@ -1,0 +1,96 @@
+{
+ "id": "dirndl",
+ "label": "Dirndl",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#2c4a3b"
+  },
+  {
+   "name": "skirt",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#2c4a3b"
+  },
+  {
+   "name": "blouse",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#f1ede4"
+  },
+  {
+   "name": "lace",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#f6f3ec"
+  },
+  {
+   "name": "apron",
+   "dye": 2,
+   "fabric": "satin",
+   "color": "#a8485c"
+  },
+  {
+   "name": "accent",
+   "dye": 0,
+   "fabric": "satin",
+   "color": "#d9cba8"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "silver",
+   "color": "#b9bcc0"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#24382e"
+  }
+ ],
+ "gap": 0.0022,
+ "tags": [
+  "dirndl",
+  "bavarian",
+  "austrian",
+  "german",
+  "oktoberfest",
+  "alpine",
+  "tyrolean",
+  "beer festival",
+  "barmaid",
+  "tavern wench",
+  "waitress",
+  "folk costume",
+  "traditional",
+  "village girl",
+  "peasant dress",
+  "apron dress"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 2.33831,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "Dirndl",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 86750,
+  "2": 19999,
+  "3": 4500,
+  "4": 1299
+ }
+}

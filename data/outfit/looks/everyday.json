@@ -1,0 +1,711 @@
+{
+  "tee_and_jeans_her": {
+    "label": "White tee and jeans",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "casual",
+      "spring",
+      "summer"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt",
+        "color": "#efece5"
+      },
+      "bottom": "jeans_skinny_blue",
+      "shoes": "sneakers_low",
+      "socks": "socks_ankle"
+    },
+    "ages": [
+      18,
+      60
+    ]
+  },
+  "soft_knit": {
+    "label": "Soft knit and dark jeans",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "casual",
+      "autumn",
+      "winter"
+    ],
+    "wear": {
+      "top": {
+        "item": "tank_tight",
+        "color": "#efece6"
+      },
+      "mid": "sweater_cream",
+      "bottom": {
+        "item": "jeans_tight",
+        "color": "#2a3145"
+      },
+      "shoes": "boots_ankle",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#cfc6b6"
+      }
+    }
+  },
+  "breton_stripes": {
+    "label": "Striped top and jeans",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "casual",
+      "french"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt",
+        "color": "#f2efe6",
+        "pattern": "stripes",
+        "pattern_color": "#232c46",
+        "tuck": true
+      },
+      "bottom": {
+        "item": "jeans",
+        "color": "#5d7492"
+      },
+      "socks": {
+        "item": "socks_ankle",
+        "color": "#f1f1ef"
+      },
+      "shoes": "sneakers_low",
+      "earrings": "earrings_studs"
+    }
+  },
+  "blazer_and_jeans": {
+    "label": "Blazer and jeans",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "smart",
+      "office"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt_tight",
+        "color": "#f0eee9"
+      },
+      "outer": "jacket_women",
+      "bottom": "jeans_skinny_blue",
+      "shoes": "heels_pump"
+    }
+  },
+  "floral_sundress": {
+    "label": "Tiered summer dress",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "summer",
+      "romantic"
+    ],
+    "wear": {
+      "one_piece": "dress_tiered_floral",
+      "shoes": "sandals_strappy"
+    },
+    "ages": [
+      18,
+      58
+    ]
+  },
+  "long_cardigan": {
+    "label": "Long cardigan and jeans",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "casual",
+      "autumn"
+    ],
+    "wear": {
+      "top": {
+        "item": "tank_tight",
+        "color": "#f1eee8"
+      },
+      "outer": {
+        "item": "cardigan_long",
+        "color": "#b9a68e"
+      },
+      "bottom": {
+        "item": "jeans_tight",
+        "color": "#39455f"
+      },
+      "shoes": {
+        "item": "shoes_flats",
+        "color": "#2b2523"
+      }
+    }
+  },
+  "turtleneck_and_skirt": {
+    "label": "Turtleneck, wool skirt and boots",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "smart",
+      "autumn",
+      "winter",
+      "office"
+    ],
+    "wear": {
+      "top": {
+        "item": "turtleneck_tight",
+        "color": "#26272d",
+        "tuck": true
+      },
+      "bottom": "skirt_gored",
+      "shoes": "boots_knee",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#2a2a2e"
+      }
+    }
+  },
+  "hoodie_and_leggings": {
+    "label": "Hoodie and leggings",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "casual",
+      "home"
+    ],
+    "wear": {
+      "mid": {
+        "item": "hoodie",
+        "color": "#7f8b86"
+      },
+      "bottom": {
+        "item": "leggings",
+        "color": "#1f2126"
+      },
+      "socks": {
+        "item": "socks_crew",
+        "color": "#e9e6df"
+      },
+      "shoes": "sneakers_chunky"
+    },
+    "ages": [
+      18,
+      42
+    ]
+  },
+  "polka_skirt": {
+    "label": "Polka dot skirt",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "summer",
+      "retro"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt_tight",
+        "color": "#b3262e",
+        "tuck": true
+      },
+      "bottom": "skirt_polka",
+      "shoes": {
+        "item": "shoes_tbar",
+        "color": "#1f1c1d"
+      }
+    },
+    "ages": [
+      18,
+      52
+    ]
+  },
+  "shift_dress": {
+    "label": "Simple shift dress",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "smart",
+      "office"
+    ],
+    "wear": {
+      "one_piece": {
+        "item": "dress_shift",
+        "color": "#34465a"
+      },
+      "shoes": {
+        "item": "shoes_flats",
+        "color": "#25252b"
+      },
+      "earrings": "earrings_pearl"
+    },
+    "ages": [
+      24,
+      75
+    ]
+  },
+  "tee_and_jeans_him": {
+    "label": "Tee and jeans",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "casual",
+      "spring",
+      "summer"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt",
+        "color": "#3c4652"
+      },
+      "bottom": "jeans",
+      "shoes": "sneakers_low",
+      "socks": "socks_ankle"
+    },
+    "ages": [
+      18,
+      66
+    ]
+  },
+  "denim_shirt": {
+    "label": "Denim shirt and dark trousers",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "casual"
+    ],
+    "wear": {
+      "top": "shirt_denim_blue",
+      "bottom": "trousers_belted",
+      "shoes": "boots_chelsea",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#3a3a40"
+      }
+    }
+  },
+  "fisherman_knit": {
+    "label": "Fisherman sweater and jeans",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "casual",
+      "autumn",
+      "winter"
+    ],
+    "wear": {
+      "mid": {
+        "item": "sweater_fisherman",
+        "color": "#34425a"
+      },
+      "bottom": "jeans_classic",
+      "shoes": "boots_chelsea",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#50535a"
+      }
+    }
+  },
+  "henley_and_boots": {
+    "label": "Henley, washed jeans and boots",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "casual",
+      "outdoor"
+    ],
+    "wear": {
+      "top": "shirt_henley_grey",
+      "bottom": "jeans_washed",
+      "shoes": "boots_hiking",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#7a6f60"
+      }
+    },
+    "ages": [
+      20,
+      70
+    ]
+  },
+  "dark_shirt": {
+    "label": "Dark shirt and wool trousers",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "smart",
+      "office",
+      "evening"
+    ],
+    "wear": {
+      "top": "shirt_black_casual",
+      "bottom": "trousers_wool",
+      "shoes": {
+        "item": "shoes_derby",
+        "color": "#1a1819"
+      },
+      "socks": {
+        "item": "socks_crew",
+        "color": "#26262a"
+      }
+    }
+  },
+  "field_jacket_him": {
+    "label": "Field jacket and washed jeans",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "casual",
+      "autumn"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt_white",
+        "color": "#e8e5de"
+      },
+      "outer": "field_jacket",
+      "bottom": "jeans_washed",
+      "shoes": "boots_combat",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#33352f"
+      }
+    }
+  },
+  "crew_knit": {
+    "label": "Burgundy knit and grey trousers",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "smart",
+      "autumn",
+      "winter"
+    ],
+    "wear": {
+      "mid": "sweater_red",
+      "bottom": {
+        "item": "trousers_wool",
+        "color": "#55575c"
+      },
+      "shoes": "shoes_brogue",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#4b2a2c"
+      }
+    }
+  },
+  "navy_blazer": {
+    "label": "Navy blazer and jeans",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "smart",
+      "office"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt_white",
+        "color": "#eceae5"
+      },
+      "outer": "jacket_double_breasted",
+      "bottom": "jeans_classic",
+      "shoes": "shoes_loafer",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#2a2d38"
+      }
+    }
+  },
+  "weekend_tee": {
+    "label": "Plain tee and grey jeans",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "casual"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt",
+        "color": "#7d2b2b"
+      },
+      "bottom": "jeans_grey",
+      "belt": "belt_leather_black",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#2a2a2c"
+      },
+      "shoes": "sneakers_skate",
+      "watch": "watch_steel"
+    },
+    "ages": [
+      18,
+      58
+    ]
+  },
+  "cap_and_tee": {
+    "label": "Cap and tee",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "casual",
+      "street"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt",
+        "color": "#e9e7e1"
+      },
+      "bottom": "jeans_classic",
+      "head": "cap_baseball_washed",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#f0f0ee"
+      },
+      "shoes": "sneakers_retro_blue"
+    },
+    "ages": [
+      18,
+      48
+    ]
+  },
+  "student_him": {
+    "label": "Student with backpack",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "student"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt",
+        "color": "#3c5a63"
+      },
+      "bottom": {
+        "item": "jeans",
+        "color": "#39424f"
+      },
+      "back": "backpack",
+      "eyewear": "glasses_round",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#d9d9d6"
+      },
+      "shoes": "sneakers_low"
+    },
+    "ages": [
+      18,
+      27
+    ]
+  },
+  "student_her": {
+    "label": "Student with canvas bag",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "student"
+    ],
+    "wear": {
+      "mid": {
+        "item": "sweater_cream",
+        "color": "#d8c7a4"
+      },
+      "bottom": "jeans_skinny_blue",
+      "back": "bag_canvas",
+      "eyewear": "glasses_tortoise",
+      "socks": {
+        "item": "socks_ankle",
+        "color": "#f0efea"
+      },
+      "shoes": "sneakers_high"
+    },
+    "ages": [
+      18,
+      27
+    ]
+  },
+  "office_her": {
+    "label": "Office: blouse and pencil skirt",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "office",
+      "work"
+    ],
+    "wear": {
+      "top": {
+        "item": "shirt_striped_fitted",
+        "tuck": true
+      },
+      "bottom": "skirt_business",
+      "shoes": "heels_pump",
+      "eyewear": "glasses_browline",
+      "watch": "watch_leather",
+      "earrings": "earrings_pearl"
+    }
+  },
+  "office_him": {
+    "label": "Office: shirt and tie",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "office",
+      "work"
+    ],
+    "wear": {
+      "top": {
+        "item": "dress_shirt",
+        "color": "#dbe4ee",
+        "tuck": true
+      },
+      "bottom": {
+        "item": "trousers_wool",
+        "color": "#2b2f38"
+      },
+      "belt": "belt_leather_black",
+      "watch": "watch_steel",
+      "eyewear": "glasses_rectangle",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#1c1d22"
+      },
+      "shoes": {
+        "item": "shoes_derby",
+        "color": "#2a1b14"
+      },
+      "neckwear": {
+        "item": "tie_silk",
+        "color": "#27344f"
+      }
+    }
+  },
+  "wrap_dress_her": {
+    "label": "Wrap dress",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "smart",
+      "office",
+      "summer"
+    ],
+    "wear": {
+      "one_piece": "dress_wrap",
+      "earrings": "earrings_studs",
+      "shoes": "heels_kitten"
+    },
+    "ages": [
+      20,
+      70
+    ]
+  },
+  "wrap_dress_flowers": {
+    "label": "Flowered wrap dress",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "summer",
+      "spring",
+      "romantic"
+    ],
+    "wear": {
+      "one_piece": {
+        "item": "dress_wrap",
+        "color": "#2c3f63",
+        "pattern": "floral"
+      },
+      "shoes": "sandals_strappy"
+    },
+    "ages": [
+      18,
+      70
+    ]
+  },
+  "sweater_vest_him": {
+    "label": "Sweater vest over a shirt",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "smart casual",
+      "autumn",
+      "academic",
+      "student"
+    ],
+    "wear": {
+      "top": "dress_shirt",
+      "mid": "sweater_vest",
+      "bottom": "chinos",
+      "shoes": "shoes_brogue",
+      "socks": "socks_crew"
+    },
+    "ages": [
+      18,
+      80
+    ]
+  },
+  "sweater_vest_her": {
+    "label": "Sweater vest, shirt and straight skirt",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "smart casual",
+      "autumn",
+      "academic",
+      "student"
+    ],
+    "wear": {
+      "top": {
+        "item": "dress_shirt",
+        "tuck": true
+      },
+      "mid": {
+        "item": "sweater_vest",
+        "color": "#7a2a33",
+        "pattern": "argyle"
+      },
+      "bottom": "skirt_business",
+      "shoes": "shoes_loafer",
+      "socks": "socks_knee"
+    },
+    "ages": [
+      18,
+      50
+    ]
+  },
+  "bermuda_him": {
+    "label": "Bermuda shorts and polo shirt",
+    "for": "male",
+    "tags": [
+      "everyday",
+      "summer",
+      "holiday",
+      "casual"
+    ],
+    "wear": {
+      "top": "polo_shirt",
+      "bottom": "shorts_bermuda",
+      "shoes": "shoes_deck",
+      "socks": "socks_noshow"
+    },
+    "ages": [
+      18,
+      80
+    ]
+  },
+  "bermuda_her": {
+    "label": "Bermuda shorts and striped top",
+    "for": "female",
+    "tags": [
+      "everyday",
+      "summer",
+      "holiday",
+      "casual"
+    ],
+    "wear": {
+      "top": "top_striped",
+      "bottom": {
+        "item": "shorts_bermuda",
+        "color": "#e4dcc8"
+      },
+      "shoes": "sneakers_low",
+      "socks": "socks_noshow"
+    },
+    "ages": [
+      18,
+      75
+    ]
+  }
+}

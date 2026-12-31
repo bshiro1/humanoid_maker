@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "troll_grumm",
+ "name": "Old Grumm",
+ "label": "Bridge troll",
+ "tags": [
+  "fantasy",
+  "troll",
+  "big",
+  "old"
+ ],
+ "about": "The toll is one goat or one good story.",
+ "seed": 3,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "troll"
+ }
+}

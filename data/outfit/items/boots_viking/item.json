@@ -1,0 +1,33 @@
+{
+ "id": "boots_viking",
+ "label": "Viking boots",
+ "slot": "shoes",
+ "tags": [
+  "viking",
+  "medieval",
+  "barbarian"
+ ],
+ "shaft": true,
+ "ref": "template",
+ "metres": 1.0357,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "heel": 0.0,
+ "colors": [
+  "#654a35"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather_worn"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "RehmanPolanski",
+ "title": "Boots Viking",
+ "url": "http://www.makehumancommunity.org/clothes/boots_viking.html",
+ "source": "mh-clothes-viking-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "earrings_double_hoops",
+ "label": "Double hoops",
+ "slot": "earrings",
+ "tags": [
+  "party",
+  "1980s"
+ ],
+ "moves": "parts",
+ "ref": "template",
+ "metres": 0.54982,
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#dcdad6"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "silver",
+   "color": "#dcdad6",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Double Hoops",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_double_hoops.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

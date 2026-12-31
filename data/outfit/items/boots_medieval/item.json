@@ -1,0 +1,62 @@
+{
+ "metres": 0.61408,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "boots_medieval",
+ "slot": "shoes",
+ "heel": 0.0,
+ "gap": 0.001,
+ "label": "Medieval strapped boots",
+ "tags": [
+  "medieval",
+  "fantasy",
+  "elf",
+  "assassin",
+  "viking"
+ ],
+ "shaft": true,
+ "sole": 0.005,
+ "colors": [
+  "#5b4029",
+  "#3a2616",
+  "#2e2015"
+ ],
+ "regions": [
+  {
+   "name": "suede",
+   "fabric": "suede",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "suede",
+   "dye": 1
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 3
+  },
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 2
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

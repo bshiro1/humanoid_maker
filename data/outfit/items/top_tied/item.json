@@ -1,0 +1,40 @@
+{
+ "id": "top_tied",
+ "label": "Sleeveless knotted shirt",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "summer",
+  "retro",
+  "country"
+ ],
+ "ref": "template",
+ "metres": 1.07572,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#e9e8ec",
+  "#caccd4"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  },
+  {
+   "name": "hardware",
+   "fabric": "pearl",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "Sleeveless",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_sleeveless_shirt.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

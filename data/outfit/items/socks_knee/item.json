@@ -1,0 +1,54 @@
+{
+ "id": "socks_knee",
+ "label": "Knee socks",
+ "slot": "socks",
+ "ref": "template",
+ "metres": 0.70301,
+ "thickness": 0.0013,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_fine",
+   "color": "#23283a",
+   "dye": 1
+  },
+  {
+   "name": "cuff",
+   "fabric": "jersey",
+   "color": "#23283a",
+   "dye": 1
+  },
+  {
+   "name": "sole",
+   "fabric": "jersey",
+   "color": "#23283a",
+   "dye": 1
+  },
+  {
+   "name": "heel",
+   "fabric": "jersey",
+   "color": "#1c2030",
+   "dye": 2
+  }
+ ],
+ "colors": [
+  "#23283a",
+  "#1c2030"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "socks",
+  "knee",
+  "school",
+  "long"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

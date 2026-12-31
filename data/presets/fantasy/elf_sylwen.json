@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "elf_sylwen",
+ "name": "Sylwen Thorne",
+ "label": "Wood elf scout",
+ "tags": [
+  "fantasy",
+  "elf",
+  "outdoor",
+  "forest"
+ ],
+ "about": "Knows every bird by its lies.",
+ "seed": 2,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "elf"
+ }
+}

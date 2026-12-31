@@ -1,0 +1,43 @@
+{
+ "id": "tshirt_tight",
+ "label": "Fitted T-shirt",
+ "slot": "top",
+ "ref": "male",
+ "metres": 1.08758,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "color": "#f0efec",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "jersey",
+   "color": "#f0efec",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#f0efec"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "tshirt",
+  "tee",
+  "everyday",
+  "cotton",
+  "slim"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "tail_cat",
+ "label": "Cat tail",
+ "slot": "back",
+ "tags": [
+  "costume",
+  "animal",
+  "fantasy"
+ ],
+ "moves": "rigid",
+ "bone": "hips",
+ "push": false,
+ "ref": "template",
+ "metres": 0.81021,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#d3cfc4"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "quilted_fur"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Cat Tail as Clothes1",
+ "url": "http://www.makehumancommunity.org/clothes/cat_tail_as_clothes1.html",
+ "source": "mh-fantasy-parts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

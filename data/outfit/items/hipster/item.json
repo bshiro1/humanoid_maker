@@ -1,0 +1,42 @@
+{
+ "id": "hipster",
+ "label": "Hipster briefs",
+ "slot": "underwear_bottom",
+ "ref": "female",
+ "metres": 0.5315,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "color": "#3d4250",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "jersey",
+   "color": "#2f3340",
+   "dye": 2
+  }
+ ],
+ "colors": [
+  "#3d4250",
+  "#2f3340"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "female",
+ "tags": [
+  "underwear",
+  "low rise",
+  "plain"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

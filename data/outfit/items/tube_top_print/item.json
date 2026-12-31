@@ -1,0 +1,39 @@
+{
+ "id": "tube_top_print",
+ "label": "Printed tube top",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "party",
+  "beach"
+ ],
+ "ref": "template",
+ "metres": 1.35593,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#5b4ea0",
+  "#666f6b",
+  "#72a14c"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "OddoJ",
+ "title": "tube_top",
+ "url": "http://www.makehumancommunity.org/clothes/skalldyrssuppe_tube_top_funky_colors.html",
+ "source": "mh-clothes-shirts-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2,
+  3
+ ]
+}

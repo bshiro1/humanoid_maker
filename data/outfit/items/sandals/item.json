@@ -1,0 +1,61 @@
+{
+ "metres": 0.34471,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "sandals",
+ "slot": "shoes",
+ "heel": 0.0,
+ "gap": 0.001,
+ "label": "Two-strap sandals",
+ "tags": [
+  "everyday",
+  "summer",
+  "beach",
+  "medieval"
+ ],
+ "see_through": true,
+ "sole": 0.022,
+ "colors": [
+  "#4e3323",
+  "#806244",
+  "#3a2e24"
+ ],
+ "regions": [
+  {
+   "name": "burlap",
+   "fabric": "burlap",
+   "dye": 3
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  },
+  {
+   "name": "suede",
+   "fabric": "suede",
+   "dye": 2
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

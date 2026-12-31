@@ -1,0 +1,22 @@
+{
+ "id": "glasses_classic",
+ "label": "Classic glasses",
+ "slot": "eyewear",
+ "moves": "rigid",
+ "bone": "head",
+ "ref": "template",
+ "metres": 0.15522,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#161721"
+ ],
+ "licence": "CC0-1.0",
+ "author": "spamrakuen",
+ "title": "TBM Glasses Frames 01",
+ "url": "http://www.makehumancommunity.org/clothes/tbm_glasses_frames_01.html",
+ "source": "mh-clothes-glasses-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

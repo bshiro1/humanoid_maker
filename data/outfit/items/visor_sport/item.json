@@ -1,0 +1,38 @@
+{
+ "id": "visor_sport",
+ "label": "Sun visor",
+ "slot": "head",
+ "tags": [
+  "tennis",
+  "golf",
+  "summer"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.48352,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#eeeff2",
+  "#dd3d3d"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "SunVisor",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_sun_visor_sports_visor.html",
+ "source": "mh-clothes-hats-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

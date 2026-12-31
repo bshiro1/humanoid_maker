@@ -1,0 +1,50 @@
+{
+ "id": "tank_top",
+ "label": "Tank top",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "jersey",
+   "color": "#efede8"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_fine",
+   "dye": 1,
+   "color": "#efede8"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "vest",
+  "sleeveless",
+  "singlet",
+  "summer",
+  "gym",
+  "cotton"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.17223,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Tank top",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 47616,
+  "2": 20000,
+  "3": 4500,
+  "4": 1300
+ }
+}

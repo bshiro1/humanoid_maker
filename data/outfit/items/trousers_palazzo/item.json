@@ -1,0 +1,50 @@
+{
+ "id": "trousers_palazzo",
+ "label": "Palazzo trousers",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "satin",
+   "color": "#efebe2"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "palazzo pants",
+  "palazzo trousers",
+  "wide-leg trousers",
+  "wide leg pants",
+  "wide trousers",
+  "flowing trousers",
+  "silk trousers",
+  "ao dai trousers",
+  "culottes",
+  "elegant",
+  "summer",
+  "loose trousers"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.61264,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0016,
+ "title": "Palazzo trousers",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 40736,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

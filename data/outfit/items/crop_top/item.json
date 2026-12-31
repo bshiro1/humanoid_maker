@@ -1,0 +1,42 @@
+{
+ "id": "crop_top",
+ "label": "Crop top",
+ "slot": "top",
+ "ref": "female",
+ "metres": 0.81706,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_fine",
+   "color": "#d8a7a0",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "rib_fine",
+   "color": "#d8a7a0",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#d8a7a0"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "female",
+ "tags": [
+  "short",
+  "summer",
+  "ribbed",
+  "party"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

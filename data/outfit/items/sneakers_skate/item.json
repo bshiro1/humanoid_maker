@@ -1,0 +1,64 @@
+{
+ "metres": 0.45396,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "sneakers_skate",
+ "slot": "shoes",
+ "heel": 0.0,
+ "gap": 0.001,
+ "label": "Suede skate shoes",
+ "tags": [
+  "everyday",
+  "street",
+  "hip-hop"
+ ],
+ "sole": 0.019,
+ "colors": [
+  "#27384a",
+  "#1d2833",
+  "#efece4"
+ ],
+ "regions": [
+  {
+   "name": "suede",
+   "fabric": "suede",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "jersey",
+   "dye": 2
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 3
+  },
+  {
+   "name": "canvas",
+   "fabric": "canvas",
+   "dye": 1
+  },
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 3
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,63 @@
+{
+ "metres": 0.93662,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "keffiyeh",
+ "label": "Keffiyeh with a black cord",
+ "slot": "head",
+ "tags": [
+  "keffiyeh",
+  "kufiya",
+  "kefiyeh",
+  "kaffiyeh",
+  "ghutra",
+  "shemagh",
+  "agal",
+  "arab",
+  "arabian",
+  "arabic",
+  "bedouin",
+  "desert",
+  "nomad",
+  "sheikh",
+  "sheik",
+  "emir",
+  "middle",
+  "eastern",
+  "head-cloth",
+  "cloth",
+  "checked"
+ ],
+ "hair": "hide",
+ "moves": "cloth",
+ "gap": 0.003,
+ "thickness": 0.0012,
+ "layer": 68,
+ "colors": [
+  "#a2221f",
+  "#ece8df",
+  "#141316"
+ ],
+ "regions": [
+  {
+   "name": "linen",
+   "fabric": "linen",
+   "dye": 2
+  },
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

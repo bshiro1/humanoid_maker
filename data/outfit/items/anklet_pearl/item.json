@@ -1,0 +1,33 @@
+{
+ "id": "anklet_pearl",
+ "label": "Ankle bracelet with beads",
+ "slot": "bracelet",
+ "tags": [
+  "summer",
+  "beach"
+ ],
+ "gap": 0.0005,
+ "ref": "template",
+ "metres": 0.18117,
+ "maps": {
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#7f7272"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "pearl",
+   "color": "#7f7272",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Pearl Anklet 1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_pearl_anklet_1.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

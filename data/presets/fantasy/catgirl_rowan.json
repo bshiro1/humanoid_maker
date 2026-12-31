@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "catgirl_rowan",
+ "name": "Rowan Arden",
+ "label": "Barista with cat ears",
+ "tags": [
+  "fantasy",
+  "catgirl",
+  "catboy",
+  "cat-ears",
+  "modern"
+ ],
+ "about": "Knocks one cup off the counter a day.",
+ "seed": 5,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "catgirl"
+ }
+}

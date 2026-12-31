@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "troll_hagga",
+ "name": "Hagga",
+ "label": "Troll of the stone hills",
+ "tags": [
+  "fantasy",
+  "troll",
+  "big",
+  "old"
+ ],
+ "about": "Older than the road that leads to her.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "troll"
+ }
+}

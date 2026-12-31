@@ -1,0 +1,46 @@
+{
+ "metres": 0.86071,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_straw_wide",
+ "label": "Wide straw hat",
+ "slot": "head",
+ "tags": [
+  "summer",
+  "beach",
+  "farm",
+  "garden",
+  "sun"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#c7a86a",
+  "#3a2a22"
+ ],
+ "regions": [
+  {
+   "name": "straw",
+   "fabric": "straw",
+   "dye": 1
+  },
+  {
+   "name": "rib_fine",
+   "fabric": "rib_fine",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

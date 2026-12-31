@@ -1,0 +1,67 @@
+{
+ "id": "robe_hooded",
+ "label": "Hooded robe",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "flannel",
+   "color": "#2a2628"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "rib_knit",
+   "color": "#2a2628"
+  },
+  {
+   "name": "belt",
+   "dye": 2,
+   "fabric": "burlap",
+   "color": "#a58f68"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "robe",
+  "hooded robe",
+  "cultist",
+  "dark mage",
+  "monk",
+  "necromancer",
+  "cloak",
+  "acolyte",
+  "druid",
+  "warlock",
+  "ritual"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 2.45599,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0026,
+ "title": "Hooded robe",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 68520,
+  "2": 20000,
+  "3": 4500,
+  "4": 1748
+ },
+ "gives_way": {
+  "belt": [
+   "belt"
+  ]
+ },
+ "ropes": true
+}

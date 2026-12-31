@@ -1,0 +1,59 @@
+# Character types as a game asks for them. 'a <type>' must be understood completely.
+salaryman;salarywoman;office lady;cyclist;biker;runner;jogger;swimmer;boxer;dancer;singer;fisherman
+hunter;farmer;cook;painter;writer;surfer;skater;climber;gamer;streamer;vlogger;influencer
+youtuber;barista;bouncer;bodybuilder;yoga teacher;personal trainer;gym bro;gym rat;soccer mom;dad;mum;grandad
+hipster;goth;punk;nerd;geek;jock;cheerleader;prom queen;bully;drug dealer;gangster;mobster
+mafia boss;hitman;assassin;spy;detective;thief;burglar;hacker;prisoner;inmate;homeless man;beggar
+tourist;backpacker;traveller;merchant;trader;innkeeper;bartender;barmaid;tavern keeper;blacksmith;miller;baker
+butcher;tailor;cobbler;carpenter;mason;miner;lumberjack;sailor;pirate;viking;knight;squire
+king;queen;prince;princess;duke;duchess;noble;peasant;serf;monk;nun;priest
+bishop;pope;druid;shaman;witch;wizard;warlock;sorceress;necromancer;paladin;cleric;ranger
+rogue;bard;barbarian;berserker;gladiator;legionary;samurai;ronin;ninja;geisha;shogun;cowboy
+sheriff;outlaw;bounty hunter;gunslinger;saloon girl;native american chief;explorer;archaeologist;astronaut;space pirate;cyborg soldier;android
+mech pilot;starfighter pilot;alien ambassador;zombie hunter;survivor;wastelander;raider;scavenger;medic;paramedic;surgeon;dentist
+vet;pharmacist;scientist;lab technician;professor;student;teacher;librarian;judge;lawyer;politician;president
+mayor;diplomat;butler;maid;chauffeur;taxi driver;truck driver;bus driver;pilot;flight attendant;train conductor;mechanic
+plumber;electrician;construction worker;welder;gardener;florist;farmhand;shepherd;cow herder;beekeeper;fishmonger;street food vendor
+delivery guy;postman;garbage man;janitor;cleaner;window cleaner;lifeguard;firefighter;police officer;swat officer;soldier;sniper
+tank commander;general;admiral;ship captain;first mate;cabin boy;diver;mermaid;figure skater;gymnast;ballerina;circus performer
+clown;acrobat;ringmaster;magician;fortune teller;mime;street performer;dj;rapper;rock star;pop star;k-pop idol
+opera singer;violinist;drummer;guitarist;conductor;film director;photographer;model;actor;actress;fashion designer;hairdresser
+barber;tattoo artist;nanny;babysitter;grandmother;wedding guest;bride;groom;bridesmaid;best man;widow;schoolteacher
+football player;soccer player;basketball player;tennis player;golfer;hockey player;baseball player;rugby player;wrestler;sumo wrestler;mma fighter;karate master
+kung fu master;fencer;archer;jockey;race car driver;motocross rider;snowboarder;skier;referee;coach;caddie;ice cream seller
+newspaper boy;chimney sweep;lamplighter;town crier;executioner;jester;court wizard;royal guard;handmaiden;lady in waiting;village elder;tribal warrior
+amazon;valkyrie;spartan;centurion;senator;pharaoh;priestess;oracle;vestal virgin;slave;sultan;vizier
+belly dancer;bedouin;nomad;mongol warrior;zulu warrior;maori warrior;aztec warrior;inca princess;mountain man;fur trapper;gold prospector;railroad worker
+flapper;bootlegger;jazz singer;ww1 soldier;ww2 pilot;resistance fighter;hippie;disco dancer;greaser;skinhead;yuppie;raver
+grunge kid;emo girl;scene kid;e-girl;vsco girl;soft boy;tech bro;crypto bro;ceo;intern;recruiter;accountant
+architect;engineer;programmer;it guy;security guard;museum guide;zookeeper;park ranger;forest ranger;animal trainer;marine biologist;geologist
+weather girl;news anchor;war correspondent;paparazzi;monster hunter;vampire hunter;ghost hunter;demon slayer;exorcist;cultist;cult leader;mad scientist
+henchman;supervillain;superhero;sidekick;vigilante;time traveller;steampunk inventor;airship captain;alchemist;apothecary;herbalist;plague doctor
+gravedigger;undertaker;mortician;grave robber;tomb raider;treasure hunter;smuggler;highwayman;bandit;brigand;mercenary;sellsword
+bodyguard;guard;watchman;gatekeeper;jailer;torturer;scribe;scholar;sage;hermit;pilgrim;crusader
+templar;inquisitor;quest giver;town guard;final boss;boss;minion;enemy grunt;enemy soldier;heavy gunner;scout;support class
+tank class;healer class;demolition expert;saboteur;mentor;rival;protagonist;antagonist;main character;player character;love interest;companion
+civilian;pedestrian;passerby;bystander;npc;generic npc;crowd member;background npc;random stranger;stranger;neighbour;landlord
+roommate;boss of a gang;thug;lookout;getaway driver;safecracker;con man;card dealer;croupier;casino owner;gambler;poker player
+loan shark;bookie;pickpocket;street urchin;orphan;runaway;village idiot;drunk;drunkard;town drunk;old crone;hag
+wise old man;wise woman;wise old woman;seer;prophet;messiah;angelic warrior;fallen angel;demon lord;demon king;devil;imp
+succubus;grim reaper;ghost;ghost bride;banshee;skeleton;mummy;frankenstein;werewolf;swamp monster;gargoyle;golem
+cyclops;ogre;centaur;satyr;faun;minotaur;medusa;harpy;siren;nymph;dryad;pixie
+sprite;genie;djinn;naga;kitsune;oni;tengu;yokai;troll warlord;goblin king;goblin merchant;orc warchief
+orc grunt;elf archer;elven queen;elf prince;dark elf assassin;drow;dwarf king;dwarven smith;halfling thief;gnome tinkerer;lich;death knight
+blood mage;battle priest;war cleric;monk warrior;spellblade;beast tamer;summoner;elementalist;illusionist;artificer;hexblade;swashbuckler
+dark lord;overlord;god;god of war;thunder god;sun god;goddess of love;angel of death;space cadet;starship pilot;space janitor;space smuggler
+alien diplomat;alien warrior;clone trooper;robot butler;ai hologram;cyborg assassin;cyber cop;synth;replicant;street medic;ripperdoc;fixer
+corpo;nomad driver;vault dweller;ghoul merchant;trader caravan;doomsday prepper;cannibal;zombie;infected;hazmat worker;quarantine officer;cdc scientist
+military general;drill instructor;submarine captain;fighter ace;paratrooper;marine;navy seal;tank driver;radio operator;combat engineer;field nurse;trench soldier
+civil war soldier;confederate soldier;union soldier;redcoat;minuteman;napoleonic soldier;french foreign legion soldier;cossack;hussar;janissary;mamluk;landsknecht
+conquistador;pikeman;crossbowman;longbowman;swiss guard;yeoman warder;beefeater;victorian detective;consulting detective;street sweeper;factory worker;factory girl
+suffragette;governess;scullery maid;footman;coachman;stable boy;groundskeeper;gamekeeper;lord of the manor;lady of the manor;dowager;debutante
+dandy;gentleman;gentleman thief;aristocratic vampire;circus strongman;bearded lady;lion tamer;knife thrower;fire breather;tightrope walker;snake charmer;flamenco dancer
+salsa dancer;tango dancer;ballroom dancer;tap dancer;pole vaulter;javelin thrower;marathon runner;sprinter;long jumper;weightlifter;powerlifter;triathlete
+rower;kayaker;windsurfer;scuba instructor;ski patrol;bobsledder;curling player;cricketer;lacrosse player;field hockey player;table tennis player;badminton player
+bowling player;darts player;pool player;chess player;chess grandmaster;esports pro;cosplayer;otaku;gyaru;k-pop trainee;idol;visual kei singer
+heavy metal singer;metalhead;country singer;blues singer;soul singer;choir singer;gospel singer;jazz musician;saxophonist;cellist;pianist;bass player
+music producer;sound engineer;roadie;stage hand;stunt man;stuntwoman;movie director;screenwriter;playwright;ballet teacher;drama teacher;sports teacher
+music teacher;principal;headmaster;dean;kindergarten teacher;school nurse;school bus driver;crossing guard;lunch lady;exchange student;freshman;valedictorian
+class president;class clown;teacher's pet;delinquent;dropout

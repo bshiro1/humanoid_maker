@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "humanoid-maker": {
+      "command": "C:/path/to/humanoid-maker/.venv/Scripts/python.exe",
+      "args": ["-P", "-m", "hm", "mcp"],
+      "env": {"PYTHONPATH": "C:/path/to/humanoid-maker"}
+    }
+  }
+}

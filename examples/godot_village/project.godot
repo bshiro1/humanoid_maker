@@ -1,0 +1,29 @@
+; Village at dusk: example of Humanoid Maker for Godot 4.4 or newer
+config_version=5
+
+[application]
+
+config/name="Village at dusk"
+config/description="People made with Humanoid Maker standing, talking and walking in a small village square."
+run/main_scene="res://village.tscn"
+config/features=PackedStringArray("4.4", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/humanoid_maker/plugin.cfg")
+
+[rendering]
+
+anti_aliasing/quality/msaa_3d=2
+anti_aliasing/quality/screen_space_aa=1
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+lights_and_shadows/positional_shadow/soft_shadow_filter_quality=3
+lights_and_shadows/positional_shadow/atlas_size=8192
+textures/default_filters/anisotropic_filtering_level=4
+environment/subsurface_scattering/subsurface_scattering_quality=3

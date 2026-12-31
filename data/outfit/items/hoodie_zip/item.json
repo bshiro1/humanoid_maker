@@ -1,0 +1,75 @@
+{
+ "id": "hoodie_zip",
+ "label": "Zip hoodie",
+ "slot": "mid",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "fleece",
+   "color": "#3d4a3c"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_knit",
+   "dye": 1,
+   "color": "#3d4a3c"
+  },
+  {
+   "name": "zip",
+   "fabric": "steel",
+   "color": "#a9adb2",
+   "dye": 0
+  },
+  {
+   "name": "zip_tape",
+   "fabric": "canvas",
+   "color": "#22252a",
+   "dye": 0
+  },
+  {
+   "name": "cord",
+   "fabric": "canvas",
+   "color": "#d9d4c8",
+   "dye": 2
+  },
+  {
+   "name": "metal",
+   "fabric": "steel",
+   "color": "#b9bcc0",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "hoodie",
+  "zip hoodie",
+  "sweat jacket",
+  "casual",
+  "hooded",
+  "streetwear",
+  "zipper"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.47911,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.004,
+ "title": "Zip hoodie",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 73862,
+  "2": 20000,
+  "3": 4499,
+  "4": 1939
+ }
+}

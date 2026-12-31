@@ -1,0 +1,54 @@
+{
+ "metres": 1.10304,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "alpha": "alpha.png",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "glasses_monocle",
+ "label": "Monocle on a chain",
+ "slot": "eyewear",
+ "tags": [
+  "monocle",
+  "gentleman",
+  "victorian",
+  "aristocrat",
+  "steampunk",
+  "villain",
+  "banker",
+  "detective",
+  "professor",
+  "old",
+  "fashioned"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0002,
+ "see_through": true,
+ "push": false,
+ "colors": [
+  "#c9a24a",
+  "#eef3f5"
+ ],
+ "regions": [
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 1
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

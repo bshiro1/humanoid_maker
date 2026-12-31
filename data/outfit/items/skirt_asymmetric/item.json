@@ -1,0 +1,32 @@
+{
+ "id": "skirt_asymmetric",
+ "label": "Asymmetric black skirt",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "evening",
+  "modern"
+ ],
+ "ref": "template",
+ "metres": 1.28143,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#121312"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "coat_wool"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "asym_skirt3",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_asymmetrical_skirt.html",
+ "source": "mh-clothes-skirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

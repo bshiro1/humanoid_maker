@@ -1,0 +1,7262 @@
+[
+ {
+  "id": "abaya",
+  "files": [
+   "items/abaya/*"
+  ],
+  "title": "Abaya",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "anklet_chain",
+  "files": [
+   "items/anklet_chain/*"
+  ],
+  "title": "Elvs Circle Chain Anklet1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_circle_chain_anklet1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "anklet_pearl",
+  "files": [
+   "items/anklet_pearl/*"
+  ],
+  "title": "Elvs Pearl Anklet 1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_pearl_anklet_1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "antlers_deer",
+  "files": [
+   "items/antlers_deer/*"
+  ],
+  "title": "Elvs Deer Antlers1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_deer_antlers1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "antlers_moose",
+  "files": [
+   "items/antlers_moose/*"
+  ],
+  "title": "Elvs Moose Antlers1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_moose_antlers1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "ao_dai",
+  "files": [
+   "items/ao_dai/*"
+  ],
+  "title": "Ao dai tunic",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "apron_floral",
+  "files": [
+   "items/apron_floral/*"
+  ],
+  "title": "Ladies Apron1 by Elv",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/ladies_apron1_by_elv.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "apron_frilled",
+  "files": [
+   "items/apron_frilled/*"
+  ],
+  "title": "Frilled half apron",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "apron_leather",
+  "files": [
+   "items/apron_leather/*"
+  ],
+  "title": "Elvs Mens Apron1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_mens_apron1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "arm_bandage",
+  "files": [
+   "items/arm_bandage/*"
+  ],
+  "title": "Arm Bandage",
+  "author": "WojackOWL",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/arm_bandage.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "arm_warmers",
+  "files": [
+   "items/arm_warmers/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "armband",
+  "files": [
+   "items/armband/*"
+  ],
+  "title": "Armband",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "armband_medic",
+  "files": [
+   "items/armband_medic/*"
+  ],
+  "title": "Armband with a red cross",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "armor_cuirass",
+  "files": [
+   "items/armor_cuirass/*"
+  ],
+  "title": "Breastplate with shoulders",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "armor_leather",
+  "files": [
+   "items/armor_leather/*"
+  ],
+  "title": "Leather armour",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "armor_mail",
+  "files": [
+   "items/armor_mail/*"
+  ],
+  "title": "Mail shirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "armor_plate",
+  "files": [
+   "items/armor_plate/*"
+  ],
+  "title": "Full plate armour",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "armor_scifi_heavy",
+  "files": [
+   "items/armor_scifi_heavy/*"
+  ],
+  "title": "MC-SciFi-Armor_Helios",
+  "author": "unknown",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/matcreator_mc-scifi-armor_helios.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "armor_scifi_light",
+  "files": [
+   "items/armor_scifi_light/*"
+  ],
+  "title": "MC-SciFi-Armor_Guardian",
+  "author": "MatCreator",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/matcreator_mc-scifi-armor_guardian.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "armor_scifi_plates",
+  "files": [
+   "items/armor_scifi_plates/*"
+  ],
+  "title": "MC-SciFi-Armor_Jupiter7",
+  "author": "MatCreator",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/matcreator_mc-scifi-armor_jupiter7.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "armor_vest",
+  "files": [
+   "items/armor_vest/*"
+  ],
+  "title": "Plate carrier vest",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "armor_vest_black",
+  "files": [
+   "items/armor_vest_black/*"
+  ],
+  "title": "Black tactical vest",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "armour_samurai",
+  "files": [
+   "items/armour_samurai/*"
+  ],
+  "title": "Samurai armour",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "axe_battle",
+  "files": [
+   "items/axe_battle/*"
+  ],
+  "title": "Battle axe",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "backpack",
+  "files": [
+   "items/backpack/*"
+  ],
+  "title": "Everyday backpack",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "backpack_hiking",
+  "files": [
+   "items/backpack_hiking/*"
+  ],
+  "title": "Hiking pack with a rolled mat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "backpack_space",
+  "files": [
+   "items/backpack_space/*"
+  ],
+  "title": "Life-support pack of an astronaut",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "bag_canvas",
+  "files": [
+   "items/bag_canvas/*"
+  ],
+  "title": "Canvas shoulder bag",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "bag_messenger",
+  "files": [
+   "items/bag_messenger/*"
+  ],
+  "title": "Leather messenger bag",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "bag_waist",
+  "files": [
+   "items/bag_waist/*"
+  ],
+  "title": "Waist bag",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "balaclava",
+  "files": [
+   "items/balaclava/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "bandana_mask",
+  "files": [
+   "items/bandana_mask/*"
+  ],
+  "title": "Bandana mask",
+  "author": "culturalibre",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/bandana_mask.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "bandeau",
+  "files": [
+   "items/bandeau/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "bandolier",
+  "files": [
+   "items/bandolier/*"
+  ],
+  "title": "Bandolier with cartridges",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "basket",
+  "files": [
+   "items/basket/*"
+  ],
+  "title": "Wicker basket",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "basketball_sneakers",
+  "files": [
+   "items/basketball_sneakers/*"
+  ],
+  "title": "comfortable sneakers",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/sneakers.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "bathrobe",
+  "files": [
+   "items/bathrobe/*"
+  ],
+  "title": "Bathrobe",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "beanie",
+  "files": [
+   "items/beanie/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "beanie_slouch",
+  "files": [
+   "items/beanie_slouch/*"
+  ],
+  "title": "elvs_beanie_slouch",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_slouchy_beanie1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "beanie_slouchy",
+  "files": [
+   "items/beanie_slouchy/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "belt_canvas",
+  "files": [
+   "items/belt_canvas/*"
+  ],
+  "title": "Canvas belt with box buckle",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "belt_duty",
+  "files": [
+   "items/belt_duty/*"
+  ],
+  "title": "Duty belt with holster and pouches",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "belt_gun",
+  "files": [
+   "items/belt_gun/*"
+  ],
+  "title": "Gun belt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "belt_katana",
+  "files": [
+   "items/belt_katana/*"
+  ],
+  "title": "Katana in a sash",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "belt_leather",
+  "files": [
+   "items/belt_leather/*"
+  ],
+  "title": "Brown leather belt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "belt_leather_black",
+  "files": [
+   "items/belt_leather_black/*"
+  ],
+  "title": "Black leather belt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "belt_studded",
+  "files": [
+   "items/belt_studded/*"
+  ],
+  "title": "Studded belt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "belt_sword",
+  "files": [
+   "items/belt_sword/*"
+  ],
+  "title": "Belt with sword",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "belt_sword_noble",
+  "files": [
+   "items/belt_sword_noble/*"
+  ],
+  "title": "Belt with gilded sword",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "belt_tools",
+  "files": [
+   "items/belt_tools/*"
+  ],
+  "title": "Tool belt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "belt_waist",
+  "files": [
+   "items/belt_waist/*"
+  ],
+  "title": "Wide waist belt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "belt_western",
+  "files": [
+   "items/belt_western/*"
+  ],
+  "title": "Western belt with plate buckle",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "bike_shorts",
+  "files": [
+   "items/bike_shorts/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "bikini_bandeau",
+  "files": [
+   "items/bikini_bandeau/*"
+  ],
+  "title": "F Bikini 01",
+  "author": "Mindfront",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/f_bikini_01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "blazer",
+  "files": [
+   "items/blazer/*"
+  ],
+  "title": "Blazer",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "blazer_open",
+  "files": [
+   "items/blazer_open/*"
+  ],
+  "title": "Open blazer",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "blouse_dark_ruffle",
+  "files": [
+   "items/blouse_dark_ruffle/*"
+  ],
+  "title": "ruffle_sleeve_peasantblouse",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_ruffle_sleeve_peasant_blouse_1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "blouse_laceup",
+  "files": [
+   "items/blouse_laceup/*"
+  ],
+  "title": "lace_up_blouse",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_lace_up_blouse.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "blouse_silk",
+  "files": [
+   "items/blouse_silk/*"
+  ],
+  "title": "Silk blouse",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "bodysuit_long",
+  "files": [
+   "items/bodysuit_long/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "bomber_jacket",
+  "files": [
+   "items/bomber_jacket/*"
+  ],
+  "title": "Bomber jacket",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "bonnet",
+  "files": [
+   "items/bonnet/*"
+  ],
+  "title": "Bonnet tied under the chin",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "book",
+  "files": [
+   "items/book/*"
+  ],
+  "title": "Leather-bound book",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "boots_ankle",
+  "files": [
+   "items/boots_ankle/*"
+  ],
+  "title": "Suede ankle boots",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "boots_biker",
+  "files": [
+   "items/boots_biker/*"
+  ],
+  "title": "Shoes Biker Boots male",
+  "author": "Mindfront",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/shoes_biker_boots_male.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "boots_chelsea",
+  "files": [
+   "items/boots_chelsea/*"
+  ],
+  "title": "Chelsea boots",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "boots_combat",
+  "files": [
+   "items/boots_combat/*"
+  ],
+  "title": "Combat boots",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "boots_cowboy",
+  "files": [
+   "items/boots_cowboy/*"
+  ],
+  "title": "Cowboy boots",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "boots_fur",
+  "files": [
+   "items/boots_fur/*"
+  ],
+  "title": "Fur Boots",
+  "author": "Umongus",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/fur_boots.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "boots_hiking",
+  "files": [
+   "items/boots_hiking/*"
+  ],
+  "title": "Hiking boots",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "boots_knee",
+  "files": [
+   "items/boots_knee/*"
+  ],
+  "title": "Knee-high leather boots",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "boots_medieval",
+  "files": [
+   "items/boots_medieval/*"
+  ],
+  "title": "Medieval strapped boots",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "boots_platform",
+  "files": [
+   "items/boots_platform/*"
+  ],
+  "title": "female half-boots",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/female_halfboots.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "boots_rain",
+  "files": [
+   "items/boots_rain/*"
+  ],
+  "title": "Rain boots",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "boots_riding",
+  "files": [
+   "items/boots_riding/*"
+  ],
+  "title": "Riding boots",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "boots_scifi",
+  "files": [
+   "items/boots_scifi/*"
+  ],
+  "title": "MC-SciFi-Armor_Jupiter7",
+  "author": "MatCreator",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/matcreator_mc-scifi-armor_jupiter7.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set, all pictures drawn anew"
+ },
+ {
+  "id": "boots_tactical_scifi",
+  "files": [
+   "items/boots_tactical_scifi/*"
+  ],
+  "title": "Armoured space boots",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "boots_viking",
+  "files": [
+   "items/boots_viking/*"
+  ],
+  "title": "Boots Viking",
+  "author": "RehmanPolanski",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/boots_viking.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "boots_winter",
+  "files": [
+   "items/boots_winter/*"
+  ],
+  "title": "Lined winter boots",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "boubou",
+  "files": [
+   "items/boubou/*"
+  ],
+  "title": "Boubou",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "bouquet",
+  "files": [
+   "items/bouquet/*"
+  ],
+  "title": "Bunch of roses in paper",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "bow_long",
+  "files": [
+   "items/bow_long/*"
+  ],
+  "title": "Longbow",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "bow_tie_silk",
+  "files": [
+   "items/bow_tie_silk/*"
+  ],
+  "title": "Black silk bow tie",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "bracelet_bangles",
+  "files": [
+   "items/bracelet_bangles/*"
+  ],
+  "title": "Elvs Multi Bangle Bracelet1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_multi_bangle_bracelet1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "bracelet_cuff_gold",
+  "files": [
+   "items/bracelet_cuff_gold/*"
+  ],
+  "title": "Elvs Bangle Bracelet1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_bangle_bracelet1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "bracelet_infinity",
+  "files": [
+   "items/bracelet_infinity/*"
+  ],
+  "title": "bracelet infinity love",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/bracelet_infinity_love.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "bracelet_leather",
+  "files": [
+   "items/bracelet_leather/*"
+  ],
+  "title": "Leather bracelet",
+  "author": "culturalibre",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/leather_bracelet.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "bracelet_pearl",
+  "files": [
+   "items/bracelet_pearl/*"
+  ],
+  "title": "Elvs Bracelet Pearls-L1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_bracelet_pearlsl1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "bracelet_spiral",
+  "files": [
+   "items/bracelet_spiral/*"
+  ],
+  "title": "CL spiral bracelets",
+  "author": "culturalibre",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/cl_spiral_bracelets.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "braces",
+  "files": [
+   "items/braces/*"
+  ],
+  "title": "Braces with metal clips",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "bralette_plain",
+  "files": [
+   "items/bralette_plain/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "breeches",
+  "files": [
+   "items/breeches/*"
+  ],
+  "title": "Knee breeches",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "briefcase",
+  "files": [
+   "items/briefcase/*"
+  ],
+  "title": "Leather briefcase",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "briefs",
+  "files": [
+   "items/briefs/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "broom",
+  "files": [
+   "items/broom/*"
+  ],
+  "title": "Broom",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "camisole_paisley",
+  "files": [
+   "items/camisole_paisley/*"
+  ],
+  "title": "Camisole_Top",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_camisole_top.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "cane",
+  "files": [
+   "items/cane/*"
+  ],
+  "title": "Walking stick with a crook",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "cap_baseball",
+  "files": [
+   "items/cap_baseball/*"
+  ],
+  "title": "Baseball cap",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "cap_baseball_washed",
+  "files": [
+   "items/cap_baseball_washed/*"
+  ],
+  "title": "Washed cotton cap",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "cap_flat",
+  "files": [
+   "items/cap_flat/*"
+  ],
+  "title": "Flat cap",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "cap_newsboy",
+  "files": [
+   "items/cap_newsboy/*"
+  ],
+  "title": "newsboy_cap",
+  "author": "Unknown",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/jujube_newsboy_cap.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "cap_patrol",
+  "files": [
+   "items/cap_patrol/*"
+  ],
+  "title": "Patrol_Cap",
+  "author": "Mindfront (Sweden)",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/mindfront_patrol_cap.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "cap_surgical",
+  "files": [
+   "items/cap_surgical/*"
+  ],
+  "title": "Surgical Cap",
+  "author": "WojackOWL",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/surgical_cap.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "cap_trucker",
+  "files": [
+   "items/cap_trucker/*"
+  ],
+  "title": "Trucker cap",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "cap_uniform",
+  "files": [
+   "items/cap_uniform/*"
+  ],
+  "title": "uniform cap (train driver)",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/uniform_cap_train_driver.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "cape_fur",
+  "files": [
+   "items/cape_fur/*"
+  ],
+  "title": "Cape with fur collar",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "cape_red",
+  "files": [
+   "items/cape_red/*"
+  ],
+  "title": "Dark red cape",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "cape_travel",
+  "files": [
+   "items/cape_travel/*"
+  ],
+  "title": "Travelling cape",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "cardigan",
+  "files": [
+   "items/cardigan/*"
+  ],
+  "title": "Cardigan",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "cardigan_long",
+  "files": [
+   "items/cardigan_long/*"
+  ],
+  "title": "F_Cardigan_Long_Open_Front",
+  "author": "Mindfront (Sweden)",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/mindfront_cardigan_long_open_front.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "cargo_pants",
+  "files": [
+   "items/cargo_pants/*"
+  ],
+  "title": "Cargo trousers",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "cargo_shorts",
+  "files": [
+   "items/cargo_shorts/*"
+  ],
+  "title": "Cargo shorts",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "cassock",
+  "files": [
+   "items/cassock/*"
+  ],
+  "title": "Cassock",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "catsuit",
+  "files": [
+   "items/catsuit/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "chef_jacket",
+  "files": [
+   "items/chef_jacket/*"
+  ],
+  "title": "Chef's jacket",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "chinos",
+  "files": [
+   "items/chinos/*"
+  ],
+  "title": "Chinos",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "chiton_long",
+  "files": [
+   "items/chiton_long/*"
+  ],
+  "title": "Chiton, long Greek dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "choker_lace",
+  "files": [
+   "items/choker_lace/*"
+  ],
+  "title": "lace-choker",
+  "author": "punkduck",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/lacechoker.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "choli",
+  "files": [
+   "items/choli/*"
+  ],
+  "title": "Choli, short blouse",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "clipboard",
+  "files": [
+   "items/clipboard/*"
+  ],
+  "title": "Clipboard with a form",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "clogs",
+  "files": [
+   "items/clogs/*"
+  ],
+  "title": "Wooden clogs",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "coat_duffle",
+  "files": [
+   "items/coat_duffle/*"
+  ],
+  "title": "Duffle coat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "coat_frock",
+  "files": [
+   "items/coat_frock/*"
+  ],
+  "title": "Frock coat, open",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "coat_pea",
+  "files": [
+   "items/coat_pea/*"
+  ],
+  "title": "Pea coat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "coat_tails",
+  "files": [
+   "items/coat_tails/*"
+  ],
+  "title": "Tailcoat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "collar_spiked",
+  "files": [
+   "items/collar_spiked/*"
+  ],
+  "title": "Spiked leather collar",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "compression_shirt",
+  "files": [
+   "items/compression_shirt/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "corset_belt",
+  "files": [
+   "items/corset_belt/*"
+  ],
+  "title": "leather corset",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/leather_corset.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "cravat",
+  "files": [
+   "items/cravat/*"
+  ],
+  "title": "Cravat with a pin",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "crop_top",
+  "files": [
+   "items/crop_top/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "crown_gold",
+  "files": [
+   "items/crown_gold/*"
+  ],
+  "title": "Golden crown with stones",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "crown_thorns",
+  "files": [
+   "items/crown_thorns/*"
+  ],
+  "title": "Uncle_Joshi's_hat",
+  "author": "grinsegold",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/grinsegold_uncle_joshis_hat.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "crutch",
+  "files": [
+   "items/crutch/*"
+  ],
+  "title": "Forearm crutch",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "cup_coffee",
+  "files": [
+   "items/cup_coffee/*"
+  ],
+  "title": "Paper cup of coffee",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "dagger",
+  "files": [
+   "items/dagger/*"
+  ],
+  "title": "Dagger",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "denim_jacket",
+  "files": [
+   "items/denim_jacket/*"
+  ],
+  "title": "Denim jacket",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "denim_shorts",
+  "files": [
+   "items/denim_shorts/*"
+  ],
+  "title": "Denim shorts",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dirndl",
+  "files": [
+   "items/dirndl/*"
+  ],
+  "title": "Dirndl",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "doublet",
+  "files": [
+   "items/doublet/*"
+  ],
+  "title": "Doublet",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_black_lace",
+  "files": [
+   "items/dress_black_lace/*"
+  ],
+  "title": "Black dress with lace",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_bodycon",
+  "files": [
+   "items/dress_bodycon/*"
+  ],
+  "title": "Bodycon dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_bodycon_mini",
+  "files": [
+   "items/dress_bodycon_mini/*"
+  ],
+  "title": "Short bodycon dress, sleeveless",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_camisole",
+  "files": [
+   "items/dress_camisole/*"
+  ],
+  "title": "Camisole dress with full skirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_coral_ruffle",
+  "files": [
+   "items/dress_coral_ruffle/*"
+  ],
+  "title": "Bodice Dress with Lace Ruffle Skirt",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/bodice_dress_with_lace_ruffle_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_corset_puff",
+  "files": [
+   "items/dress_corset_puff/*"
+  ],
+  "title": "Puff Shoulder Dress",
+  "author": "MistressSaeko",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/puff_shoulder_dress.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_evening",
+  "files": [
+   "items/dress_evening/*"
+  ],
+  "title": "Evening dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_flapper",
+  "files": [
+   "items/dress_flapper/*"
+  ],
+  "title": "Flapper dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_frill_party",
+  "files": [
+   "items/dress_frill_party/*"
+  ],
+  "title": "Elvs Frilled party dress1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_frilled_party_dress1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_fringe_hippie",
+  "files": [
+   "items/dress_fringe_hippie/*"
+  ],
+  "title": "Elvs Fringe Hippy Dress1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_fringe_hippy_dress1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_fringe_suede",
+  "files": [
+   "items/dress_fringe_suede/*"
+  ],
+  "title": "Fringed suede dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_green_knit",
+  "files": [
+   "items/dress_green_knit/*"
+  ],
+  "title": "Elvs simple fashion dress2",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_simple_fashion_dress2.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_halter_belted",
+  "files": [
+   "items/dress_halter_belted/*"
+  ],
+  "title": "Belted halter dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_halter_knee",
+  "files": [
+   "items/dress_halter_knee/*"
+  ],
+  "title": "Knee-length halter dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_halter_long",
+  "files": [
+   "items/dress_halter_long/*"
+  ],
+  "title": "Long halter dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_handkerchief",
+  "files": [
+   "items/dress_handkerchief/*"
+  ],
+  "title": "Handkerchief halter dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_keyhole",
+  "files": [
+   "items/dress_keyhole/*"
+  ],
+  "title": "Keyhole Neck Dress",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/keyhole_neck_dress.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_lace_panel",
+  "files": [
+   "items/dress_lace_panel/*"
+  ],
+  "title": "black cocktail dress",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/black_cocktail_dress.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_leopard",
+  "files": [
+   "items/dress_leopard/*"
+  ],
+  "title": "Cut Outs Dress",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/cut_outs_dress.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_shift",
+  "files": [
+   "items/dress_shift/*"
+  ],
+  "title": "Sheath dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_shirt",
+  "files": [
+   "items/dress_shirt/*"
+  ],
+  "title": "Dress shirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_shirt_long",
+  "files": [
+   "items/dress_shirt_long/*"
+  ],
+  "title": "Shirt dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_sixties",
+  "files": [
+   "items/dress_sixties/*"
+  ],
+  "title": "Elvs simple 60s Dress1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_simple_60s_dress1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_slip",
+  "files": [
+   "items/dress_slip/*"
+  ],
+  "title": "Slip dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_strapless_floral",
+  "files": [
+   "items/dress_strapless_floral/*"
+  ],
+  "title": "Strapless Ruffle Top Dress",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/strapless_ruffle_top_dress.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_studded_grey",
+  "files": [
+   "items/dress_studded_grey/*"
+  ],
+  "title": "Fitted grey dress with studs",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_summer",
+  "files": [
+   "items/dress_summer/*"
+  ],
+  "title": "Summer dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_tennis",
+  "files": [
+   "items/dress_tennis/*"
+  ],
+  "title": "tennis dress",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/tennis_dress.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_tiered_floral",
+  "files": [
+   "items/dress_tiered_floral/*"
+  ],
+  "title": "Dress with Tiered Skirt",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/dress_with_tiered_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_tiered_halter",
+  "files": [
+   "items/dress_tiered_halter/*"
+  ],
+  "title": "Tiered halter dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_tshirt",
+  "files": [
+   "items/dress_tshirt/*"
+  ],
+  "title": "T-shirt dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_tube_knit",
+  "files": [
+   "items/dress_tube_knit/*"
+  ],
+  "title": "Tube dress ",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/tube_dress.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "dress_victorian",
+  "files": [
+   "items/dress_victorian/*"
+  ],
+  "title": "Victorian dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "dress_wrap",
+  "files": [
+   "items/dress_wrap/*"
+  ],
+  "title": "Wrap dress",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "durag",
+  "files": [
+   "items/durag/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "earmuffs",
+  "files": [
+   "items/earmuffs/*"
+  ],
+  "title": "Fluffy ear muffs",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "earrings_ball",
+  "files": [
+   "items/earrings_ball/*"
+  ],
+  "title": "Gold ball studs",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "earrings_diamond",
+  "files": [
+   "items/earrings_diamond/*"
+  ],
+  "title": "diamond ear-ring left 01",
+  "author": "wolgade",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/diamond_earring_left_01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "earrings_double_hoops",
+  "files": [
+   "items/earrings_double_hoops/*"
+  ],
+  "title": "Elvs Double Hoops",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_double_hoops.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "earrings_drop",
+  "files": [
+   "items/earrings_drop/*"
+  ],
+  "title": "Glass drop earrings",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "earrings_gem",
+  "files": [
+   "items/earrings_gem/*"
+  ],
+  "title": "Cut stone studs",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "earrings_hoops",
+  "files": [
+   "items/earrings_hoops/*"
+  ],
+  "title": "Gold hoops",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "earrings_hoops_large",
+  "files": [
+   "items/earrings_hoops_large/*"
+  ],
+  "title": "Large hoops",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "earrings_hoops_small",
+  "files": [
+   "items/earrings_hoops_small/*"
+  ],
+  "title": "Basic Earrings",
+  "author": "WojackOWL",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/basic_earrings.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "earrings_hoops_twist",
+  "files": [
+   "items/earrings_hoops_twist/*"
+  ],
+  "title": "Elvs Twisty Hoops1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_twisty_hoops1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "earrings_ladybug",
+  "files": [
+   "items/earrings_ladybug/*"
+  ],
+  "title": "Ladybug earrings",
+  "author": "culturalibre",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/ladybug_earrings.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "earrings_pearl",
+  "files": [
+   "items/earrings_pearl/*"
+  ],
+  "title": "Pearl Earrings",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/pearl_earrings.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "earrings_pearl_drop",
+  "files": [
+   "items/earrings_pearl_drop/*"
+  ],
+  "title": "Pearl-chain earrings",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/pearlchain_earrings.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "earrings_punk",
+  "files": [
+   "items/earrings_punk/*"
+  ],
+  "title": "Elvs F Earring Array1 L",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_f_earring_array1_l.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "earrings_studs",
+  "files": [
+   "items/earrings_studs/*"
+  ],
+  "title": "Earring Studs",
+  "author": "WojackOWL",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/earring_studs.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "electric_guitar",
+  "files": [
+   "items/electric_guitar/*"
+  ],
+  "title": "electric guitar",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/electric_guitar.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "eyepatch",
+  "files": [
+   "items/eyepatch/*"
+  ],
+  "title": "Eye patch, left eye",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "eyepatch_right",
+  "files": [
+   "items/eyepatch_right/*"
+  ],
+  "title": "Eye patch, right eye",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "faun_legs",
+  "files": [
+   "items/faun_legs/*"
+  ],
+  "title": "Faun legs",
+  "author": "culturalibre",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/faun_legs.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "fez",
+  "files": [
+   "items/fez/*"
+  ],
+  "title": "Fez with tassel",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "field_jacket",
+  "files": [
+   "items/field_jacket/*"
+  ],
+  "title": "male_casualsuit05",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/male_casualsuit05.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "field_jacket_set",
+  "files": [
+   "items/field_jacket_set/*"
+  ],
+  "title": "male_casualsuit05",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/male_casualsuit05.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "fins_diving",
+  "files": [
+   "items/fins_diving/*"
+  ],
+  "title": "Diving fins",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "fishing_hat",
+  "files": [
+   "items/fishing_hat/*"
+  ],
+  "title": "Fishing_Hat_01",
+  "author": "Mindfront (Sweden)",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/mindfront_fishing_hat_01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "fishing_rod",
+  "files": [
+   "items/fishing_rod/*"
+  ],
+  "title": "Fishing rod with reel",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "flannel_shirt",
+  "files": [
+   "items/flannel_shirt/*"
+  ],
+  "title": "Flannel shirt, open",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "flares_patched",
+  "files": [
+   "items/flares_patched/*"
+  ],
+  "title": "elvs_gored_elephantpant1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_gored_elephant_pants.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "flares_ruffled",
+  "files": [
+   "items/flares_ruffled/*"
+  ],
+  "title": "elvs_discopant_sruffle1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_disco_pants_single_ruffles.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "flats_bow",
+  "files": [
+   "items/flats_bow/*"
+  ],
+  "title": "Ballet Flats with Bows",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/ballet_flats_with_bows.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "flats_buckle",
+  "files": [
+   "items/flats_buckle/*"
+  ],
+  "title": "Elvs Flatshoe Buckle 1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_flatshoe_buckle_1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "flats_flower",
+  "files": [
+   "items/flats_flower/*"
+  ],
+  "title": "Ballet Flats with Flowers",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/ballet_flats_with_flowers.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "flats_gem",
+  "files": [
+   "items/flats_gem/*"
+  ],
+  "title": "Elvs Flatshoe Gemmed1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_flatshoe_gemmed1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "flats_leopard",
+  "files": [
+   "items/flats_leopard/*"
+  ],
+  "title": "Flats",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/flats.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "flats_suede",
+  "files": [
+   "items/flats_suede/*"
+  ],
+  "title": "Ballet Flats",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/ballet_flats.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "flip_flops",
+  "files": [
+   "items/flip_flops/*"
+  ],
+  "title": "Flip-flops",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "flower_crown",
+  "files": [
+   "items/flower_crown/*"
+  ],
+  "title": "Flower crown",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "football_pants",
+  "files": [
+   "items/football_pants/*"
+  ],
+  "title": "BTH Football Player Pants",
+  "author": "jwoodwor",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/bth_football_player_pants.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "gambeson",
+  "files": [
+   "items/gambeson/*"
+  ],
+  "title": "Gambeson",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "gi_jacket",
+  "files": [
+   "items/gi_jacket/*"
+  ],
+  "title": "Martial arts jacket with belt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "glasses_angular",
+  "files": [
+   "items/glasses_angular/*"
+  ],
+  "title": "Sagerfrog's Glasses 01",
+  "author": "spamrakuen",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/sagerfrogs_glasses_01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "glasses_aviator",
+  "files": [
+   "items/glasses_aviator/*"
+  ],
+  "title": "Aviator glasses",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "glasses_browline",
+  "files": [
+   "items/glasses_browline/*"
+  ],
+  "title": "Browline glasses",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "glasses_cateye",
+  "files": [
+   "items/glasses_cateye/*"
+  ],
+  "title": "Cat-eye glasses",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "glasses_classic",
+  "files": [
+   "items/glasses_classic/*"
+  ],
+  "title": "TBM Glasses Frames 01",
+  "author": "spamrakuen",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/tbm_glasses_frames_01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "glasses_halfrim",
+  "files": [
+   "items/glasses_halfrim/*"
+  ],
+  "title": "Sagerfrog's Glasses 03",
+  "author": "spamrakuen",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/sagerfrogs_glasses_03.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "glasses_monocle",
+  "files": [
+   "items/glasses_monocle/*"
+  ],
+  "title": "Monocle on a chain",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "glasses_rectangle",
+  "files": [
+   "items/glasses_rectangle/*"
+  ],
+  "title": "Rectangular metal glasses",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "glasses_rimless",
+  "files": [
+   "items/glasses_rimless/*"
+  ],
+  "title": "Sagerfrog's Glasses 04",
+  "author": "spamrakuen",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/sagerfrogs_glasses_04.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "glasses_round",
+  "files": [
+   "items/glasses_round/*"
+  ],
+  "title": "Round wire glasses",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "glasses_round_shades",
+  "files": [
+   "items/glasses_round_shades/*"
+  ],
+  "title": "Round Glasses - Leopard",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/round_glasses_leopard.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "glasses_slim",
+  "files": [
+   "items/glasses_slim/*"
+  ],
+  "title": "Sagerfrog's Glasses 02",
+  "author": "spamrakuen",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/sagerfrogs_glasses_02.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "glasses_square",
+  "files": [
+   "items/glasses_square/*"
+  ],
+  "title": "Square black glasses",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "glasses_tortoise",
+  "files": [
+   "items/glasses_tortoise/*"
+  ],
+  "title": "Tortoiseshell glasses",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "gloves_boxing",
+  "files": [
+   "items/gloves_boxing/*"
+  ],
+  "title": "Boxing gloves",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "gloves_fingerless",
+  "files": [
+   "items/gloves_fingerless/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "gloves_gauntlet",
+  "files": [
+   "items/gloves_gauntlet/*"
+  ],
+  "title": "Gloves_Medium",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_gloves_medium.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "gloves_hero",
+  "files": [
+   "items/gloves_hero/*"
+  ],
+  "title": "hero-heroine_gloves_1",
+  "author": "Unknown",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/culturalibre_hero-heroine_gloves_1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "gloves_knit",
+  "files": [
+   "items/gloves_knit/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "gloves_leather",
+  "files": [
+   "items/gloves_leather/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "gloves_long",
+  "files": [
+   "items/gloves_long/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "gloves_medical",
+  "files": [
+   "items/gloves_medical/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "gloves_mma",
+  "files": [
+   "items/gloves_mma/*"
+  ],
+  "title": "mma_gloves",
+  "author": "Unknown",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/learning_mma_fighting_gloves.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "gloves_tactical",
+  "files": [
+   "items/gloves_tactical/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "gloves_work",
+  "files": [
+   "items/gloves_work/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "goggles_flying",
+  "files": [
+   "items/goggles_flying/*"
+  ],
+  "title": "Flying goggles",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "goggles_flying_black",
+  "files": [
+   "items/goggles_flying_black/*"
+  ],
+  "title": "Flying goggles, black",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "goggles_forehead",
+  "files": [
+   "items/goggles_forehead/*"
+  ],
+  "title": "Goggles pushed up on the forehead",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "goggles_safety",
+  "files": [
+   "items/goggles_safety/*"
+  ],
+  "title": "Elvs Covid Goggles1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_covid_goggles1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "goggles_swim",
+  "files": [
+   "items/goggles_swim/*"
+  ],
+  "title": "Goggles",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/swimming_goggles.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "gown_ball",
+  "files": [
+   "items/gown_ball/*"
+  ],
+  "title": "Ball gown",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "gown_fluted",
+  "files": [
+   "items/gown_fluted/*"
+  ],
+  "title": "Halter Dress with Fluted Skirt",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/halter_dress_with_fluted_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail; without the painted crinkles"
+ },
+ {
+  "id": "gown_judge",
+  "files": [
+   "items/gown_judge/*"
+  ],
+  "title": "Judge's gown",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "gown_medieval",
+  "files": [
+   "items/gown_medieval/*"
+  ],
+  "title": "Medieval Dress (non-historical)",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/medieval_dress_nonhistorical.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "gown_navy",
+  "files": [
+   "items/gown_navy/*"
+  ],
+  "title": "Evening gown",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/evening_gown.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hair_flower",
+  "files": [
+   "items/hair_flower/*"
+  ],
+  "title": "Flower in the hair",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hair_ribbon",
+  "files": [
+   "items/hair_ribbon/*"
+  ],
+  "title": "Hair ribbon with a bow",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hairband",
+  "files": [
+   "items/hairband/*"
+  ],
+  "title": "Hair band (Alice band)",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hakama",
+  "files": [
+   "items/hakama/*"
+  ],
+  "title": "Hakama",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "halter_top",
+  "files": [
+   "items/halter_top/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "hammer",
+  "files": [
+   "items/hammer/*"
+  ],
+  "title": "Claw hammer",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hanbok",
+  "files": [
+   "items/hanbok/*"
+  ],
+  "title": "Hanbok",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "hanfu",
+  "files": [
+   "items/hanfu/*"
+  ],
+  "title": "Hanfu",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "haori",
+  "files": [
+   "items/haori/*"
+  ],
+  "title": "Haori",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "hat_bearskin",
+  "files": [
+   "items/hat_bearskin/*"
+  ],
+  "title": "Bearskin of a palace guard",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_beret",
+  "files": [
+   "items/hat_beret/*"
+  ],
+  "title": "Beret",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_beret_military",
+  "files": [
+   "items/hat_beret_military/*"
+  ],
+  "title": "Military beret",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_bowler",
+  "files": [
+   "items/hat_bowler/*"
+  ],
+  "title": "cl_bowler_hat",
+  "author": "culturalibre",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/culturalibre_cl_bowler_hat.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hat_chef",
+  "files": [
+   "items/hat_chef/*"
+  ],
+  "title": "Elvs Unisex Chef Hat 1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_unisex_chef_hat_1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hat_cloche",
+  "files": [
+   "items/hat_cloche/*"
+  ],
+  "title": "Cloche_Hat",
+  "author": "AEthelraed_Unraed",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/aethelraed_unraed_cloche_hat.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hat_cowboy",
+  "files": [
+   "items/hat_cowboy/*"
+  ],
+  "title": "Cowboy hat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_cowboy_black",
+  "files": [
+   "items/hat_cowboy_black/*"
+  ],
+  "title": "Black cowboy hat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_fedora",
+  "files": [
+   "items/hat_fedora/*"
+  ],
+  "title": "fedora",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/fedora01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hat_jester",
+  "files": [
+   "items/hat_jester/*"
+  ],
+  "title": "Jester cap with bells",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_knit_fold",
+  "files": [
+   "items/hat_knit_fold/*"
+  ],
+  "title": "Knitted_Hat_01",
+  "author": "Mindfront (Sweden)",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/mindfront_knitted_hat_01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hat_mortarboard",
+  "files": [
+   "items/hat_mortarboard/*"
+  ],
+  "title": "Graduation cap with tassel",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_nemes",
+  "files": [
+   "items/hat_nemes/*"
+  ],
+  "title": "Striped head cloth of a pharaoh",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_santa",
+  "files": [
+   "items/hat_santa/*"
+  ],
+  "title": "xmascap",
+  "author": "Joel Palmius",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/joepal_xmas_cap.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hat_shako",
+  "files": [
+   "items/hat_shako/*"
+  ],
+  "title": "Shako with plate and plume",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_sherpa",
+  "files": [
+   "items/hat_sherpa/*"
+  ],
+  "title": "Sherpa_Hat",
+  "author": "Mindfront (Sweden)",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/mindfront_sherpa_hat.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hat_skullcap",
+  "files": [
+   "items/hat_skullcap/*"
+  ],
+  "title": "Skullcap",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_straw_wide",
+  "files": [
+   "items/hat_straw_wide/*"
+  ],
+  "title": "Wide straw hat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_top",
+  "files": [
+   "items/hat_top/*"
+  ],
+  "title": "tophat1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_tophat1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hat_tricorn",
+  "files": [
+   "items/hat_tricorn/*"
+  ],
+  "title": "Tricorn hat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_trilby",
+  "files": [
+   "items/hat_trilby/*"
+  ],
+  "title": "m_trilby_hat",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_male_trilby_hat.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hat_turban",
+  "files": [
+   "items/hat_turban/*"
+  ],
+  "title": "Turban",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_turban_jewel",
+  "files": [
+   "items/hat_turban_jewel/*"
+  ],
+  "title": "Turban with jewel and plume",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_ushanka",
+  "files": [
+   "items/hat_ushanka/*"
+  ],
+  "title": "Fur hat with ear flaps",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_wide",
+  "files": [
+   "items/hat_wide/*"
+  ],
+  "title": "Flat hat with a wide brim",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "hat_witch",
+  "files": [
+   "items/hat_witch/*"
+  ],
+  "title": "witchy_hat1_elv",
+  "author": "Unknown",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_witchy_hallows_hat1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hat_wizard",
+  "files": [
+   "items/hat_wizard/*"
+  ],
+  "title": "wizard_hat",
+  "author": "MGgames",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/maciekg_wizard_hat.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "head_fins",
+  "files": [
+   "items/head_fins/*"
+  ],
+  "title": "Elvs Head Fins 1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_head_fins_1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "head_mirror",
+  "files": [
+   "items/head_mirror/*"
+  ],
+  "title": "Head Mirror",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/head_mirror.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "headband",
+  "files": [
+   "items/headband/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "headphones",
+  "files": [
+   "items/headphones/*"
+  ],
+  "title": "Headphones",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "headscarf",
+  "files": [
+   "items/headscarf/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "headset",
+  "files": [
+   "items/headset/*"
+  ],
+  "title": "Wireless Headset",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/wireless_headset.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "headset_gaming",
+  "files": [
+   "items/headset_gaming/*"
+  ],
+  "title": "Gaming headset with microphone",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "heels_block",
+  "files": [
+   "items/heels_block/*"
+  ],
+  "title": "Block-heel pumps",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "heels_kitten",
+  "files": [
+   "items/heels_kitten/*"
+  ],
+  "title": "Kitten heels",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "heels_platform",
+  "files": [
+   "items/heels_platform/*"
+  ],
+  "title": "Platform heels",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "heels_pump",
+  "files": [
+   "items/heels_pump/*"
+  ],
+  "title": "High-heeled pumps",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "heels_strap",
+  "files": [
+   "items/heels_strap/*"
+  ],
+  "title": "Strappy heels",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "heels_wedge",
+  "files": [
+   "items/heels_wedge/*"
+  ],
+  "title": "Rope wedge sandals",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "helmet_army_net",
+  "files": [
+   "items/helmet_army_net/*"
+  ],
+  "title": "M1Helmet",
+  "author": "MrGreaterThan",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/mrgreaterthan_m1_helmet.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "helmet_brodie",
+  "files": [
+   "items/helmet_brodie/*"
+  ],
+  "title": "Steel helmet of the First World War",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "helmet_combat",
+  "files": [
+   "items/helmet_combat/*"
+  ],
+  "title": "Modern combat helmet",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "helmet_combat_black",
+  "files": [
+   "items/helmet_combat_black/*"
+  ],
+  "title": "Black tactical helmet",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "helmet_corinthian",
+  "files": [
+   "items/helmet_corinthian/*"
+  ],
+  "title": "Corinthian_helmet",
+  "author": "grinsegold",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/grinsegold_corinthian_helmet.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "helmet_firefighter",
+  "files": [
+   "items/helmet_firefighter/*"
+  ],
+  "title": "Firefighter helmet",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "helmet_football",
+  "files": [
+   "items/helmet_football/*"
+  ],
+  "title": "American football helmet",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "helmet_galea",
+  "files": [
+   "items/helmet_galea/*"
+  ],
+  "title": "Roman helmet with a red crest",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "helmet_great",
+  "files": [
+   "items/helmet_great/*"
+  ],
+  "title": "Great helm",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "helmet_hardhat",
+  "files": [
+   "items/helmet_hardhat/*"
+  ],
+  "title": "Construction helmet",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "helmet_hardhat_white",
+  "files": [
+   "items/helmet_hardhat_white/*"
+  ],
+  "title": "White site helmet",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "helmet_horned_black",
+  "files": [
+   "items/helmet_horned_black/*"
+  ],
+  "title": "warrior_helmet_02",
+  "author": "culturalibre",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/culturalibre_warrior_helmet_02.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "helmet_motorcycle",
+  "files": [
+   "items/helmet_motorcycle/*"
+  ],
+  "title": "motorcyclehelmet",
+  "author": "culturalibre",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/culturalibre_motorcycle_helmet.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "helmet_nasal",
+  "files": [
+   "items/helmet_nasal/*"
+  ],
+  "title": "casco_templario",
+  "author": "Unknown",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/javherre_casco_caballero_templario_templar_knight_helmet.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "helmet_pilot",
+  "files": [
+   "items/helmet_pilot/*"
+  ],
+  "title": "Helmet of a jet pilot",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "helmet_pith",
+  "files": [
+   "items/helmet_pith/*"
+  ],
+  "title": "pith_helmet",
+  "author": "DredNicolson",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/drednicolson_pith_helmet.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "helmet_riding",
+  "files": [
+   "items/helmet_riding/*"
+  ],
+  "title": "riding_helmet",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_riding_helmet.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "helmet_skull",
+  "files": [
+   "items/helmet_skull/*"
+  ],
+  "title": "skull_helmet",
+  "author": "culturalibre",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/culturalibre_skull_helmet.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "helmet_space",
+  "files": [
+   "items/helmet_space/*"
+  ],
+  "title": "Space helmet with clear visor",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "helmet_steel",
+  "files": [
+   "items/helmet_steel/*"
+  ],
+  "title": "M1951-72",
+  "author": "JALdMIC",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/jaldmic_m1951_72.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "helmet_timetrial",
+  "files": [
+   "items/helmet_timetrial/*"
+  ],
+  "title": "BikeHelmet",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_bicycle_helmet_time_trial_aero_helmet.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "helmet_viking",
+  "files": [
+   "items/helmet_viking/*"
+  ],
+  "title": "helmet_horn",
+  "author": "MGgames",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/maciekg_horned_helmet.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hero_suit_armored",
+  "files": [
+   "items/hero_suit_armored/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "hero_suit_classic",
+  "files": [
+   "items/hero_suit_classic/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "hero_suit_dark",
+  "files": [
+   "items/hero_suit_dark/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "hero_suit_light",
+  "files": [
+   "items/hero_suit_light/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "high_waist_briefs",
+  "files": [
+   "items/high_waist_briefs/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "hijab",
+  "files": [
+   "items/hijab/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "hipster",
+  "files": [
+   "items/hipster/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "hood_monk",
+  "files": [
+   "items/hood_monk/*"
+  ],
+  "title": "Monks Hood",
+  "author": "Donitz",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/donitz_monk_robe_hood.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hoodie",
+  "files": [
+   "items/hoodie/*"
+  ],
+  "title": "Hoodie",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "hoodie_navy",
+  "files": [
+   "items/hoodie_navy/*"
+  ],
+  "title": "ladieshoodiedown1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_hooded_sweat_jacket1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hoodie_zip",
+  "files": [
+   "items/hoodie_zip/*"
+  ],
+  "title": "Zip hoodie",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "horn_unicorn",
+  "files": [
+   "items/horn_unicorn/*"
+  ],
+  "title": "Elvs Unicorn horn 1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_unicorn_horn_1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "horns_gazelle",
+  "files": [
+   "items/horns_gazelle/*"
+  ],
+  "title": "Elvs Gazelle horns1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_gazelle_horns1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "horns_longhorn",
+  "files": [
+   "items/horns_longhorn/*"
+  ],
+  "title": "Elvs Longhorn steer horns1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_longhorn_steer_horns1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "horns_ridged",
+  "files": [
+   "items/horns_ridged/*"
+  ],
+  "title": "Elvs Gazelle horns 2",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_gazelle_horns_2.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "hospital_gown",
+  "files": [
+   "items/hospital_gown/*"
+  ],
+  "title": "Hospital gown",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "jacket_dinner",
+  "files": [
+   "items/jacket_dinner/*"
+  ],
+  "title": "Suit_Dinner_Jacket",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_suit_with_dinner_jacket.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "jacket_double_breasted",
+  "files": [
+   "items/jacket_double_breasted/*"
+  ],
+  "title": "Suit_Double_Breasted",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_male_double-breasted_suit.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "jacket_paramedic",
+  "files": [
+   "items/jacket_paramedic/*"
+  ],
+  "title": "EMT Uniform Jacket",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/emt_uniform_jacket.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "jacket_varsity",
+  "files": [
+   "items/jacket_varsity/*"
+  ],
+  "title": "Varsity jacket",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "jacket_women",
+  "files": [
+   "items/jacket_women/*"
+  ],
+  "title": "Fem_Suit2",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_female_suit_2.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "jeans",
+  "files": [
+   "items/jeans/*"
+  ],
+  "title": "Jeans",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "jeans_belted",
+  "files": [
+   "items/jeans_belted/*"
+  ],
+  "title": "mens_elv_jeans1f",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_jeans_bootcut.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "jeans_classic",
+  "files": [
+   "items/jeans_classic/*"
+  ],
+  "title": "male-classic-jeans",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_male_classic_jeans.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "jeans_cropped",
+  "files": [
+   "items/jeans_cropped/*"
+  ],
+  "title": "Elvs Zombie killer Jeans",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_zombie_killer_jeans.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "jeans_grey",
+  "files": [
+   "items/jeans_grey/*"
+  ],
+  "title": "male_casualsuit01",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/male_casualsuit01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "jeans_grimy",
+  "files": [
+   "items/jeans_grimy/*"
+  ],
+  "title": "M_Trousers_01",
+  "author": "Mindfront (Sweden)",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/mindfront_male_trousers_1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "jeans_patched",
+  "files": [
+   "items/jeans_patched/*"
+  ],
+  "title": "F_Trousers_01",
+  "author": "Mindfront (Sweden)",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/mindfront_female_trousers_1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "jeans_skinny_blue",
+  "files": [
+   "items/jeans_skinny_blue/*"
+  ],
+  "title": "female_casualsuit01",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/female_casualsuit01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "jeans_tight",
+  "files": [
+   "items/jeans_tight/*"
+  ],
+  "title": "Tightjeans",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_female_tight_jeans.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "jeans_washed",
+  "files": [
+   "items/jeans_washed/*"
+  ],
+  "title": "male_casualsuit02",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/male_casualsuit02.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "jersey_basketball",
+  "files": [
+   "items/jersey_basketball/*"
+  ],
+  "title": "Basketball jersey",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "jersey_hockey",
+  "files": [
+   "items/jersey_hockey/*"
+  ],
+  "title": "Ice hockey jersey",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "joggers",
+  "files": [
+   "items/joggers/*"
+  ],
+  "title": "Joggers",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "jumpsuit",
+  "files": [
+   "items/jumpsuit/*"
+  ],
+  "title": "Jumpsuit",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "kabuto",
+  "files": [
+   "items/kabuto/*"
+  ],
+  "title": "Samurai helmet (kabuto)",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "kaftan",
+  "files": [
+   "items/kaftan/*"
+  ],
+  "title": "Kaftan",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "keffiyeh",
+  "files": [
+   "items/keffiyeh/*"
+  ],
+  "title": "Keffiyeh with a black cord",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "kilt",
+  "files": [
+   "items/kilt/*"
+  ],
+  "title": "Kilt with sporran",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "kimono",
+  "files": [
+   "items/kimono/*"
+  ],
+  "title": "Kimono",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "kurta",
+  "files": [
+   "items/kurta/*"
+  ],
+  "title": "Kurta",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "lab_coat",
+  "files": [
+   "items/lab_coat/*"
+  ],
+  "title": "Lab coat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "lab_coat_open",
+  "files": [
+   "items/lab_coat_open/*"
+  ],
+  "title": "Open lab coat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "lantern",
+  "files": [
+   "items/lantern/*"
+  ],
+  "title": "Oil lantern",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "leather_jacket",
+  "files": [
+   "items/leather_jacket/*"
+  ],
+  "title": "Biker jacket",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "leg_warmers",
+  "files": [
+   "items/leg_warmers/*"
+  ],
+  "title": "Leg_Warmer_Socks",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_leg_warmer_socks.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "leggings",
+  "files": [
+   "items/leggings/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "leggings_capri",
+  "files": [
+   "items/leggings_capri/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "leggings_leather",
+  "files": [
+   "items/leggings_leather/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "leggings_trimmed",
+  "files": [
+   "items/leggings_trimmed/*"
+  ],
+  "title": "female_sportsuit01",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/female_sportsuit01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "leotard",
+  "files": [
+   "items/leotard/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "long_coat",
+  "files": [
+   "items/long_coat/*"
+  ],
+  "title": "Long coat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "longsleeve",
+  "files": [
+   "items/longsleeve/*"
+  ],
+  "title": "Long-sleeved T-shirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "longsleeve_blue",
+  "files": [
+   "items/longsleeve_blue/*"
+  ],
+  "title": "male_casualsuit02",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/male_casualsuit02.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "mace",
+  "files": [
+   "items/mace/*"
+  ],
+  "title": "Flanged mace",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "mask_diving",
+  "files": [
+   "items/mask_diving/*"
+  ],
+  "title": "Diving mask",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "mask_domino",
+  "files": [
+   "items/mask_domino/*"
+  ],
+  "title": "hero_mask_3",
+  "author": "culturalibre",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/culturalibre_hero_mask_3.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "mask_gas",
+  "files": [
+   "items/mask_gas/*"
+  ],
+  "title": "Gas mask with filter",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "mask_medical_flat",
+  "files": [
+   "items/mask_medical_flat/*"
+  ],
+  "title": "Munskydd",
+  "author": "Joel Palmius",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/joepal_medical_mouth_protection.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "mask_plague",
+  "files": [
+   "items/mask_plague/*"
+  ],
+  "title": "Beak mask of a plague doctor",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "mask_respirator",
+  "files": [
+   "items/mask_respirator/*"
+  ],
+  "title": "Elvs Covid Mask1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_covid_mask1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "mask_sack",
+  "files": [
+   "items/mask_sack/*"
+  ],
+  "title": "Sack mask with a rope",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "medal_ribbon",
+  "files": [
+   "items/medal_ribbon/*"
+  ],
+  "title": "MakeHuman Medal",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/makehuman_medal.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "microphone",
+  "files": [
+   "items/microphone/*"
+  ],
+  "title": "microphone",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/microphone.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "mittens",
+  "files": [
+   "items/mittens/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "mob_cap",
+  "files": [
+   "items/mob_cap/*"
+  ],
+  "title": "Mob cap with frill",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "monk_habit",
+  "files": [
+   "items/monk_habit/*"
+  ],
+  "title": "Monks Robe",
+  "author": "Donitz",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/donitz_monk_robe.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "necklace_beads",
+  "files": [
+   "items/necklace_beads/*"
+  ],
+  "title": "Long wooden beads",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "necklace_coin",
+  "files": [
+   "items/necklace_coin/*"
+  ],
+  "title": "Fine chain with a coin",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "necklace_curb",
+  "files": [
+   "items/necklace_curb/*"
+  ],
+  "title": "Silver curb chain",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "necklace_gold",
+  "files": [
+   "items/necklace_gold/*"
+  ],
+  "title": "Gold chain",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "necklace_goth",
+  "files": [
+   "items/necklace_goth/*"
+  ],
+  "title": "Elvs Goth Statement Necklace1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_goth_statement_necklace1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "necklace_heart",
+  "files": [
+   "items/necklace_heart/*"
+  ],
+  "title": "Chunky Chain~Heart Necklace",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/chunky_chainheart_necklace.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "necklace_infinity",
+  "files": [
+   "items/necklace_infinity/*"
+  ],
+  "title": "Infinity love necklace",
+  "author": "culturalibre",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/infinity_love_necklace.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "necklace_pearl",
+  "files": [
+   "items/necklace_pearl/*"
+  ],
+  "title": "Pearl Necklace",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/pearl_necklace.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "necklace_pearl_twist",
+  "files": [
+   "items/necklace_pearl_twist/*"
+  ],
+  "title": "twisted pearl necklace",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/twisted_pearl_necklace.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "necklace_pendant",
+  "files": [
+   "items/necklace_pendant/*"
+  ],
+  "title": "Fine chain with a blue stone",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "necklace_tags",
+  "files": [
+   "items/necklace_tags/*"
+  ],
+  "title": "Identity tags",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "nightgown",
+  "files": [
+   "items/nightgown/*"
+  ],
+  "title": "Nightgown",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "overalls_denim",
+  "files": [
+   "items/overalls_denim/*"
+  ],
+  "title": "male_worksuit01",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/male_worksuit01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "overcoat",
+  "files": [
+   "items/overcoat/*"
+  ],
+  "title": "Overcoat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "oxford_shoes",
+  "files": [
+   "items/oxford_shoes/*"
+  ],
+  "title": "Shoes Oxford male",
+  "author": "Mindfront",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/shoes_oxford_male.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "parka",
+  "files": [
+   "items/parka/*"
+  ],
+  "title": "Parka",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "phone",
+  "files": [
+   "items/phone/*"
+  ],
+  "title": "Mobile phone",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "piercing_face_set",
+  "files": [
+   "items/piercing_face_set/*"
+  ],
+  "title": "Elvs M Facial Jewel Array1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_m_facial_jewel_array1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "piercing_nose_ring",
+  "files": [
+   "items/piercing_nose_ring/*"
+  ],
+  "title": "Nose Ring Right",
+  "author": "WojackOWL",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/nose_ring_right.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "piercing_septum",
+  "files": [
+   "items/piercing_septum/*"
+  ],
+  "title": "Nose Ring Center",
+  "author": "WojackOWL",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/nose_ring_center.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "pistol",
+  "files": [
+   "items/pistol/*"
+  ],
+  "title": "Pistol",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "polo_shirt",
+  "files": [
+   "items/polo_shirt/*"
+  ],
+  "title": "Polo shirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "poncho",
+  "files": [
+   "items/poncho/*"
+  ],
+  "title": "Wool poncho",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "puffer_jacket",
+  "files": [
+   "items/puffer_jacket/*"
+  ],
+  "title": "Puffer jacket",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "pyjama_top",
+  "files": [
+   "items/pyjama_top/*"
+  ],
+  "title": "Pyjama shirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "pyjama_trousers",
+  "files": [
+   "items/pyjama_trousers/*"
+  ],
+  "title": "Pyjama trousers",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "qipao_dragon",
+  "files": [
+   "items/qipao_dragon/*"
+  ],
+  "title": "Elvs Fashion Stylized Qipoa1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_fashion_stylized_qipoa1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "qipao_midi",
+  "files": [
+   "items/qipao_midi/*"
+  ],
+  "title": "Qipao",
+  "author": "MistressSaeko",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/middle_length_qipao.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "quiver",
+  "files": [
+   "items/quiver/*"
+  ],
+  "title": "Quiver with arrows",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "racing_overall",
+  "files": [
+   "items/racing_overall/*"
+  ],
+  "title": "Elvs Racing Fire suit Male1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_racing_fire_suit_male1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "racing_suit",
+  "files": [
+   "items/racing_suit/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "raincoat",
+  "files": [
+   "items/raincoat/*"
+  ],
+  "title": "Raincoat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "rash_guard",
+  "files": [
+   "items/rash_guard/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "riding_breeches",
+  "files": [
+   "items/riding_breeches/*"
+  ],
+  "title": "Riding Breeches",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/riding_breeches.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "rifle",
+  "files": [
+   "items/rifle/*"
+  ],
+  "title": "Rifle",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "ring_band",
+  "files": [
+   "items/ring_band/*"
+  ],
+  "title": "Gold wedding band",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "ring_diamond",
+  "files": [
+   "items/ring_diamond/*"
+  ],
+  "title": "Diamond Ring 1.5 Carat - Left",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/diamond_ring_15_carat_left.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "ring_signet",
+  "files": [
+   "items/ring_signet/*"
+  ],
+  "title": "Signet ring",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "ring_solitaire",
+  "files": [
+   "items/ring_solitaire/*"
+  ],
+  "title": "Ring with a cut stone",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "ring_wedding_set",
+  "files": [
+   "items/ring_wedding_set/*"
+  ],
+  "title": "Diamond Ring and Wedding Band",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/diamond_ring_and_wedding_band.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "rings_silver",
+  "files": [
+   "items/rings_silver/*"
+  ],
+  "title": "Silver rings on both hands",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "robe_hooded",
+  "files": [
+   "items/robe_hooded/*"
+  ],
+  "title": "Hooded robe",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "robe_wizard",
+  "files": [
+   "items/robe_wizard/*"
+  ],
+  "title": "Wizard robe",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "robot_arm_left",
+  "files": [
+   "items/robot_arm_left/*"
+  ],
+  "title": "Punkducks Zombie killer bionic left arm",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkducks_zombie_killer_bionic_left_arm.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "robot_arm_right",
+  "files": [
+   "items/robot_arm_right/*"
+  ],
+  "title": "Bionic right arm",
+  "author": "culturalibre",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/bionic_right_arm.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "ruff",
+  "files": [
+   "items/ruff/*"
+  ],
+  "title": "Pleated ruff collar",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "running_tights",
+  "files": [
+   "items/running_tights/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "salwar",
+  "files": [
+   "items/salwar/*"
+  ],
+  "title": "Salwar, loose trousers",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "sandals",
+  "files": [
+   "items/sandals/*"
+  ],
+  "title": "Two-strap sandals",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sandals_blue",
+  "files": [
+   "items/sandals_blue/*"
+  ],
+  "title": "Elvs Male Flip Flop Sandals1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_male_flip_flop_sandals1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "sandals_gladiator",
+  "files": [
+   "items/sandals_gladiator/*"
+  ],
+  "title": "Elvs Caesar Sandals1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_caesar_sandals1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "sandals_strappy",
+  "files": [
+   "items/sandals_strappy/*"
+  ],
+  "title": "Leather strap sandals",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sari",
+  "files": [
+   "items/sari/*"
+  ],
+  "title": "Sari",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "sarong_wrap",
+  "files": [
+   "items/sarong_wrap/*"
+  ],
+  "title": "Sarong Cover up1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/sarong_cover_up1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "scarf_wool",
+  "files": [
+   "items/scarf_wool/*"
+  ],
+  "title": "Wool scarf",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "scifi_fighter",
+  "files": [
+   "items/scifi_fighter/*"
+  ],
+  "title": "Glactic_Warrior_02",
+  "author": "unknown",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/thegreatengineer_galactic_warrior_uniform.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "scifi_suit_exo",
+  "files": [
+   "items/scifi_suit_exo/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "scifi_suit_medic",
+  "files": [
+   "items/scifi_suit_medic/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "scifi_suit_pilot",
+  "files": [
+   "items/scifi_suit_pilot/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "scifi_suit_stealth",
+  "files": [
+   "items/scifi_suit_stealth/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "scrubs_top",
+  "files": [
+   "items/scrubs_top/*"
+  ],
+  "title": "Scrubs Shirt",
+  "author": "WojackOWL",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/scrubs_shirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "scrubs_top_purple",
+  "files": [
+   "items/scrubs_top_purple/*"
+  ],
+  "title": "Harvey_Female_scrubtop2",
+  "author": "callharvey3d",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/harveyfemalescrubtop2.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "scrubs_trousers",
+  "files": [
+   "items/scrubs_trousers/*"
+  ],
+  "title": "Scrub Pants",
+  "author": "WojackOWL",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/scrub_pants.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "scrubs_trousers_purple",
+  "files": [
+   "items/scrubs_trousers_purple/*"
+  ],
+  "title": "Harvey_Female_scrubbottoms2",
+  "author": "callharvey3d",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/harveyfemalescrubbottoms2.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "serape",
+  "files": [
+   "items/serape/*"
+  ],
+  "title": "Serape, striped blanket poncho",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "sherwani",
+  "files": [
+   "items/sherwani/*"
+  ],
+  "title": "Sherwani",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "shield_knight",
+  "files": [
+   "items/shield_knight/*"
+  ],
+  "title": "Knight's shield with a cross",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "shield_round",
+  "files": [
+   "items/shield_round/*"
+  ],
+  "title": "Round wooden shield",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "shirt_and_tie",
+  "files": [
+   "items/shirt_and_tie/*"
+  ],
+  "title": "mens_shirt_tie_tuck_elv1f",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_male_shirt_tie_tucked1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shirt_black_casual",
+  "files": [
+   "items/shirt_black_casual/*"
+  ],
+  "title": "mens_shirt_untuck_elvbhp1f",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_male_shirt_untucked_bd1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shirt_boho",
+  "files": [
+   "items/shirt_boho/*"
+  ],
+  "title": "mens_boho_top1elv",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_male_boho_top1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shirt_denim_blue",
+  "files": [
+   "items/shirt_denim_blue/*"
+  ],
+  "title": "male_casualsuit01",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/male_casualsuit01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "shirt_henley_grey",
+  "files": [
+   "items/shirt_henley_grey/*"
+  ],
+  "title": "Polo t-shirt",
+  "author": "Namuhekam",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/namuhekam_male_polo_shirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shirt_striped",
+  "files": [
+   "items/shirt_striped/*"
+  ],
+  "title": "male_casualsuit03",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/male_casualsuit03.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "shirt_striped_fitted",
+  "files": [
+   "items/shirt_striped_fitted/*"
+  ],
+  "title": "female_elegantsuit01",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/female_elegantsuit01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "shoes_brogue",
+  "files": [
+   "items/shoes_brogue/*"
+  ],
+  "title": "Brogues",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "shoes_cycling",
+  "files": [
+   "items/shoes_cycling/*"
+  ],
+  "title": "cycling shoes",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/cycling_shoes.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shoes_deck",
+  "files": [
+   "items/shoes_deck/*"
+  ],
+  "title": "Deck shoes",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "shoes_derby",
+  "files": [
+   "items/shoes_derby/*"
+  ],
+  "title": "Derby shoes",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "shoes_derby_brown",
+  "files": [
+   "items/shoes_derby_brown/*"
+  ],
+  "title": "shoes01",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/shoes01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shoes_espadrille",
+  "files": [
+   "items/shoes_espadrille/*"
+  ],
+  "title": "Espadrilles",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "shoes_flats",
+  "files": [
+   "items/shoes_flats/*"
+  ],
+  "title": "Ballet flats",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "shoes_loafer",
+  "files": [
+   "items/shoes_loafer/*"
+  ],
+  "title": "Penny loafers",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "shoes_loafer_classic",
+  "files": [
+   "items/shoes_loafer_classic/*"
+  ],
+  "title": "Men's Loafers",
+  "author": "MargaretToigo",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/mens_loafers.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "shoes_maryjane",
+  "files": [
+   "items/shoes_maryjane/*"
+  ],
+  "title": "Mary Janes",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "shoes_maryjane_platform",
+  "files": [
+   "items/shoes_maryjane_platform/*"
+  ],
+  "title": "Platform Mary Janes",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "shoes_monk_strap",
+  "files": [
+   "items/shoes_monk_strap/*"
+  ],
+  "title": "Shoes Monk Strap male",
+  "author": "Mindfront",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/shoes_monk_strap_male.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shoes_oxford",
+  "files": [
+   "items/shoes_oxford/*"
+  ],
+  "title": "Oxford shoes",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "shoes_running_black",
+  "files": [
+   "items/shoes_running_black/*"
+  ],
+  "title": "Running Shoes 01",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/running_shoes_01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shoes_tbar",
+  "files": [
+   "items/shoes_tbar/*"
+  ],
+  "title": "T-Bar",
+  "author": "Cortu",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/tbar.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shoes_tennis",
+  "files": [
+   "items/shoes_tennis/*"
+  ],
+  "title": "tennis shoes",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/tennis_shoes.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shorts_bermuda",
+  "files": [
+   "items/shorts_bermuda/*"
+  ],
+  "title": "Bermuda shorts",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "shorts_chain",
+  "files": [
+   "items/shorts_chain/*"
+  ],
+  "title": "mens_trouser_short_elv1crf",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_male_trouser_short_1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shorts_denim_dark",
+  "files": [
+   "items/shorts_denim_dark/*"
+  ],
+  "title": "ShortJeans",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_female_short_jeans.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shorts_denim_washed",
+  "files": [
+   "items/shorts_denim_washed/*"
+  ],
+  "title": "female_casualsuit02",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/female_casualsuit02.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "shorts_retro",
+  "files": [
+   "items/shorts_retro/*"
+  ],
+  "title": "retro_girlyshort1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_retro_girly_shorts1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "shoulder_bag",
+  "files": [
+   "items/shoulder_bag/*"
+  ],
+  "title": "handbag01",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/handbag01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "signal_paddle",
+  "files": [
+   "items/signal_paddle/*"
+  ],
+  "title": "signal",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/signal.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "skates_figure",
+  "files": [
+   "items/skates_figure/*"
+  ],
+  "title": "Figure skates",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "skirt_asymmetric",
+  "files": [
+   "items/skirt_asymmetric/*"
+  ],
+  "title": "asym_skirt3",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_asymmetrical_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "skirt_border",
+  "files": [
+   "items/skirt_border/*"
+  ],
+  "title": "NamFashionSkirt",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_skirt_native_american_fashion.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "skirt_business",
+  "files": [
+   "items/skirt_business/*"
+  ],
+  "title": "Fem_Suit",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_female_suit.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "skirt_denim_washed",
+  "files": [
+   "items/skirt_denim_washed/*"
+  ],
+  "title": "JeansSkirt",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_jeans_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "skirt_full_long",
+  "files": [
+   "items/skirt_full_long/*"
+  ],
+  "title": "Skirt_Full_Long",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_long_full_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "skirt_gored",
+  "files": [
+   "items/skirt_gored/*"
+  ],
+  "title": "elvs_gored_midiskirt1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_gored_midi_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "skirt_grey",
+  "files": [
+   "items/skirt_grey/*"
+  ],
+  "title": "female_elegantsuit01",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/female_elegantsuit01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "skirt_lace_ruffle",
+  "files": [
+   "items/skirt_lace_ruffle/*"
+  ],
+  "title": "Skirt_Full_Lace_Ruffle",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_skirt_with_lace_ruffle.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "skirt_lehenga",
+  "files": [
+   "items/skirt_lehenga/*"
+  ],
+  "title": "Lehenga skirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "skirt_midi",
+  "files": [
+   "items/skirt_midi/*"
+  ],
+  "title": "Satin midi skirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "skirt_mini_denim",
+  "files": [
+   "items/skirt_mini_denim/*"
+  ],
+  "title": "Denim mini skirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "skirt_pencil_slit",
+  "files": [
+   "items/skirt_pencil_slit/*"
+  ],
+  "title": "elvs_disco_pencilskirt1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_pencil_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "skirt_plaid_red",
+  "files": [
+   "items/skirt_plaid_red/*"
+  ],
+  "title": "Pleated_miniskirt",
+  "author": "MTKnife",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/mtknife_pleated_mini_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "skirt_plaid_teal",
+  "files": [
+   "items/skirt_plaid_teal/*"
+  ],
+  "title": "pleated_skirtelv1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_pleated_plaid_mini_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "skirt_pleated",
+  "files": [
+   "items/skirt_pleated/*"
+  ],
+  "title": "Pleated skirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "skirt_polka",
+  "files": [
+   "items/skirt_polka/*"
+  ],
+  "title": "PolkadotSkirt",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_retro_polka_dot_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "skirt_skater",
+  "files": [
+   "items/skirt_skater/*"
+  ],
+  "title": "Skater skirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "skirt_tier_mini",
+  "files": [
+   "items/skirt_tier_mini/*"
+  ],
+  "title": "Tier_Skirt_Mini",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_tiered_mini_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "skirt_tiered",
+  "files": [
+   "items/skirt_tiered/*"
+  ],
+  "title": "Tier_Skirt",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_tiered_skirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "slippers",
+  "files": [
+   "items/slippers/*"
+  ],
+  "title": "Felt slippers",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sneakers_canvas_worn",
+  "files": [
+   "items/sneakers_canvas_worn/*"
+  ],
+  "title": "Elvs Zombie killer Sneakers",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_zombie_killer_sneakers.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "sneakers_chunky",
+  "files": [
+   "items/sneakers_chunky/*"
+  ],
+  "title": "Chunky sneakers",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sneakers_high",
+  "files": [
+   "items/sneakers_high/*"
+  ],
+  "title": "Canvas high-tops",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sneakers_leather_worn",
+  "files": [
+   "items/sneakers_leather_worn/*"
+  ],
+  "title": "shoes02",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/shoes02.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "sneakers_low",
+  "files": [
+   "items/sneakers_low/*"
+  ],
+  "title": "Leather sneakers",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sneakers_retro_blue",
+  "files": [
+   "items/sneakers_retro_blue/*"
+  ],
+  "title": "shoes06",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/shoes06.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "sneakers_running",
+  "files": [
+   "items/sneakers_running/*"
+  ],
+  "title": "Running shoes",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sneakers_skate",
+  "files": [
+   "items/sneakers_skate/*"
+  ],
+  "title": "Suede skate shoes",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sneakers_slipon",
+  "files": [
+   "items/sneakers_slipon/*"
+  ],
+  "title": "comfortable sneakers",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/comfortable_sneakers.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "socks_ankle",
+  "files": [
+   "items/socks_ankle/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "socks_crew",
+  "files": [
+   "items/socks_crew/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "socks_football",
+  "files": [
+   "items/socks_football/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "socks_kilt",
+  "files": [
+   "items/socks_kilt/*"
+  ],
+  "title": "Kilt Hose",
+  "author": "namuhekam",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/kilt_hose.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "socks_knee",
+  "files": [
+   "items/socks_knee/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "socks_lace",
+  "files": [
+   "items/socks_lace/*"
+  ],
+  "title": "SocksLaceFrill",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_lace_frill_socks.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "socks_noshow",
+  "files": [
+   "items/socks_noshow/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "socks_wool",
+  "files": [
+   "items/socks_wool/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "spear",
+  "files": [
+   "items/spear/*"
+  ],
+  "title": "Spear",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "speed_suit",
+  "files": [
+   "items/speed_suit/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "sports_bra",
+  "files": [
+   "items/sports_bra/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "staff_magic",
+  "files": [
+   "items/staff_magic/*"
+  ],
+  "title": "Magic staff with a crystal",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "staff_wood",
+  "files": [
+   "items/staff_wood/*"
+  ],
+  "title": "Gnarled wooden staff",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "stethoscope",
+  "files": [
+   "items/stethoscope/*"
+  ],
+  "title": "Stethoscope",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/stethoscope.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "stockings_sport",
+  "files": [
+   "items/stockings_sport/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "suit_black",
+  "files": [
+   "items/suit_black/*"
+  ],
+  "title": "Jacket_Tie_Pants",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_male_suit_tie_and_jacket.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "suit_bow_tie",
+  "files": [
+   "items/suit_bow_tie/*"
+  ],
+  "title": "Jacket_bowtie_Pants",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_suit_with_jacket_and_bowtie.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "suit_double_breasted",
+  "files": [
+   "items/suit_double_breasted/*"
+  ],
+  "title": "Suit_Double_Breasted",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_male_double-breasted_suit.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "suit_navy",
+  "files": [
+   "items/suit_navy/*"
+  ],
+  "title": "Suit3",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_male_suit_3.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "suit_skirt",
+  "files": [
+   "items/suit_skirt/*"
+  ],
+  "title": "Fem_Suit",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_female_suit.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "suit_slim",
+  "files": [
+   "items/suit_slim/*"
+  ],
+  "title": "male_elegantsuit01",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/male_elegantsuit01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "suit_trousers",
+  "files": [
+   "items/suit_trousers/*"
+  ],
+  "title": "Suit trousers",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "suit_women_colour",
+  "files": [
+   "items/suit_women_colour/*"
+  ],
+  "title": "Fem_Suit2",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_female_suit_2.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "suit_women_pinstripe",
+  "files": [
+   "items/suit_women_pinstripe/*"
+  ],
+  "title": "Fem_Suit_Double_Breasted",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_female_double-breasted_suit.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "suitcase",
+  "files": [
+   "items/suitcase/*"
+  ],
+  "title": "Old travelling suitcase",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sunglasses_aviator",
+  "files": [
+   "items/sunglasses_aviator/*"
+  ],
+  "title": "Aviator sunglasses",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sunglasses_cateye",
+  "files": [
+   "items/sunglasses_cateye/*"
+  ],
+  "title": "Cat-eye sunglasses",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sunglasses_round",
+  "files": [
+   "items/sunglasses_round/*"
+  ],
+  "title": "Round sunglasses",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sunglasses_sport",
+  "files": [
+   "items/sunglasses_sport/*"
+  ],
+  "title": "Sport-Sunglasses",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/sportsunglasses.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "sunglasses_square",
+  "files": [
+   "items/sunglasses_square/*"
+  ],
+  "title": "Square sunglasses",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sunglasses_tortoise",
+  "files": [
+   "items/sunglasses_tortoise/*"
+  ],
+  "title": "Tortoiseshell sunglasses",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sweatband",
+  "files": [
+   "items/sweatband/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "sweater_cream",
+  "files": [
+   "items/sweater_cream/*"
+  ],
+  "title": "Knitted_Sweater_01",
+  "author": "Mindfront (Sweden)",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/mindfront_knitted_sweater_01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "sweater_crew",
+  "files": [
+   "items/sweater_crew/*"
+  ],
+  "title": "Knitted sweater",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "sweater_fisherman",
+  "files": [
+   "items/sweater_fisherman/*"
+  ],
+  "title": "Sweater_Fisherman",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_fisherman_sweater.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "sweater_red",
+  "files": [
+   "items/sweater_red/*"
+  ],
+  "title": "Knitted_Sweater_02",
+  "author": "Mindfront (Sweden)",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/mindfront_knitted_sweater_02.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "sweater_turtle",
+  "files": [
+   "items/sweater_turtle/*"
+  ],
+  "title": "Turtleneck sweater",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "sweater_vest",
+  "files": [
+   "items/sweater_vest/*"
+  ],
+  "title": "Sweater vest",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "sweater_worn",
+  "files": [
+   "items/sweater_worn/*"
+  ],
+  "title": "Worn out sweater",
+  "author": "unknown",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/janexx_old_female_sweater.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "sweatpants",
+  "files": [
+   "items/sweatpants/*"
+  ],
+  "title": "Sweatpants",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "sweatshirt_crew",
+  "files": [
+   "items/sweatshirt_crew/*"
+  ],
+  "title": "Sweatshirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "swim_cap",
+  "files": [
+   "items/swim_cap/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "swim_shorts_blue",
+  "files": [
+   "items/swim_shorts_blue/*"
+  ],
+  "title": "M Swimming trunks 01",
+  "author": "Mindfront",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/m_swimming_trunks_01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "swim_shorts_dark",
+  "files": [
+   "items/swim_shorts_dark/*"
+  ],
+  "title": "Elvs M Swim Shorts1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_m_swim_shorts1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "swim_shorts_paisley",
+  "files": [
+   "items/swim_shorts_paisley/*"
+  ],
+  "title": "M Swimming trunks 02",
+  "author": "Mindfront",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/m_swimming_trunks_02.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "swimsuit",
+  "files": [
+   "items/swimsuit/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "swimsuit_fifties",
+  "files": [
+   "items/swimsuit_fifties/*"
+  ],
+  "title": "Elvs Vintage Swimwear1~50s strapless",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_vintage_swimwear150s_strapless.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "swimsuit_orange",
+  "files": [
+   "items/swimsuit_orange/*"
+  ],
+  "title": "F One-piece Swimsuit 01",
+  "author": "Mindfront",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/f_onepiece_swimsuit_01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "swimsuit_racing",
+  "files": [
+   "items/swimsuit_racing/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "sword_katana",
+  "files": [
+   "items/sword_katana/*"
+  ],
+  "title": "Katana",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sword_long",
+  "files": [
+   "items/sword_long/*"
+  ],
+  "title": "Long sword",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "sword_short",
+  "files": [
+   "items/sword_short/*"
+  ],
+  "title": "Short sword",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "tabard",
+  "files": [
+   "items/tabard/*"
+  ],
+  "title": "Tabard (surcoat) with belt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "tail_cat",
+  "files": [
+   "items/tail_cat/*"
+  ],
+  "title": "Cat Tail as Clothes1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/cat_tail_as_clothes1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "tail_devil",
+  "files": [
+   "items/tail_devil/*"
+  ],
+  "title": "CL devil tail",
+  "author": "culturalibre",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/cl_devil_tail.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "tail_fluffy",
+  "files": [
+   "items/tail_fluffy/*"
+  ],
+  "title": "Fluffy Tail as Clothes1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/fluffy_tail_as_clothes1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "tank_leopard",
+  "files": [
+   "items/tank_leopard/*"
+  ],
+  "title": "Tank_Keyhole_Neck",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_keyhole_tank_top.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "tank_muscle",
+  "files": [
+   "items/tank_muscle/*"
+  ],
+  "title": "mens_tanks_elvmuscle1f",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_male_muscle_shirt1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "tank_ribbed",
+  "files": [
+   "items/tank_ribbed/*"
+  ],
+  "title": "mens_tanks_elv1f",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_male_tankshirt1.html",
+  "changes": "Real rib knit instead of the painted one"
+ },
+ {
+  "id": "tank_scuba",
+  "files": [
+   "items/tank_scuba/*"
+  ],
+  "title": "Diving bottle with harness",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "tank_strappy",
+  "files": [
+   "items/tank_strappy/*"
+  ],
+  "title": "ladiestank1elv",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_ladies_tank1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "tank_tight",
+  "files": [
+   "items/tank_tight/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "tank_top",
+  "files": [
+   "items/tank_top/*"
+  ],
+  "title": "Tank top",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "tank_trim",
+  "files": [
+   "items/tank_trim/*"
+  ],
+  "title": "Tank_Top_01",
+  "author": "Mindfront (Sweden)",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/mindfront_tank_top_01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "tank_wrinkled",
+  "files": [
+   "items/tank_wrinkled/*"
+  ],
+  "title": "m_wifebeater_elv1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_male_athletic_tank1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "tennis_racket",
+  "files": [
+   "items/tennis_racket/*"
+  ],
+  "title": "tennis racket",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/tennis_racket.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "thobe",
+  "files": [
+   "items/thobe/*"
+  ],
+  "title": "Thobe",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "tiara",
+  "files": [
+   "items/tiara/*"
+  ],
+  "title": "Tiara",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "tie_red",
+  "files": [
+   "items/tie_red/*"
+  ],
+  "title": "Suit3",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_male_suit_3.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "tie_silk",
+  "files": [
+   "items/tie_silk/*"
+  ],
+  "title": "Striped silk tie",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "tights_opaque",
+  "files": [
+   "items/tights_opaque/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "tights_ribbed",
+  "files": [
+   "items/tights_ribbed/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "toga",
+  "files": [
+   "items/toga/*"
+  ],
+  "title": "Toga over a tunic",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "top_bodice",
+  "files": [
+   "items/top_bodice/*"
+  ],
+  "title": "Bodice_style_top",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_bodice-style_top.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "top_butterfly",
+  "files": [
+   "items/top_butterfly/*"
+  ],
+  "title": "elvs_butterflydiscotop1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_disco_top_1_butterfly.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "top_disco",
+  "files": [
+   "items/top_disco/*"
+  ],
+  "title": "Elvs Disco Top2",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_disco_top2.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "top_halter_turtleneck",
+  "files": [
+   "items/top_halter_turtleneck/*"
+  ],
+  "title": "Turtleneck_Halter",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_turtleneck_halter_top.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "top_highneck",
+  "files": [
+   "items/top_highneck/*"
+  ],
+  "title": "HighNeckCropTop",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_high_neck_crop_top.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "top_offshoulder",
+  "files": [
+   "items/top_offshoulder/*"
+  ],
+  "title": "offshoulder_top",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_off-shoulder_long-sleeve_top.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "top_strappy_v",
+  "files": [
+   "items/top_strappy_v/*"
+  ],
+  "title": "VNeckTop",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_v_neck_top.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "top_striped",
+  "files": [
+   "items/top_striped/*"
+  ],
+  "title": "Striped_Shirt",
+  "author": "EWS",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/ews_striped_shirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "top_tied",
+  "files": [
+   "items/top_tied/*"
+  ],
+  "title": "Sleeveless",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_sleeveless_shirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "top_vintage_red",
+  "files": [
+   "items/top_vintage_red/*"
+  ],
+  "title": "VintageTop",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_retro_top.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "torch",
+  "files": [
+   "items/torch/*"
+  ],
+  "title": "Torch with glowing head",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "track_jacket",
+  "files": [
+   "items/track_jacket/*"
+  ],
+  "title": "Track jacket",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "trench_coat",
+  "files": [
+   "items/trench_coat/*"
+  ],
+  "title": "Trench coat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "triathlon_suit",
+  "files": [
+   "items/triathlon_suit/*"
+  ],
+  "title": "triathlon suit (female)",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/triathlon_suit.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "trousers_baggy",
+  "files": [
+   "items/trousers_baggy/*"
+  ],
+  "title": "M_Trousers_02",
+  "author": "Mindfront (Sweden)",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/mindfront_male_trousers_2.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "trousers_belted",
+  "files": [
+   "items/trousers_belted/*"
+  ],
+  "title": "mens_trouser_f_elv1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_male_trouser.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "trousers_chain",
+  "files": [
+   "items/trousers_chain/*"
+  ],
+  "title": "mens_trouser_f_elv_chr",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_male_trouser_with_chain.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "trousers_disco",
+  "files": [
+   "items/trousers_disco/*"
+  ],
+  "title": "elvs_disco_pant1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_disco_pants_skinny.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "trousers_harem",
+  "files": [
+   "items/trousers_harem/*"
+  ],
+  "title": "Pants_Harem",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_harem_pants.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "trousers_palazzo",
+  "files": [
+   "items/trousers_palazzo/*"
+  ],
+  "title": "Palazzo trousers",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "trousers_paramedic",
+  "files": [
+   "items/trousers_paramedic/*"
+  ],
+  "title": "EMT Uniform Pant",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/emt_uniform_pant.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "trousers_pinstripe",
+  "files": [
+   "items/trousers_pinstripe/*"
+  ],
+  "title": "Suit_Double_Breasted",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_male_double-breasted_suit.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "trousers_tuxedo",
+  "files": [
+   "items/trousers_tuxedo/*"
+  ],
+  "title": "Suit_Dinner_Jacket",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_suit_with_dinner_jacket.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "trousers_viking",
+  "files": [
+   "items/trousers_viking/*"
+  ],
+  "title": "Pants Viking",
+  "author": "RehmanPolanski",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/pants_viking.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "trousers_wool",
+  "files": [
+   "items/trousers_wool/*"
+  ],
+  "title": "Pants_Wool",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_wool_pants.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "trunks",
+  "files": [
+   "items/trunks/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "tshirt",
+  "files": [
+   "items/tshirt/*"
+  ],
+  "title": "T-shirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "tshirt_basic_old",
+  "files": [
+   "items/tshirt_basic_old/*"
+  ],
+  "title": "T-shirt_basic_tucked",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_basic_tucked_t-shirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "tshirt_blue",
+  "files": [
+   "items/tshirt_blue/*"
+  ],
+  "title": "male_casualsuit04",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/male_casualsuit04.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "tshirt_camo",
+  "files": [
+   "items/tshirt_camo/*"
+  ],
+  "title": "short_tail_camo_tee",
+  "author": "DredNicolson",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/drednicolson_short-tail_camo_tee.html",
+  "changes": "Sharp camouflage instead of the smeared picture, relief straightened"
+ },
+ {
+  "id": "tshirt_cropped_sport",
+  "files": [
+   "items/tshirt_cropped_sport/*"
+  ],
+  "title": "female_sportsuit01",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/female_sportsuit01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "tshirt_oversized",
+  "files": [
+   "items/tshirt_oversized/*"
+  ],
+  "title": "Oversized T-shirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "tshirt_rock",
+  "files": [
+   "items/tshirt_rock/*"
+  ],
+  "title": "mens_teeshirt1j",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_male_logo_tshirt1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "tshirt_tight",
+  "files": [
+   "items/tshirt_tight/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "tshirt_tucked",
+  "files": [
+   "items/tshirt_tucked/*"
+  ],
+  "title": "T-shirt_basic_tucked",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_basic_tucked_t-shirt.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "tshirt_vneck",
+  "files": [
+   "items/tshirt_vneck/*"
+  ],
+  "title": "V-neck T-shirt",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "tshirt_vneck_blue",
+  "files": [
+   "items/tshirt_vneck_blue/*"
+  ],
+  "title": "female_casualsuit01",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/female_casualsuit01.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "tshirt_white",
+  "files": [
+   "items/tshirt_white/*"
+  ],
+  "title": "male_casualsuit06",
+  "author": "MakeHuman community",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/male_casualsuit06.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+ },
+ {
+  "id": "tube_top",
+  "files": [
+   "items/tube_top/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "tube_top_print",
+  "files": [
+   "items/tube_top_print/*"
+  ],
+  "title": "tube_top",
+  "author": "OddoJ",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/skalldyrssuppe_tube_top_funky_colors.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "tunic_antique",
+  "files": [
+   "items/tunic_antique/*"
+  ],
+  "title": "Tunic, knee-long",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "tunic_sash",
+  "files": [
+   "items/tunic_sash/*"
+  ],
+  "title": "Asymmetric_Tunic_and_Sash",
+  "author": "DredNicolson",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/drednicolson_asymmetric_tunic_and_sash.html",
+  "changes": "Plain cloth instead of the printed flowers, relief straightened"
+ },
+ {
+  "id": "tunic_viking",
+  "files": [
+   "items/tunic_viking/*"
+  ],
+  "title": "Tunic Viking",
+  "author": "RehmanPolanski",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/tunic_viking.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "turtleneck_tight",
+  "files": [
+   "items/turtleneck_tight/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "tutu",
+  "files": [
+   "items/tutu/*"
+  ],
+  "title": "Tutu",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "tuxedo_white",
+  "files": [
+   "items/tuxedo_white/*"
+  ],
+  "title": "Suit_Dinner_Jacket",
+  "author": "MRT",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/toigo_suit_with_dinner_jacket.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "umbrella",
+  "files": [
+   "items/umbrella/*"
+  ],
+  "title": "Umbrella 1 by Elv",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/umbrella_1_by_elv.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "undershirt",
+  "files": [
+   "items/undershirt/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "uniform_jacket",
+  "files": [
+   "items/uniform_jacket/*"
+  ],
+  "title": "uniform jacket (train driver)",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/uniform_jacket_train_driver.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "uniform_trousers",
+  "files": [
+   "items/uniform_trousers/*"
+  ],
+  "title": "uniform pants (train driver)",
+  "author": "punkduck",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/uniform_pants_train_driver.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "veil_black",
+  "files": [
+   "items/veil_black/*"
+  ],
+  "title": "elvs_charity_veil_m1a_over",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/elvs_charity_veil1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "vest_hivis",
+  "files": [
+   "items/vest_hivis/*"
+  ],
+  "title": "High-visibility vest",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "vest_leather",
+  "files": [
+   "items/vest_leather/*"
+  ],
+  "title": "Leather Vest",
+  "author": "namuhekam",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/bth_football_player_vest.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "vest_puffer",
+  "files": [
+   "items/vest_puffer/*"
+  ],
+  "title": "Puffer vest",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "visor_sport",
+  "files": [
+   "items/visor_sport/*"
+  ],
+  "title": "SunVisor",
+  "author": "punkduck",
+  "licence": "CC-BY-3.0",
+  "url": "http://www.makehumancommunity.org/clothes/punkduck_sun_visor_sports_visor.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "waistcoat",
+  "files": [
+   "items/waistcoat/*"
+  ],
+  "title": "Waistcoat",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "waistcoat_open",
+  "files": [
+   "items/waistcoat_open/*"
+  ],
+  "title": "Leather waistcoat, open",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "watch_leather",
+  "files": [
+   "items/watch_leather/*"
+  ],
+  "title": "Watch with leather strap",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "watch_smart",
+  "files": [
+   "items/watch_smart/*"
+  ],
+  "title": "Smart watch",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "watch_steel",
+  "files": [
+   "items/watch_steel/*"
+  ],
+  "title": "Steel wrist watch",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "wetsuit",
+  "files": [
+   "items/wetsuit/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "windbreaker",
+  "files": [
+   "items/windbreaker/*"
+  ],
+  "title": "Windbreaker",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "wings_bone",
+  "files": [
+   "items/wings_bone/*"
+  ],
+  "title": "Static Wings4 Bone Wings1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/static_wings4_bone_wings1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "wings_butterfly",
+  "files": [
+   "items/wings_butterfly/*"
+  ],
+  "title": "Static Wings3 Butterfly1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/static_wings3_butterfly1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "wings_dragon",
+  "files": [
+   "items/wings_dragon/*"
+  ],
+  "title": "Static Wings2 Dragon1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/static_wings2_dragon1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "wings_dragonfly",
+  "files": [
+   "items/wings_dragonfly/*"
+  ],
+  "title": "Static Wings1 Dragonfly",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/static_wings1_dragonfly.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "wings_fairy",
+  "files": [
+   "items/wings_fairy/*"
+  ],
+  "title": "Static wings5 Fairy Moth1",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/static_wings5_fairy_moth1.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "wings_feather",
+  "files": [
+   "items/wings_feather/*"
+  ],
+  "title": "Dual Fanned Wings Collaberation",
+  "author": "Elvaerwyn",
+  "licence": "CC-BY-4.0",
+  "url": "http://www.makehumancommunity.org/clothes/dual_fanned_wings_collaberation.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "wrap_hide",
+  "files": [
+   "items/wrap_hide/*"
+  ],
+  "title": "Wrap of hide or linen",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ },
+ {
+  "id": "wrench",
+  "files": [
+   "items/wrench/*"
+  ],
+  "title": "Spanner",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "made for this project"
+ },
+ {
+  "id": "wristbands",
+  "files": [
+   "items/wristbands/*"
+  ],
+  "title": "own work",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": ""
+ },
+ {
+  "id": "wristbands_sport",
+  "files": [
+   "items/wristbands_sport/*"
+  ],
+  "title": "Wristbands",
+  "author": "culturalibre",
+  "licence": "CC0-1.0",
+  "url": "http://www.makehumancommunity.org/clothes/wristbands.html",
+  "changes": "refitted to a new body, new uv layout, new levels of detail"
+ },
+ {
+  "id": "yukata",
+  "files": [
+   "items/yukata/*"
+  ],
+  "title": "Yukata",
+  "author": "Humanoid Maker",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "own work: sewn and draped by tools/sew"
+ }
+]

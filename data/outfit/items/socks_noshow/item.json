@@ -1,0 +1,42 @@
+{
+ "id": "socks_noshow",
+ "label": "No-show socks",
+ "slot": "socks",
+ "ref": "template",
+ "metres": 0.45271,
+ "thickness": 0.001,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "color": "#d9cfc2",
+   "dye": 1
+  },
+  {
+   "name": "heel",
+   "fabric": "jersey",
+   "color": "#cfc4b6",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#d9cfc2"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "socks",
+  "invisible",
+  "liner",
+  "summer",
+  "short"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

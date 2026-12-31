@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "half_orc_marga",
+ "name": "Marga Flint",
+ "label": "Half-orc caravan guard",
+ "tags": [
+  "fantasy",
+  "orc",
+  "half-orc",
+  "guard"
+ ],
+ "about": "No wagon of hers was ever robbed twice.",
+ "seed": 21,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "half_orc"
+ }
+}

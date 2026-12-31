@@ -1,0 +1,23 @@
+{
+ "name": "Captain Elena Vos",
+ "about": "Hero of a science fiction game: scar, short hair, flight suit. Tier 1 or 2.",
+ "params": {
+  "age": 41,
+  "sex": "female",
+  "ethnicity": {
+   "latin": 0.6,
+   "european": 0.4
+  },
+  "height": "176 cm",
+  "build": "athletic",
+  "hair": "short dark brown undercut",
+  "hair.grey": 0.15,
+  "eyes": "hazel",
+  "scars": [
+   "left eyebrow"
+  ],
+  "outfit.look": "star_pilot",
+  "mood": "determined",
+  "pose": "hands on hips"
+ }
+}

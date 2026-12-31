@@ -1,0 +1,61 @@
+{
+ "metres": 0.96521,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "broom",
+ "label": "Broom",
+ "slot": "held",
+ "tags": [
+  "broom",
+  "besom",
+  "sweeper",
+  "cleaner",
+  "janitor",
+  "maid",
+  "witch",
+  "household",
+  "cleaning",
+  "stick",
+  "street",
+  "mop"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "staff",
+ "tip": 1.04,
+ "colors": [
+  "#996f42",
+  "#93753e",
+  "#8c2b22"
+ ],
+ "regions": [
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 1
+  },
+  {
+   "name": "straw",
+   "fabric": "straw",
+   "dye": 2
+  },
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

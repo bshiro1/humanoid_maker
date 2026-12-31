@@ -1,0 +1,69 @@
+{
+ "metres": 0.48462,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "fishing_rod",
+ "label": "Fishing rod with reel",
+ "slot": "held",
+ "tags": [
+  "fishing",
+  "rod",
+  "angler",
+  "fisherman",
+  "fisher",
+  "fish",
+  "pole",
+  "reel",
+  "lake",
+  "river"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "rod",
+ "tip": 0.33,
+ "colors": [
+  "#20262b",
+  "#bf9a68",
+  "#8a9097"
+ ],
+ "regions": [
+  {
+   "name": "carbon",
+   "fabric": "carbon",
+   "dye": 1
+  },
+  {
+   "name": "suede",
+   "fabric": "suede",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 1
+  },
+  {
+   "name": "polished_metal",
+   "fabric": "polished_metal",
+   "dye": 3
+  },
+  {
+   "name": "nylon",
+   "fabric": "nylon",
+   "dye": 0
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

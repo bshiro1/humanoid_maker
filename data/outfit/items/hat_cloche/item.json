@@ -1,0 +1,41 @@
+{
+ "id": "hat_cloche",
+ "label": "Cloche hat",
+ "slot": "head",
+ "cut": "female",
+ "tags": [
+  "1920s",
+  "vintage"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.66268,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#1d2a1f",
+  "#628e69"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "felt"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "AEthelraed_Unraed",
+ "title": "Cloche_Hat",
+ "url": "http://www.makehumancommunity.org/clothes/aethelraed_unraed_cloche_hat.html",
+ "source": "mh-clothes-hats-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2
+ ],
+ "plain_when_dyed": true
+}

@@ -1,0 +1,31 @@
+{
+ "id": "earrings_diamond",
+ "label": "Diamond ear studs",
+ "slot": "earrings",
+ "tags": [
+  "elegant"
+ ],
+ "moves": "parts",
+ "ref": "template",
+ "metres": 0.01494,
+ "maps": {
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#ffffff"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "silver",
+   "color": "#ffffff",
+   "dye": 1
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "wolgade",
+ "title": "diamond ear-ring left 01",
+ "url": "http://www.makehumancommunity.org/clothes/diamond_earring_left_01.html",
+ "source": "mh-clothes-jewelry-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

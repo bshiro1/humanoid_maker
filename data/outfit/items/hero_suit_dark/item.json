@@ -1,0 +1,59 @@
+{
+ "id": "hero_suit_dark",
+ "label": "Hero suit, dark",
+ "slot": "one_piece",
+ "ref": "male",
+ "metres": 1.86898,
+ "thickness": 0.0016,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "neoprene",
+   "color": "#33363e",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "neoprene",
+   "color": "#101115",
+   "dye": 2
+  },
+  {
+   "name": "panel",
+   "fabric": "vinyl",
+   "color": "#101115",
+   "dye": 2
+  },
+  {
+   "name": "slash",
+   "fabric": "vinyl",
+   "color": "#6d45b8",
+   "dye": 3
+  }
+ ],
+ "colors": [
+  "#33363e",
+  "#101115",
+  "#6d45b8"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "superhero",
+  "vigilante",
+  "night",
+  "costume",
+  "action",
+  "tight"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work",
+ "layer": 12
+}

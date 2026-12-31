@@ -1,0 +1,39 @@
+{
+ "metres": 0.57533,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "cap_baseball_washed",
+ "label": "Washed cotton cap",
+ "slot": "head",
+ "tags": [
+  "casual",
+  "summer",
+  "dad"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#a89a7e",
+  "#a89a7e"
+ ],
+ "regions": [
+  {
+   "name": "canvas",
+   "fabric": "canvas",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

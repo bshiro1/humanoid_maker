@@ -1,0 +1,44 @@
+{
+ "metres": 0.36197,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "belt_canvas",
+ "label": "Canvas belt with box buckle",
+ "slot": "belt",
+ "tags": [
+  "casual",
+  "military",
+  "summer"
+ ],
+ "moves": "cloth",
+ "gap": 0.002,
+ "thickness": 0.003,
+ "see_through": true,
+ "colors": [
+  "#6d6a4c",
+  "#b7a067"
+ ],
+ "regions": [
+  {
+   "name": "webbing",
+   "fabric": "webbing",
+   "dye": 1
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,23 @@
+This character was made with Humanoid Maker.
+
+Please name these authors in the credits of your game (their CC-BY licence asks for it):
+
+- "Open Motion Project (Female 1, Male 1, Male 2 motion capture, BVH)" by ACCAD / The Ohio State University (CC BY 3.0), https://accad.osu.edu/research/motion-lab/mocap-system-and-data. Changed: cut, closed to loops, fitted to the Humanoid Maker skeleton, feet locked, some restyled and combined; fingers added. The clip list in clips.npz (meta, source) names the take of every clip; clips whose source starts with ACCAD, or is self-made on ACCAD, need this credit. Used for: Animations
+- "mens_boho_top1elv" by Elvaerwyn (CC-BY-4.0), http://www.makehumancommunity.org/clothes/elvs_male_boho_top1.html. Changed: refitted to a new body, new uv layout, new levels of detail. Used for: Clothing: Embroidered boho shirt
+
+Also used, free to use without naming anybody (the Apache licence text has to stay with the model files):
+
+- "ANSUR II survey" by US Army Natick Soldier Research, Development and Engineering Center (Public release), https://www.openlab.psu.edu/ansur2/. Changed: Only averages (regressions) of the measurements are used, no person's data is included. Used for: Which body belongs to which height and weight
+- "GNM v4.0" by Google LLC (Apache-2.0), https://github.com/google/GNM. Changed: Joined into one mesh with new eyes, eyelids, texture layout, levels of detail, skin weights and sculpted controls. Used for: Body, head, teeth and their range of shapes
+- "Gloves_Medium" by MRT (CC0-1.0), http://www.makehumancommunity.org/clothes/toigo_gloves_medium.html. Changed: refitted to a new body, new uv layout, new levels of detail. Used for: Clothing: Leather gauntlets
+- "Leather034D" by ambientCG (Lennart Demes) (CC0-1.0), https://ambientcg.com/a/Leather034D. Changed: resized, recompressed. Used for: Fabric: Smooth leather
+- "Leather037" by ambientCG (Lennart Demes) (CC0-1.0), https://ambientcg.com/a/Leather037. Changed: resized, recompressed. Used for: Fabric: Grained leather
+- "MakeHuman base mesh and targets" by The MakeHuman team (CC0-1.0), https://github.com/makehumancommunity/makehuman. Changed: Shape differences carried over to another mesh. Used for: Muscle and age shapes of the body, base mesh that clothes are fitted from
+- "Metal009" by ambientCG (Lennart Demes) (CC0-1.0), https://ambientcg.com/a/Metal009. Changed: resized, recompressed. Used for: Fabric: Brushed steel
+- "Rubber004" by ambientCG (Lennart Demes) (CC0-1.0), https://ambientcg.com/a/Rubber004. Changed: resized, recompressed. Used for: Fabric: Rubber
+- "Scuba Suede" by colormass, Rico Cilliers (CC0-1.0), https://polyhaven.com/a/scuba_suede. Changed: resized, recompressed. Used for: Fabric: Suede
+- "Stretch Poplin" by colormass, Rico Cilliers (CC0-1.0), https://polyhaven.com/a/stretch_poplin. Changed: resized, recompressed. Used for: Fabric: Shirt poplin
+- "Terlenka" by colormass, Rico Cilliers (CC0-1.0), https://polyhaven.com/a/terlenka. Changed: resized, recompressed. Used for: Fabric: Smooth twill
+- "Universal Animation Library and Universal Animation Library 2 (Standard)" by Quaternius (CC0 1.0), https://quaternius.com/packs/universalanimationlibrary.html. Changed: smoothed a little, fitted to the Humanoid Maker skeleton, feet locked, some joined. Downloaded from the mirror github.com/WaviestSun/atelier-packs; the licence file in the packs says CC0 1.0. Used for: Animations
+
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0

@@ -1,0 +1,82 @@
+{
+ "metres": 2.13155,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "armor_leather",
+ "label": "Leather armour",
+ "slot": "armor",
+ "tags": [
+  "ranger",
+  "thief",
+  "fantasy",
+  "medieval",
+  "warrior",
+  "adventurer"
+ ],
+ "moves": "cloth",
+ "gap": 0.004,
+ "thickness": 0.003,
+ "plates": false,
+ "colors": [
+  "#5b3a22",
+  "#2e1c11",
+  "#9b9d9c"
+ ],
+ "ride": [
+  {
+   "left_shoulder": 0.62,
+   "left_arm": 0.38
+  },
+  {
+   "left_shoulder": 0.4,
+   "left_arm": 0.6
+  },
+  {
+   "left_shoulder": 0.18,
+   "left_arm": 0.82
+  },
+  {
+   "right_shoulder": 0.62,
+   "right_arm": 0.38
+  },
+  {
+   "right_shoulder": 0.4,
+   "right_arm": 0.6
+  },
+  {
+   "right_shoulder": 0.18,
+   "right_arm": 0.82
+  }
+ ],
+ "regions": [
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project",
+ "crisp": true
+}

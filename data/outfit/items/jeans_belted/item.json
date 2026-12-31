@@ -1,0 +1,43 @@
+{
+ "id": "jeans_belted",
+ "label": "Belted jeans",
+ "slot": "bottom",
+ "cut": "male",
+ "tags": [
+  "casual",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 1.58352,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#222231",
+  "#1d1d1f"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "denim_dark"
+  },
+  {
+   "name": "hardware",
+   "fabric": "silver",
+   "dye": 0
+  },
+  {
+   "name": "belt",
+   "fabric": "leather",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "mens_elv_jeans1f",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_jeans_bootcut.html",
+ "source": "mh-clothes-pants-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

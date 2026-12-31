@@ -1,0 +1,67 @@
+{
+ "id": "cassock",
+ "label": "Cassock",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#17171b"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "twill",
+   "color": "#17171b"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#101013"
+  },
+  {
+   "name": "tab",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#f2f1ec"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "cassock",
+  "soutane",
+  "priest",
+  "clergy",
+  "vicar",
+  "bishop",
+  "church",
+  "minister",
+  "exorcist",
+  "catholic",
+  "choir"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 2.03439,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Cassock",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 72920,
+  "2": 20000,
+  "3": 4500,
+  "4": 1300
+ }
+}

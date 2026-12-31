@@ -1,0 +1,38 @@
+{
+ "id": "trousers_harem",
+ "label": "Harem trousers",
+ "slot": "bottom",
+ "tags": [
+  "boho",
+  "oriental"
+ ],
+ "ref": "template",
+ "metres": 1.71319,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#363736",
+  "#8ebcdc",
+  "#8da478"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "georgette"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Pants_Harem",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_harem_pants.html",
+ "source": "mh-clothes-pants-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2,
+  3
+ ],
+ "plain_when_dyed": true
+}

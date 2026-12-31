@@ -1,0 +1,52 @@
+{
+ "id": "dress_evening",
+ "label": "Evening dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "satin",
+   "color": "#5a1220"
+  },
+  {
+   "name": "rib",
+   "fabric": "satin",
+   "dye": 1,
+   "color": "#5a1220"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "evening dress",
+  "gown",
+  "elegant",
+  "formal",
+  "ball",
+  "satin",
+  "red carpet",
+  "long dress"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.57679,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0012,
+ "title": "Evening dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 56736,
+  "2": 19999,
+  "3": 4499,
+  "4": 1300
+ }
+}

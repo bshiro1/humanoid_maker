@@ -1,0 +1,33 @@
+{
+ "id": "gloves_mma",
+ "label": "Fighting gloves",
+ "slot": "gloves",
+ "tags": [
+  "mma",
+  "boxing",
+  "sport"
+ ],
+ "ref": "template",
+ "metres": 0.46584,
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#8e1a1a"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather",
+   "color": "#8e1a1a",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "Unknown",
+ "title": "mma_gloves",
+ "url": "http://www.makehumancommunity.org/clothes/learning_mma_fighting_gloves.html",
+ "source": "mh-clothes-gloves-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,24 @@
+{
+ "name": "Viking Raider",
+ "about": "Braids, beard, runes, war paint. Tier 2.",
+ "params": {
+  "age": 36,
+  "sex": "male",
+  "ethnicity": "nordic",
+  "height": 188,
+  "build": "muscular",
+  "hair": "long blond",
+  "beard": "viking",
+  "outfit.look": "viking",
+  "face_paint.design": "war_band",
+  "face_paint.color": "#1f2f4a",
+  "tattoos": [
+   "runes on the left forearm",
+   "tribal on the neck"
+  ],
+  "scars": [
+   "cheek"
+  ],
+  "mood": "angry"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": "suit_women_colour",
+ "label": "Women's trouser suit",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "business",
+  "modern",
+  "politician"
+ ],
+ "ref": "template",
+ "metres": 1.97528,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "colors": [
+  "#cb55bf",
+  "#752762",
+  "#ebeaea"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  },
+  {
+   "name": "hardware",
+   "fabric": "plastic",
+   "dye": 0
+  },
+  {
+   "name": "shirt",
+   "fabric": "poplin",
+   "dye": 2
+  },
+  {
+   "name": "tie",
+   "fabric": "satin",
+   "dye": 3
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Fem_Suit2",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_female_suit_2.html",
+ "source": "mh-clothes-suits-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "gives_way": {
+  "top": [
+   "shirt",
+   "tie"
+  ],
+  "neckwear": [
+   "tie"
+  ]
+ },
+ "crisp": true
+}

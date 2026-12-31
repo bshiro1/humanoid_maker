@@ -1,0 +1,55 @@
+{
+ "metres": 0.44587,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "slippers",
+ "slot": "shoes",
+ "heel": 0.0,
+ "gap": 0.001,
+ "label": "Felt slippers",
+ "tags": [
+  "everyday",
+  "home",
+  "night"
+ ],
+ "see_through": true,
+ "sole": 0.013,
+ "colors": [
+  "#6d7480",
+  "#efe6d6",
+  "#3a3a3c"
+ ],
+ "regions": [
+  {
+   "name": "felt",
+   "fabric": "felt",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "teddy",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  },
+  {
+   "name": "teddy",
+   "fabric": "teddy",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

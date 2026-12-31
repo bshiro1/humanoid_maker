@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "demon_azhar",
+ "name": "Azhar of the Embers",
+ "label": "Demon who writes contracts",
+ "tags": [
+  "villains",
+  "villain",
+  "demon",
+  "horns",
+  "fantasy"
+ ],
+ "about": "Reads the small print aloud, for fun.",
+ "seed": 14,
+ "facts": {
+  "fallback_look": "little_black_dress",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "demon"
+ }
+}

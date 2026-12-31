@@ -1,0 +1,12 @@
+[
+ {
+  "files": [
+   "face_map.json"
+  ],
+  "title": "Expression name map (ARKit, Oculus visemes, VRM presets, Roblox FACS)",
+  "author": "Humanoid Maker",
+  "licence": "CC0-1.0",
+  "url": "",
+  "changes": "Self-made. Only the public names of the shapes come from the engines' documentation."
+ }
+]

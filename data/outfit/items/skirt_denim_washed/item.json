@@ -1,0 +1,32 @@
+{
+ "id": "skirt_denim_washed",
+ "label": "Washed denim skirt",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "summer",
+  "casual"
+ ],
+ "ref": "template",
+ "metres": 0.71977,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#94a1ac"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "denim"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "JeansSkirt",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_jeans_skirt.html",
+ "source": "mh-clothes-skirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

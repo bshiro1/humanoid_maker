@@ -1,0 +1,43 @@
+{
+ "metres": 0.14921,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "eyepatch",
+ "label": "Eye patch, left eye",
+ "slot": "eyewear",
+ "tags": [
+  "eyepatch",
+  "eye",
+  "patch",
+  "pirate",
+  "captain",
+  "villain",
+  "mercenary",
+  "one-eyed",
+  "veteran"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.001,
+ "hair": "",
+ "colors": [
+  "#17130f"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

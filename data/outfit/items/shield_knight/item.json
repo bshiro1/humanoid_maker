@@ -1,0 +1,66 @@
+{
+ "metres": 1.1772,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "shield_knight",
+ "label": "Knight's shield with a cross",
+ "slot": "held_left",
+ "tags": [
+  "shield",
+  "kite",
+  "heater",
+  "knight",
+  "crusader",
+  "paladin",
+  "templar",
+  "medieval",
+  "heraldry",
+  "coat-of-arms",
+  "king",
+  "guard"
+ ],
+ "moves": "rigid",
+ "bone": "left_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "shield",
+ "as": "shield",
+ "colors": [
+  "#d5d1c4",
+  "#991f1e",
+  "#97999d"
+ ],
+ "regions": [
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  },
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 0
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "battered_steel",
+   "fabric": "battered_steel",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

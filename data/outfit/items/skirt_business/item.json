@@ -1,0 +1,31 @@
+{
+ "id": "skirt_business",
+ "label": "Business skirt",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "office"
+ ],
+ "ref": "template",
+ "metres": 1.02712,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#323232"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Fem_Suit",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_female_suit.html",
+ "source": "mh-clothes-suits-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+}

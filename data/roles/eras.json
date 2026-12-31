@@ -1,0 +1,525 @@
+{
+ "medieval": {
+  "names": [
+   "medieval",
+   "middle ages",
+   "medieval fantasy",
+   "fantasy",
+   "high fantasy",
+   "dark fantasy",
+   "dungeons and dragons",
+   "dnd",
+   "castle",
+   "feudal",
+   "14th century",
+   "15th century",
+   "13th century",
+   "12th century",
+   "renaissance",
+   "medieval europe",
+   "fairy tale",
+   "fairytale"
+  ],
+  "him": [
+   "villager_him"
+  ],
+  "her": [
+   "villager_her"
+  ]
+ },
+ "roman": {
+  "names": [
+   "roman",
+   "ancient rome",
+   "roman empire",
+   "ancient roman"
+  ],
+  "him": [
+   "toga_him",
+   "tunic_red_antique"
+  ],
+  "her": [
+   "goddess",
+   "gown_blue_antique"
+  ]
+ },
+ "greek": {
+  "names": [
+   "ancient greece",
+   "ancient greek",
+   "greek mythology",
+   "greek antiquity"
+  ],
+  "him": [
+   "toga_him",
+   "tunic_him_antique"
+  ],
+  "her": [
+   "goddess",
+   "gown_her_antique"
+  ]
+ },
+ "egyptian": {
+  "names": [
+   "ancient egypt",
+   "ancient egyptian",
+   "egyptian mythology",
+   "old egypt"
+  ],
+  "him": [
+   "egyptian_him",
+   "egyptian_him",
+   "pharaoh"
+  ],
+  "her": [
+   "egyptian_her",
+   "egyptian_her",
+   "pharaoh_her"
+  ]
+ },
+ "viking": {
+  "names": [
+   "viking age",
+   "viking era",
+   "norse mythology",
+   "norse"
+  ],
+  "him": [
+   "viking"
+  ],
+  "her": [
+   "shieldmaiden"
+  ]
+ },
+ "japan": {
+  "names": [
+   "feudal japan",
+   "edo period",
+   "ancient japan",
+   "feudal japanese",
+   "edo japan",
+   "sengoku"
+  ],
+  "him": [
+   "samurai",
+   "kimono_him",
+   "ronin"
+  ],
+  "her": [
+   "kimono_her"
+  ]
+ },
+ "victorian": {
+  "names": [
+   "victorian",
+   "victorian era",
+   "victorian age",
+   "19th century",
+   "1800s",
+   "1880s",
+   "1890s",
+   "regency",
+   "edwardian",
+   "victorian london",
+   "1900s",
+   "gothic horror",
+   "dickensian",
+   "dickensian london"
+  ],
+  "him": [
+   "victorian_him",
+   "victorian_clerk",
+   "victorian_him"
+  ],
+  "her": [
+   "victorian_her",
+   "victorian_walk_her",
+   "victorian_day_her"
+  ]
+ },
+ "western": {
+  "names": [
+   "wild west",
+   "old west",
+   "western",
+   "western movie",
+   "american frontier",
+   "frontier town",
+   "far west",
+   "spaghetti western"
+  ],
+  "him": [
+   "cowhand",
+   "gunslinger",
+   "town_him_old_west"
+  ],
+  "her": [
+   "ranch_woman",
+   "cowgirl",
+   "town_her_old_west"
+  ]
+ },
+ "pirate": {
+  "names": [
+   "pirate age",
+   "age of piracy",
+   "golden age of piracy",
+   "pirate era",
+   "caribbean pirate"
+  ],
+  "him": [
+   "pirate_him"
+  ],
+  "her": [
+   "pirate_her"
+  ]
+ },
+ "georgian": {
+  "names": [
+   "18th century",
+   "17th century",
+   "georgian era",
+   "georgian england",
+   "baroque",
+   "baroque era",
+   "rococo",
+   "rococo era",
+   "colonial",
+   "colonial era",
+   "colonial times",
+   "colonial america",
+   "american revolution",
+   "revolutionary war",
+   "war of independence",
+   "french revolution",
+   "age of enlightenment",
+   "stuart england"
+  ],
+  "him": [
+   "gentleman_1700",
+   "gentleman_1700",
+   "harbour_him_1700"
+  ],
+  "her": [
+   "lady_1700",
+   "lady_1700",
+   "colonial_her"
+  ]
+ },
+ "twenties": {
+  "names": [
+   "1920s",
+   "roaring twenties",
+   "prohibition era",
+   "prohibition",
+   "art deco",
+   "jazz age",
+   "speakeasy",
+   "1920"
+  ],
+  "him": [
+   "gangster_twenties",
+   "twenties_suit_him",
+   "nineteen_thirties"
+  ],
+  "her": [
+   "flapper",
+   "twenties_day_her",
+   "flapper"
+  ]
+ },
+ "thirties": {
+  "names": [
+   "1930s",
+   "great depression"
+  ],
+  "him": [
+   "nineteen_thirties",
+   "twenties_suit_him"
+  ],
+  "her": [
+   "forties_her",
+   "forties_day_her"
+  ]
+ },
+ "forties": {
+  "names": [
+   "1940s",
+   "ww2",
+   "wwii",
+   "ww ii",
+   "world war two",
+   "world war 2",
+   "world war ii",
+   "second world war",
+   "film noir",
+   "1940",
+   "noir",
+   "40s style",
+   "forties style"
+  ],
+  "him": [
+   "forties_him",
+   "forties_coat_him",
+   "detective"
+  ],
+  "her": [
+   "forties_her",
+   "forties_day_her"
+  ]
+ },
+ "fifties": {
+  "names": [
+   "1950s",
+   "fifties style",
+   "50s style",
+   "50s diner",
+   "rock and roll era",
+   "rockabilly style"
+  ],
+  "him": [
+   "fifties_him",
+   "fifties_greaser",
+   "fifties_dad"
+  ],
+  "her": [
+   "fifties_her",
+   "fifties_swing_her",
+   "fifties_day_her"
+  ]
+ },
+ "sixties": {
+  "names": [
+   "1960s",
+   "sixties style",
+   "60s style",
+   "swinging sixties",
+   "mod style"
+  ],
+  "him": [
+   "sixties_him",
+   "sixties_mod_him"
+  ],
+  "her": [
+   "sixties",
+   "sixties_shift_her"
+  ]
+ },
+ "seventies": {
+  "names": [
+   "1970s",
+   "seventies style",
+   "70s style",
+   "disco era",
+   "70s disco"
+  ],
+  "him": [
+   "seventies_him",
+   "hippie_him",
+   "seventies_street_him"
+  ],
+  "her": [
+   "disco_her",
+   "hippie_her",
+   "seventies_day_her"
+  ]
+ },
+ "eighties": {
+  "names": [
+   "1980s",
+   "eighties style",
+   "80s style",
+   "retro 80s",
+   "80s"
+  ],
+  "him": [
+   "tracksuit_him",
+   "eighties_denim_him",
+   "eighties_knit_him"
+  ],
+  "her": [
+   "eighties_her",
+   "eighties_office_her"
+  ]
+ },
+ "nineties": {
+  "names": [
+   "1990s",
+   "nineties style",
+   "90s style",
+   "grunge style",
+   "grunge",
+   "90s"
+  ],
+  "him": [
+   "grunge_flannel",
+   "nineties_baggy_him"
+  ],
+  "her": [
+   "nineties_her",
+   "nineties_slip_her"
+  ]
+ },
+ "cyberpunk": {
+  "names": [
+   "cyberpunk",
+   "cyberpunk city",
+   "neon city",
+   "dystopian city",
+   "dystopian future",
+   "cyberpunk world",
+   "cyberpunk style"
+  ],
+  "him": [
+   "cyber_him",
+   "netrunner_him"
+  ],
+  "her": [
+   "cyber_her",
+   "netrunner_her"
+  ]
+ },
+ "scifi": {
+  "names": [
+   "sci fi",
+   "science fiction",
+   "scifi",
+   "starship",
+   "spaceship",
+   "space station",
+   "space ship",
+   "space opera",
+   "futuristic",
+   "from the future",
+   "far future",
+   "distant future",
+   "near future",
+   "interstellar",
+   "galactic",
+   "space",
+   "outer space",
+   "mars colony",
+   "moon colony",
+   "mars base",
+   "moon base",
+   "lunar base",
+   "22nd century",
+   "23rd century",
+   "24th century",
+   "space age"
+  ],
+  "him": [
+   "star_crew",
+   "space_scout"
+  ],
+  "her": [
+   "star_crew",
+   "space_scout"
+  ]
+ },
+ "wasteland": {
+  "names": [
+   "post apocalyptic",
+   "mad max",
+   "postapocalyptic",
+   "post apocalypse",
+   "apocalyptic",
+   "wasteland",
+   "zombie apocalypse",
+   "after the apocalypse",
+   "apocalypse",
+   "after the bomb",
+   "nuclear wasteland",
+   "nuclear winter"
+  ],
+  "him": [
+   "wasteland_him",
+   "apocalypse_him"
+  ],
+  "her": [
+   "wasteland_her",
+   "apocalypse_her"
+  ]
+ },
+ "steampunk": {
+  "names": [
+   "steampunk",
+   "steam punk",
+   "steampunk style",
+   "clockpunk"
+  ],
+  "him": [
+   "steampunk_him"
+  ],
+  "her": [
+   "steampunk_her"
+  ]
+ },
+ "modern": {
+  "names": [
+   "modern",
+   "modern day",
+   "contemporary",
+   "present day",
+   "current day",
+   "modern city",
+   "real world",
+   "2020s",
+   "todays"
+  ],
+  "him": [],
+  "her": []
+ },
+ "winter": {
+  "names": [
+   "snowy",
+   "snow",
+   "winter",
+   "arctic",
+   "in the snow",
+   "frozen",
+   "antarctic",
+   "polar"
+  ],
+  "him": [],
+  "her": []
+ },
+ "desert": {
+  "names": [
+   "desert",
+   "sahara",
+   "sand dunes",
+   "arabian desert"
+  ],
+  "him": [
+   "desert_nomad",
+   "bazaar_merchant",
+   "desert_nomad"
+  ],
+  "her": [
+   "abaya",
+   "desert_nomad",
+   "bazaar_merchant"
+  ]
+ },
+ "military": {
+  "names": [
+   "army",
+   "military",
+   "battlefield",
+   "war"
+  ],
+  "him": [],
+  "her": []
+ },
+ "fantasy": {
+  "names": [],
+  "him": [],
+  "her": []
+ },
+ "noir": {
+  "names": [],
+  "him": [],
+  "her": []
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sneakers_canvas_worn",
+ "label": "Worn canvas high-tops",
+ "slot": "shoes",
+ "tags": [
+  "casual",
+  "punk",
+  "survivor"
+ ],
+ "ref": "template",
+ "metres": 1.02731,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "heel": 0.0,
+ "colors": [
+  "#45364c",
+  "#d7d7d7"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Zombie killer Sneakers",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_zombie_killer_sneakers.html",
+ "source": "mh-clothes-elvs-casual-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

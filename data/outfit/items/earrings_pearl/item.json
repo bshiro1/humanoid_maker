@@ -1,0 +1,33 @@
+{
+ "id": "earrings_pearl",
+ "label": "Pearl ear studs",
+ "slot": "earrings",
+ "tags": [
+  "elegant",
+  "classic"
+ ],
+ "moves": "parts",
+ "ref": "template",
+ "metres": 0.01706,
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#f2ebe2"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "pearl",
+   "color": "#f2ebe2",
+   "dye": 1
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Pearl Earrings",
+ "url": "http://www.makehumancommunity.org/clothes/pearl_earrings.html",
+ "source": "mh-clothes-jewelry-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

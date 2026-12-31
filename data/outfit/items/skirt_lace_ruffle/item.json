@@ -1,0 +1,31 @@
+{
+ "id": "skirt_lace_ruffle",
+ "label": "Skirt with lace hem",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "romantic",
+  "summer"
+ ],
+ "ref": "template",
+ "metres": 1.56511,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#354463"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Skirt_Full_Lace_Ruffle",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_skirt_with_lace_ruffle.html",
+ "source": "mh-clothes-skirts-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

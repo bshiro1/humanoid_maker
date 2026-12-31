@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "siren_nerida",
+ "name": "Nerida",
+ "label": "Siren of the reef",
+ "tags": [
+  "fantasy",
+  "merfolk",
+  "mermaid",
+  "sea",
+  "magic"
+ ],
+ "about": "Sings ships home. Usually.",
+ "seed": 8,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "merfolk"
+ }
+}

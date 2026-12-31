@@ -1,0 +1,41 @@
+{
+ "id": "swim_shorts_dark",
+ "label": "Board shorts",
+ "slot": "bottom",
+ "cut": "male",
+ "tags": [
+  "beach",
+  "surf",
+  "swim"
+ ],
+ "ref": "template",
+ "metres": 1.01986,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#1c1f2b",
+  "#30277b",
+  "#316a29"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "nylon"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs M Swim Shorts1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_m_swim_shorts1.html",
+ "source": "mh-clothes-swimwear-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2,
+  3
+ ],
+ "plain_when_dyed": true
+}

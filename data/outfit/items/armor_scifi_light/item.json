@@ -1,0 +1,36 @@
+{
+ "id": "armor_scifi_light",
+ "label": "Bracers and boots, sci-fi",
+ "slot": "armor",
+ "tags": [
+  "sci_fi",
+  "soldier"
+ ],
+ "moves": "cloth",
+ "gap": 0.004,
+ "ref": "template",
+ "metres": 1.44185,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#7c766e",
+  "#100f0d",
+  "#d3d6cd"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "steel"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MatCreator",
+ "title": "MC-SciFi-Armor_Guardian",
+ "url": "http://www.makehumancommunity.org/clothes/matcreator_mc-scifi-armor_guardian.html",
+ "source": "mh-clothes-scifi-fantasy-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "boots_biker",
+ "label": "Biker boots",
+ "slot": "shoes",
+ "tags": [
+  "biker",
+  "punk",
+  "rock"
+ ],
+ "ref": "template",
+ "metres": 0.92287,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "heel": 0.0,
+ "colors": [
+  "#1a1a1a",
+  "#d2baa5"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Mindfront",
+ "title": "Shoes Biker Boots male",
+ "url": "http://www.makehumancommunity.org/clothes/shoes_biker_boots_male.html",
+ "source": "mh-clothes-footwear-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

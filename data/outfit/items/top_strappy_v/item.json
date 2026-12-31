@@ -1,0 +1,31 @@
+{
+ "id": "top_strappy_v",
+ "label": "V-neck strappy top",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "summer"
+ ],
+ "ref": "template",
+ "metres": 0.87547,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#ebebeb"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "VNeckTop",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_v_neck_top.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "tiefling_cassor",
+ "name": "Cassor Vale",
+ "label": "Tiefling rogue",
+ "tags": [
+  "fantasy",
+  "tiefling",
+  "horns",
+  "thief"
+ ],
+ "about": "Smiles before he lies.",
+ "seed": 9,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "tiefling"
+ }
+}

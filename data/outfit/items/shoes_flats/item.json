@@ -1,0 +1,50 @@
+{
+ "metres": 0.47953,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "shoes_flats",
+ "slot": "shoes",
+ "heel": 0.006,
+ "gap": 0.001,
+ "label": "Ballet flats",
+ "tags": [
+  "everyday",
+  "elegant",
+  "summer"
+ ],
+ "cut": "female",
+ "sole": 0.005,
+ "colors": [
+  "#8d2f35",
+  "#d8bd9c",
+  "#2a1f1a"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

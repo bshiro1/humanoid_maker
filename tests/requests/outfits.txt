@@ -1,0 +1,90 @@
+# a person in words | garments of which at least one is worn (-x: x must not be worn; +dirt: that state is on; fit>0, fit<0: how it fits)
+a woman in elegant clothes | dress_lace_panel dress_evening gown_navy dress_keyhole
+a man in elegant clothes | suit_double_breasted jacket_dinner suit_slim suit_navy
+a man dressed for a funeral | suit_black
+a woman dressed for a funeral | dress_shift suit_skirt
+a woman in winter clothes | boots_winter
+an old man in warm winter clothes | boots_winter overcoat parka puffer_jacket
+an old woman, winter clothes, grey bun | boots_winter
+a woman dressed for summer | dress_tiered_floral skirt_polka tank_strappy
+a man in summer clothes | cargo_shorts polo_shirt shorts_denim_dark
+a man wearing rags | trousers_harem +torn
+a woman in traditional indian clothes | sari skirt_full_long kurta -yukata
+a man in traditional Indian clothes | kurta
+a man in traditional japanese clothes | yukata
+a Japanese woman in traditional clothes | kimono
+a woman in traditional african clothes | hat_turban -yukata
+a Korean man in traditional clothes | shirt_boho -yukata
+a woman in traditional german clothes | dirndl dress_dirndl apron_frilled
+a man in traditional scottish clothes | kilt
+a man in traditional arab clothes | thobe keffiyeh
+a man in rain clothes | boots_rain
+a woman dressed for the rain | boots_rain
+a woman dressed for a wedding | dress_tiered_floral dress_keyhole
+a man dressed for his wedding | suit_bow_tie jacket_dinner
+a man in cheap clothes | +pilling
+a man in office clothes | shirt_and_tie blazer
+a woman in hiking clothes | boots_hiking
+a man in medieval clothes | trousers_viking
+a medieval woman in elegant clothes | gown_medieval
+a medieval man dressed for battle | armor_mail armor_cuirass
+a woman in 80s clothes | leg_warmers leggings blazer
+a well dressed man of 50 | suit_navy suit_slim suit_double_breasted blazer
+a woman dressed casually | jeans
+a soldier in casual clothes | -armor_vest
+a policeman in civilian clothes | -belt_duty
+a soldier in his usual clothes | uniform_trousers helmet_combat
+a policeman in uniform | belt_duty
+a nurse dressed for work | scrubs_top
+a blacksmith in dirty work clothes | apron_leather +dirt
+a queen in winter clothes | crown_gold
+a soldier in winter clothes | parka
+a king dressed for battle | armor_cuirass
+an elf dressed for battle | armor_leather
+an elf in elegant clothes | gown_medieval gown_fluted shirt_boho
+a fisherman in rain gear | boots_rain
+a beggar in torn dirty clothes | tunic_viking +torn +dirt
+a man in baggy clothes | fit>0 -dress_summer
+a woman in tight clothes | fit<0
+a man in black tie | jacket_dinner suit_black tuxedo_white
+a man in a black tie | tie_silk tie_red
+a woman dressed to kill | dress_lace_panel dress_evening gown_navy gown_fluted
+a man in his sunday best | suit_navy suit_black blazer
+a girl dressed up for a night out | dress_halter_belted dress_keyhole dress_lace_panel
+a man in dark winter clothes and a red scarf | scarf_wool
+a woman wearing a red hat and winter clothes | boots_winter
+a man in leather clothes | leather_jacket
+a woman clad in furs | cape_fur
+a woman in a denim outfit | shirt_denim_blue denim_jacket
+young woman, sporty outfit, ponytail | tshirt_cropped_sport halter_top leggings
+a man in black sportswear | track_jacket compression_shirt
+a man in sleep clothes | pyjama_top
+a man in prison clothes | jumpsuit
+a man in the robes of a high priest | robe_wizard
+a victorian lady dressed for a funeral | skirt_full_long
+a wild west man in fine clothes | waistcoat long_coat
+a cyberpunk woman in expensive clothes | turtleneck_tight
+a woman in a white fur coat | overcoat
+a woman in a leather corset and long skirt | top_bodice
+a woman in a brown corset over a white blouse | corset_belt
+a man in a grey hoodie, hood over his head | hood_monk
+a hacker in a black hoodie with the hood up | hood_monk
+a woman in a hooded cloak | hood_monk
+a man in a black frock coat | coat_frock
+a pirate captain in a long red captain's coat | coat_frock
+a scarecrow | mask_sack
+a slasher villain | mask_sack
+a man with a burlap sack over his head | mask_sack
+a fur trapper | hat_ushanka
+a speakeasy barkeeper from the 1920s | braces
+a woman in a nightie | slippers
+a bishop | cassock
+a choir singer | gown_judge
+a graduate on her graduation day | gown_judge
+a market woman | -gown_fluted
+a girl in mary janes and white socks | shoes_maryjane
+a lumberjack with suspenders | braces
+an aristocrat with a monocle | glasses_monocle
+a football player in full kit | -suit_slim
+a woman in a long red dress | dress_halter_long gown_fluted dress_evening
+a woman in a flowing white gown | gown_fluted dress_evening gown_navy dress_halter_long

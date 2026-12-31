@@ -1,0 +1,50 @@
+{
+ "metres": 0.43557,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "heels_platform",
+ "slot": "shoes",
+ "heel": 0.085,
+ "gap": 0.001,
+ "label": "Platform heels",
+ "tags": [
+  "party",
+  "disco",
+  "1970s",
+  "goth"
+ ],
+ "cut": "female",
+ "sole": 0.032,
+ "colors": [
+  "#5e1418",
+  "#d8bd9c"
+ ],
+ "regions": [
+  {
+   "name": "vinyl",
+   "fabric": "vinyl",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

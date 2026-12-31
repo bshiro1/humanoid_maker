@@ -1,0 +1,36 @@
+{
+ "id": "hat_sherpa",
+ "label": "Sherpa hat",
+ "slot": "head",
+ "tags": [
+  "winter",
+  "mountain",
+  "hippie"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.6506,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#3b3730"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "chunky_knit"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Mindfront (Sweden)",
+ "title": "Sherpa_Hat",
+ "url": "http://www.makehumancommunity.org/clothes/mindfront_sherpa_hat.html",
+ "source": "mh-clothes-hats-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

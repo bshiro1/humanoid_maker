@@ -1,0 +1,41 @@
+{
+ "id": "tube_top",
+ "label": "Tube top",
+ "slot": "top",
+ "ref": "female",
+ "metres": 0.60593,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_fine",
+   "color": "#c8505a",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "jersey",
+   "color": "#c8505a",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#c8505a"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "female",
+ "tags": [
+  "strapless",
+  "summer",
+  "party"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

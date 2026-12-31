@@ -1,0 +1,622 @@
+{
+  "street_hoodie": {
+    "label": "Hoodie and cargos",
+    "for": "male",
+    "tags": [
+      "street",
+      "casual",
+      "urban",
+      "skater",
+      "everyday"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt",
+        "color": "#e9e6df"
+      },
+      "mid": {
+        "item": "hoodie",
+        "color": "#7f858c"
+      },
+      "bottom": {
+        "item": "cargo_pants",
+        "color": "#4b4a3c"
+      },
+      "shoes": "sneakers_skate",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#e8e8e6"
+      }
+    },
+    "ages": [
+      18,
+      32
+    ]
+  },
+  "bomber_street": {
+    "label": "Bomber jacket and jeans",
+    "for": "male",
+    "tags": [
+      "street",
+      "casual",
+      "autumn",
+      "urban",
+      "everyday"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt",
+        "color": "#d9d6cf"
+      },
+      "outer": {
+        "item": "bomber_jacket",
+        "color": "#4a5140"
+      },
+      "bottom": {
+        "item": "jeans",
+        "color": "#23282f"
+      },
+      "shoes": "sneakers_high",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#26282b"
+      }
+    },
+    "ages": [
+      18,
+      44
+    ]
+  },
+  "denim_layers": {
+    "label": "Denim jacket and midi skirt",
+    "for": "female",
+    "tags": [
+      "street",
+      "casual",
+      "spring",
+      "everyday"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt",
+        "color": "#f0ede6",
+        "tuck": true
+      },
+      "outer": {
+        "item": "denim_jacket",
+        "color": "#6c8aa8"
+      },
+      "bottom": {
+        "item": "skirt_midi",
+        "color": "#3d3f45"
+      },
+      "shoes": "sneakers_low",
+      "socks": {
+        "item": "socks_ankle",
+        "color": "#efece6"
+      }
+    },
+    "ages": [
+      18,
+      44
+    ]
+  },
+  "detective": {
+    "label": "Detective in a trench coat",
+    "for": "male",
+    "tags": [
+      "detective",
+      "noir",
+      "rain",
+      "mystery",
+      "investigator"
+    ],
+    "wear": {
+      "top": {
+        "item": "dress_shirt",
+        "color": "#dfe3e8",
+        "tuck": true
+      },
+      "outer": {
+        "item": "trench_coat",
+        "color": "#b8a27e"
+      },
+      "bottom": {
+        "item": "chinos",
+        "color": "#3a3632"
+      },
+      "shoes": "shoes_derby_brown",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#3a302a"
+      },
+      "head": {
+        "item": "hat_fedora",
+        "color": "#4c4034"
+      }
+    }
+  },
+  "office_blazer": {
+    "label": "Blazer and chinos",
+    "for": "male",
+    "tags": [
+      "office",
+      "business",
+      "smart casual",
+      "everyday"
+    ],
+    "wear": {
+      "top": {
+        "item": "dress_shirt",
+        "color": "#e8ecf1",
+        "tuck": true
+      },
+      "outer": {
+        "item": "blazer",
+        "color": "#2c3448"
+      },
+      "bottom": {
+        "item": "chinos",
+        "color": "#8d8371"
+      },
+      "shoes": "shoes_loafer_classic",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#2c3448"
+      }
+    },
+    "ages": [
+      24,
+      68
+    ]
+  },
+  "office_blouse": {
+    "label": "Silk blouse and midi skirt",
+    "for": "female",
+    "tags": [
+      "office",
+      "business",
+      "elegant",
+      "everyday"
+    ],
+    "wear": {
+      "top": {
+        "item": "blouse_silk",
+        "color": "#e4d6c8",
+        "tuck": true
+      },
+      "bottom": {
+        "item": "skirt_midi",
+        "color": "#2f3442"
+      },
+      "shoes": {
+        "item": "heels_kitten",
+        "color": "#231f20"
+      }
+    },
+    "ages": [
+      24,
+      66
+    ]
+  },
+  "winter_puffer": {
+    "label": "Puffer jacket and turtleneck",
+    "for": "female",
+    "tags": [
+      "winter",
+      "snow",
+      "cold",
+      "street"
+    ],
+    "wear": {
+      "mid": {
+        "item": "sweater_turtle",
+        "color": "#d9d2c2"
+      },
+      "outer": {
+        "item": "puffer_jacket",
+        "color": "#7a2e2b"
+      },
+      "bottom": {
+        "item": "jeans",
+        "color": "#2b3340"
+      },
+      "shoes": "boots_winter",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#d9d2c2"
+      },
+      "head": {
+        "item": "beanie",
+        "color": "#d9d2c2"
+      },
+      "gloves": {
+        "item": "gloves_knit",
+        "color": "#2a2d33"
+      }
+    }
+  },
+  "puffer_vest": {
+    "label": "Puffer vest over a sweater",
+    "for": "any",
+    "tags": [
+      "casual",
+      "autumn",
+      "winter",
+      "outdoor",
+      "gilet",
+      "bodywarmer"
+    ],
+    "wear": {
+      "top": {
+        "item": "longsleeve",
+        "color": "#8c2f2b"
+      },
+      "mid": {
+        "item": "vest_puffer",
+        "color": "#26324a"
+      },
+      "bottom": "jeans",
+      "shoes": "boots_hiking",
+      "socks": {
+        "item": "socks_wool",
+        "color": "#b8b0a0"
+      },
+      "head": {
+        "item": "beanie",
+        "color": "#c9a13a"
+      }
+    }
+  },
+  "winter_coat": {
+    "label": "Camel overcoat",
+    "for": "male",
+    "tags": [
+      "winter",
+      "elegant",
+      "city",
+      "business"
+    ],
+    "wear": {
+      "mid": {
+        "item": "sweater_turtle",
+        "color": "#2b2d33"
+      },
+      "outer": {
+        "item": "overcoat",
+        "color": "#8b6f50"
+      },
+      "bottom": {
+        "item": "chinos",
+        "color": "#2e3036"
+      },
+      "shoes": "boots_chelsea",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#22242a"
+      },
+      "neckwear": {
+        "item": "scarf_wool",
+        "color": "#3d4557"
+      },
+      "gloves": {
+        "item": "gloves_leather",
+        "color": "#2a211c"
+      }
+    }
+  },
+  "track_day": {
+    "label": "Track jacket and joggers",
+    "for": "male",
+    "tags": [
+      "sport",
+      "gym",
+      "training",
+      "retro"
+    ],
+    "wear": {
+      "top": {
+        "item": "tank_top",
+        "color": "#efede8"
+      },
+      "outer": {
+        "item": "track_jacket",
+        "color": "#27365a"
+      },
+      "bottom": {
+        "item": "joggers",
+        "color": "#2b3140"
+      },
+      "shoes": "sneakers_running",
+      "socks": {
+        "item": "socks_ankle",
+        "color": "#efefef"
+      }
+    }
+  },
+  "trail_runner": {
+    "label": "Windbreaker on the trail",
+    "for": "female",
+    "tags": [
+      "sport",
+      "outdoor",
+      "hiking",
+      "rain"
+    ],
+    "wear": {
+      "top": {
+        "item": "longsleeve",
+        "color": "#5d6b58"
+      },
+      "outer": {
+        "item": "windbreaker",
+        "color": "#c9cdc9"
+      },
+      "bottom": {
+        "item": "cargo_shorts",
+        "color": "#6f6a55"
+      },
+      "shoes": "boots_hiking",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#8f8a78"
+      }
+    }
+  },
+  "biker_modern": {
+    "label": "Leather jacket and black jeans",
+    "for": "female",
+    "tags": [
+      "biker",
+      "rock",
+      "motorcycle",
+      "punk",
+      "night"
+    ],
+    "wear": {
+      "top": {
+        "item": "tank_top",
+        "color": "#d7d4cd",
+        "tuck": true
+      },
+      "outer": {
+        "item": "leather_jacket",
+        "color": "#1d1b1b"
+      },
+      "bottom": {
+        "item": "jeans",
+        "color": "#1f2126"
+      },
+      "shoes": "boots_biker",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#1c1c1e"
+      }
+    }
+  },
+  "grunge_flannel": {
+    "label": "Open flannel shirt over a tee",
+    "for": "male",
+    "tags": [
+      "grunge",
+      "casual",
+      "band",
+      "lumberjack",
+      "autumn",
+      "everyday"
+    ],
+    "wear": {
+      "top": {
+        "item": "tshirt",
+        "color": "#2b2d31"
+      },
+      "mid": {
+        "item": "flannel_shirt",
+        "color": "#8c2f2b",
+        "pattern": "buffalo_check"
+      },
+      "bottom": {
+        "item": "jeans",
+        "color": "#5d7492"
+      },
+      "shoes": "boots_combat",
+      "socks": {
+        "item": "socks_crew",
+        "color": "#3a3a3a"
+      }
+    },
+    "ages": [
+      18,
+      42
+    ]
+  },
+  "varsity_him": {
+    "label": "Varsity jacket, white T-shirt and jeans",
+    "for": "male",
+    "tags": [
+      "modern",
+      "college",
+      "student",
+      "youth",
+      "street",
+      "retro"
+    ],
+    "wear": {
+      "top": "tshirt_white",
+      "outer": "jacket_varsity",
+      "bottom": "jeans",
+      "shoes": "sneakers_low",
+      "socks": "socks_crew"
+    },
+    "ages": [
+      18,
+      40
+    ]
+  },
+  "varsity_her": {
+    "label": "Varsity jacket and tight jeans",
+    "for": "female",
+    "tags": [
+      "modern",
+      "college",
+      "student",
+      "youth",
+      "street",
+      "retro"
+    ],
+    "wear": {
+      "top": "tank_ribbed",
+      "outer": {
+        "item": "jacket_varsity",
+        "color": "#7a1f2b"
+      },
+      "bottom": "jeans_skinny_blue",
+      "shoes": "sneakers_high",
+      "socks": "socks_ankle"
+    },
+    "ages": [
+      18,
+      40
+    ]
+  },
+  "bodycon_night": {
+    "label": "Tight dress for the evening",
+    "for": "female",
+    "tags": [
+      "modern",
+      "party",
+      "club",
+      "evening",
+      "night"
+    ],
+    "wear": {
+      "one_piece": {
+        "item": "dress_bodycon",
+        "color": "#17181c"
+      },
+      "earrings": "earrings_hoops",
+      "shoes": "heels_pump"
+    },
+    "ages": [
+      18,
+      45
+    ]
+  },
+  "bodycon_red": {
+    "label": "Short red dress for a party",
+    "for": "female",
+    "tags": [
+      "modern",
+      "party",
+      "club",
+      "evening",
+      "night"
+    ],
+    "wear": {
+      "one_piece": {
+        "item": "dress_bodycon_mini",
+        "color": "#9c1a2c"
+      },
+      "earrings": "earrings_drop",
+      "shoes": "heels_strap"
+    },
+    "ages": [
+      18,
+      45
+    ]
+  },
+  "slip_dress_her": {
+    "label": "Satin slip dress",
+    "for": "female",
+    "tags": [
+      "modern",
+      "evening",
+      "party",
+      "nineties",
+      "elegant"
+    ],
+    "wear": {
+      "one_piece": "dress_slip",
+      "necklace": "necklace_pendant",
+      "shoes": "heels_strap"
+    },
+    "ages": [
+      18,
+      50
+    ]
+  },
+  "pea_coat_him": {
+    "label": "Pea coat, roll-neck and dark jeans",
+    "for": "male",
+    "tags": [
+      "modern",
+      "winter",
+      "autumn",
+      "city",
+      "navy"
+    ],
+    "wear": {
+      "top": "turtleneck_tight",
+      "outer": "coat_pea",
+      "bottom": "jeans_classic",
+      "shoes": "boots_chelsea",
+      "socks": "socks_crew"
+    },
+    "ages": [
+      18,
+      75
+    ]
+  },
+  "duffle_coat": {
+    "label": "Duffle coat with a scarf",
+    "for": "any",
+    "tags": [
+      "modern",
+      "winter",
+      "autumn",
+      "student",
+      "city"
+    ],
+    "wear": {
+      "top": "dress_shirt",
+      "outer": "coat_duffle",
+      "neckwear": "scarf_wool",
+      "bottom": "chinos",
+      "shoes": "shoes_brogue",
+      "socks": "socks_crew",
+      "head": {
+        "item": "beanie",
+        "color": "#2f3a4a"
+      },
+      "gloves": {
+        "item": "gloves_knit",
+        "color": "#3a3f48"
+      }
+    },
+    "ages": [
+      18,
+      75
+    ]
+  },
+  "hockey_fan": {
+    "label": "Hockey jersey and jeans",
+    "for": "any",
+    "tags": [
+      "modern",
+      "sport",
+      "youth",
+      "street",
+      "team"
+    ],
+    "wear": {
+      "top": "jersey_hockey",
+      "bottom": "jeans",
+      "shoes": "sneakers_high",
+      "socks": "socks_crew"
+    },
+    "ages": [
+      18,
+      60
+    ]
+  }
+}

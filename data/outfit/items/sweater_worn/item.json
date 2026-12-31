@@ -1,0 +1,32 @@
+{
+ "id": "sweater_worn",
+ "label": "Worn-out sweater",
+ "slot": "mid",
+ "tags": [
+  "poor",
+  "post_apocalyptic",
+  "farmer"
+ ],
+ "ref": "template",
+ "metres": 1.31603,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#492222"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_knit"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "unknown",
+ "title": "Worn out sweater",
+ "url": "http://www.makehumancommunity.org/clothes/janexx_old_female_sweater.html",
+ "source": "mh-clothes-longsleeve-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

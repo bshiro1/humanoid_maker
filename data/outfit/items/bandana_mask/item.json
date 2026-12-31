@@ -1,0 +1,33 @@
+{
+ "id": "bandana_mask",
+ "label": "Bandana over the face",
+ "slot": "mask",
+ "tags": [
+  "outlaw",
+  "western",
+  "punk"
+ ],
+ "gap": 0.002,
+ "ref": "template",
+ "metres": 85.44407,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#600202"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "culturalibre",
+ "title": "Bandana mask",
+ "url": "http://www.makehumancommunity.org/clothes/bandana_mask.html",
+ "source": "mh-accessories-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

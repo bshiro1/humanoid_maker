@@ -1,0 +1,32 @@
+{
+ "id": "piercing_nose_ring",
+ "label": "Nose ring",
+ "slot": "piercing",
+ "tags": [
+  "punk",
+  "everyday"
+ ],
+ "moves": "parts",
+ "ref": "template",
+ "metres": 0.00587,
+ "maps": {
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#dcdad6"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "silver",
+   "color": "#dcdad6",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "WojackOWL",
+ "title": "Nose Ring Right",
+ "url": "http://www.makehumancommunity.org/clothes/nose_ring_right.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,59 @@
+{
+ "metres": 0.46595,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "boots_chelsea",
+ "slot": "shoes",
+ "heel": 0.016,
+ "gap": 0.001,
+ "label": "Chelsea boots",
+ "tags": [
+  "everyday",
+  "business",
+  "autumn"
+ ],
+ "sole": 0.007,
+ "colors": [
+  "#482a19",
+  "#1c1613",
+  "#3a2a1e"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "rib_knit",
+   "fabric": "rib_knit",
+   "dye": 2
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  },
+  {
+   "name": "webbing",
+   "fabric": "webbing",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

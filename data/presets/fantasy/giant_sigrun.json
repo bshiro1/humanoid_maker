@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "giant_sigrun",
+ "name": "Sigrun Highpass",
+ "label": "Giantess of the northern pass",
+ "tags": [
+  "fantasy",
+  "giant",
+  "big",
+  "strong"
+ ],
+ "about": "Carries travellers over the river for a song.",
+ "seed": 21,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "giant"
+ }
+}

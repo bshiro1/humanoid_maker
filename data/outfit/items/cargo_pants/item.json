@@ -1,0 +1,58 @@
+{
+ "id": "cargo_pants",
+ "label": "Cargo trousers",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "ripstop",
+   "color": "#6b6a4f"
+  },
+  {
+   "name": "buttons",
+   "fabric": "plastic",
+   "color": "#3b382c",
+   "dye": 3
+  },
+  {
+   "name": "thread",
+   "fabric": "poplin",
+   "color": "#6d6a52",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "cargo",
+  "cargo pants",
+  "trousers",
+  "utility",
+  "military",
+  "streetwear",
+  "pockets",
+  "tactical"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.47809,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Cargo trousers",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 70354,
+  "2": 20000,
+  "3": 4498,
+  "4": 1424
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "metres": 0.45587,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "shoes_deck",
+ "slot": "shoes",
+ "heel": 0.0,
+ "gap": 0.001,
+ "label": "Deck shoes",
+ "tags": [
+  "everyday",
+  "summer",
+  "sailing",
+  "beach"
+ ],
+ "sole": 0.016,
+ "colors": [
+  "#8b5f3a",
+  "#d2b48c",
+  "#efece4"
+ ],
+ "regions": [
+  {
+   "name": "nubuck",
+   "fabric": "nubuck",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 3
+  },
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 2
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

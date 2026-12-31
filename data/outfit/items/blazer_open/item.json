@@ -1,0 +1,55 @@
+{
+ "id": "blazer_open",
+ "label": "Open blazer",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "houndstooth_wool",
+   "color": "#6a6257"
+  },
+  {
+   "name": "buttons",
+   "fabric": "wood",
+   "color": "#4b3524",
+   "dye": 3
+  },
+  {
+   "name": "thread",
+   "fabric": "poplin",
+   "color": "#1d2230",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0035,
+ "tags": [
+  "blazer",
+  "open jacket",
+  "sport coat",
+  "smart casual",
+  "tweed",
+  "unbuttoned"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.35228,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0026,
+ "title": "Open blazer",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 77956,
+  "2": 20000,
+  "3": 4500,
+  "4": 1299
+ }
+}

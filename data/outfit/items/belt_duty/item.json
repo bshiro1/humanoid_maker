@@ -1,0 +1,204 @@
+{
+ "metres": 1.31834,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "belt_duty",
+ "label": "Duty belt with holster and pouches",
+ "slot": "belt",
+ "layer": 46,
+ "tags": [
+  "police",
+  "guard",
+  "uniform",
+  "tactical"
+ ],
+ "stiff": [
+  "holster_cordura",
+  "holster_plastic",
+  "holster_black_metal",
+  "holster_rubber",
+  "holster_leather",
+  "holster_wood",
+  "holster_webbing",
+  "holster_steel",
+  "holster_gloss_plastic",
+  "holster_brass",
+  "holster_silver",
+  "holster_canvas",
+  "holster_suede",
+  "holster_nylon",
+  "holster_feathers",
+  "holster_polished_gold",
+  "holster_leather_worn",
+  "holster_athletic_mesh",
+  "mag_cordura",
+  "mag_plastic",
+  "mag_black_metal",
+  "mag_rubber",
+  "mag_leather",
+  "mag_wood",
+  "mag_webbing",
+  "mag_steel",
+  "mag_gloss_plastic",
+  "mag_brass",
+  "mag_silver",
+  "mag_canvas",
+  "mag_suede",
+  "mag_nylon",
+  "mag_feathers",
+  "mag_polished_gold",
+  "mag_leather_worn",
+  "mag_athletic_mesh",
+  "radio_cordura",
+  "radio_plastic",
+  "radio_black_metal",
+  "radio_rubber",
+  "radio_leather",
+  "radio_wood",
+  "radio_webbing",
+  "radio_steel",
+  "radio_gloss_plastic",
+  "radio_brass",
+  "radio_silver",
+  "radio_canvas",
+  "radio_suede",
+  "radio_nylon",
+  "radio_feathers",
+  "radio_polished_gold",
+  "radio_leather_worn",
+  "radio_athletic_mesh",
+  "cuffs_cordura",
+  "cuffs_plastic",
+  "cuffs_black_metal",
+  "cuffs_rubber",
+  "cuffs_leather",
+  "cuffs_wood",
+  "cuffs_webbing",
+  "cuffs_steel",
+  "cuffs_gloss_plastic",
+  "cuffs_brass",
+  "cuffs_silver",
+  "cuffs_canvas",
+  "cuffs_suede",
+  "cuffs_nylon",
+  "cuffs_feathers",
+  "cuffs_polished_gold",
+  "cuffs_leather_worn",
+  "cuffs_athletic_mesh",
+  "torch_cordura",
+  "torch_plastic",
+  "torch_black_metal",
+  "torch_rubber",
+  "torch_leather",
+  "torch_wood",
+  "torch_webbing",
+  "torch_steel",
+  "torch_gloss_plastic",
+  "torch_brass",
+  "torch_silver",
+  "torch_canvas",
+  "torch_suede",
+  "torch_nylon",
+  "torch_feathers",
+  "torch_polished_gold",
+  "torch_leather_worn",
+  "torch_athletic_mesh"
+ ],
+ "moves": "cloth",
+ "gap": 0.003,
+ "thickness": 0.003,
+ "see_through": true,
+ "colors": [
+  "#1c1e22",
+  "#1a1b1d",
+  "#3a3c40"
+ ],
+ "regions": [
+  {
+   "name": "webbing",
+   "fabric": "webbing",
+   "dye": 1
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 2
+  },
+  {
+   "name": "holster_cordura",
+   "fabric": "cordura",
+   "dye": 1
+  },
+  {
+   "name": "holster_plastic",
+   "fabric": "plastic",
+   "dye": 2
+  },
+  {
+   "name": "holster_black_metal",
+   "fabric": "black_metal",
+   "dye": 2
+  },
+  {
+   "name": "holster_webbing",
+   "fabric": "webbing",
+   "dye": 1
+  },
+  {
+   "name": "mag_cordura",
+   "fabric": "cordura",
+   "dye": 1
+  },
+  {
+   "name": "mag_black_metal",
+   "fabric": "black_metal",
+   "dye": 3
+  },
+  {
+   "name": "radio_plastic",
+   "fabric": "plastic",
+   "dye": 2
+  },
+  {
+   "name": "radio_rubber",
+   "fabric": "rubber",
+   "dye": 2
+  },
+  {
+   "name": "radio_cordura",
+   "fabric": "cordura",
+   "dye": 1
+  },
+  {
+   "name": "cuffs_cordura",
+   "fabric": "cordura",
+   "dye": 1
+  },
+  {
+   "name": "cuffs_black_metal",
+   "fabric": "black_metal",
+   "dye": 3
+  },
+  {
+   "name": "torch_black_metal",
+   "fabric": "black_metal",
+   "dye": 2
+  },
+  {
+   "name": "torch_webbing",
+   "fabric": "webbing",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

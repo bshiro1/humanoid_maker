@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "gnome_wilma",
+ "name": "Wilma Thistlewick",
+ "label": "Gnome herbalist",
+ "tags": [
+  "fantasy",
+  "gnome",
+  "small",
+  "old",
+  "friendly"
+ ],
+ "about": "Her tea cures everything except curiosity.",
+ "seed": 7,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "gnome"
+ }
+}

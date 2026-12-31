@@ -1,0 +1,58 @@
+{
+ "metres": 0.61301,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "staff_wood",
+ "label": "Gnarled wooden staff",
+ "slot": "held",
+ "tags": [
+  "staff",
+  "wizard",
+  "mage",
+  "druid",
+  "hermit",
+  "pilgrim",
+  "stick",
+  "rod",
+  "wand",
+  "magic",
+  "old",
+  "wood",
+  "quarterstaff",
+  "shepherd",
+  "monk"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "staff",
+ "tip": 1.18,
+ "colors": [
+  "#5e4532",
+  "#392316"
+ ],
+ "regions": [
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 1
+  },
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

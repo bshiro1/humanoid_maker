@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "giant_oskar",
+ "name": "Oskar Hillbreaker",
+ "label": "Hill giant",
+ "tags": [
+  "fantasy",
+  "giant",
+  "big",
+  "strong"
+ ],
+ "about": "Careful where he steps. Mostly.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "giant"
+ }
+}

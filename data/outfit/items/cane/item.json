@@ -1,0 +1,60 @@
+{
+ "metres": 0.31996,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "cane",
+ "label": "Walking stick with a crook",
+ "slot": "held",
+ "tags": [
+  "stick",
+  "walking-stick",
+  "cane",
+  "crutch",
+  "old",
+  "elderly",
+  "grandfather",
+  "gentleman",
+  "hiking",
+  "limp",
+  "wood"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "cane",
+ "tip": 0.872,
+ "colors": [
+  "#785132",
+  "#1b1b1c",
+  "#c0c1c3"
+ ],
+ "regions": [
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 1
+  },
+  {
+   "name": "silver",
+   "fabric": "silver",
+   "dye": 3
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

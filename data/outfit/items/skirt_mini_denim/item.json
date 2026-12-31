@@ -1,0 +1,45 @@
+{
+ "id": "skirt_mini_denim",
+ "label": "Denim mini skirt",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "denim",
+   "color": "#4d6a88"
+  }
+ ],
+ "gap": 0.0018,
+ "thread": "#c08a45",
+ "tags": [
+  "denim skirt",
+  "mini",
+  "jean skirt",
+  "casual",
+  "summer",
+  "streetwear"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 0.92282,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0024,
+ "title": "Denim mini skirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 21312,
+  "2": 15984,
+  "3": 4499,
+  "4": 1299
+ }
+}

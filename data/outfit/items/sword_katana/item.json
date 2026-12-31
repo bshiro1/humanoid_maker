@@ -1,0 +1,63 @@
+{
+ "metres": 0.32915,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "sword_katana",
+ "label": "Katana",
+ "slot": "held",
+ "tags": [
+  "sword",
+  "katana",
+  "samurai",
+  "japanese",
+  "ninja",
+  "ronin",
+  "blade",
+  "weapon"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "down",
+ "tip": 0.8,
+ "as": "sword",
+ "colors": [
+  "#1d2430",
+  "#d6d0be",
+  "#a3a5a9"
+ ],
+ "regions": [
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "battered_steel",
+   "fabric": "battered_steel",
+   "dye": 3
+  },
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 3
+  },
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

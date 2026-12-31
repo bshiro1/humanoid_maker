@@ -1,0 +1,50 @@
+{
+ "id": "tights_ribbed",
+ "label": "Ribbed tights",
+ "slot": "legwear",
+ "ref": "female",
+ "metres": 1.18755,
+ "thickness": 0.0011,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_fine",
+   "color": "#4b4650",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "jersey",
+   "color": "#4b4650",
+   "dye": 1
+  },
+  {
+   "name": "sole",
+   "fabric": "jersey",
+   "color": "#4b4650",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#4b4650"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "tights",
+  "legwear",
+  "ribbed",
+  "knit",
+  "winter",
+  "warm"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

@@ -1,0 +1,65 @@
+{
+ "metres": 0.93525,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "helmet_football",
+ "label": "American football helmet",
+ "slot": "head",
+ "tags": [
+  "football",
+  "helmet",
+  "american",
+  "gridiron",
+  "quarterback",
+  "nfl",
+  "player",
+  "sport",
+  "linebacker",
+  "cage",
+  "face",
+  "mask"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "push": false,
+ "colors": [
+  "#8e1b22",
+  "#efece5",
+  "#9da1a6"
+ ],
+ "regions": [
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 1
+  },
+  {
+   "name": "neoprene",
+   "fabric": "neoprene",
+   "dye": 0
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "webbing",
+   "fabric": "webbing",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

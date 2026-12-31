@@ -1,0 +1,63 @@
+{
+ "id": "ao_dai",
+ "label": "Ao dai tunic",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#c8213a"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "brushed_gold",
+   "color": "#d7b45a"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "satin",
+   "color": "#8f1527"
+  }
+ ],
+ "gap": 0.003,
+ "tags": [
+  "ao dai",
+  "vietnamese",
+  "vietnam",
+  "tunic",
+  "long tunic",
+  "side slits",
+  "tet",
+  "lunar new year",
+  "traditional",
+  "southeast asian",
+  "stand collar",
+  "elegant",
+  "school uniform"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.51692,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0016,
+ "title": "Ao dai tunic",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 74322,
+  "2": 19999,
+  "3": 4499,
+  "4": 1299
+ }
+}

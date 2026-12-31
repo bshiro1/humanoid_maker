@@ -1,0 +1,51 @@
+{
+ "id": "dress_slip",
+ "label": "Slip dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "satin",
+   "color": "#b9a48f"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "slip dress",
+  "satin dress",
+  "silk dress",
+  "cami dress",
+  "spaghetti straps",
+  "thin straps",
+  "nineties",
+  "90s",
+  "evening",
+  "date night",
+  "minimalist",
+  "bias cut",
+  "midi dress"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.1338,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0012,
+ "title": "Slip dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 52864,
+  "2": 19999,
+  "3": 4499,
+  "4": 1300
+ }
+}

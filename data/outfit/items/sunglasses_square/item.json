@@ -1,0 +1,52 @@
+{
+ "metres": 6.90973,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "alpha": "alpha.png",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "sunglasses_square",
+ "label": "Square sunglasses",
+ "slot": "eyewear",
+ "tags": [
+  "summer",
+  "cool",
+  "agent"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0002,
+ "see_through": true,
+ "push": false,
+ "colors": [
+  "#17181b",
+  "#3b3e42",
+  "#c8a45a"
+ ],
+ "regions": [
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 1
+  },
+  {
+   "name": "gold",
+   "fabric": "gold",
+   "dye": 3
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

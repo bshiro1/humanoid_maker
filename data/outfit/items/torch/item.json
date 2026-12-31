@@ -1,0 +1,61 @@
+{
+ "metres": 0.40757,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "torch",
+ "label": "Torch with glowing head",
+ "slot": "held",
+ "tags": [
+  "torch",
+  "flambeau",
+  "fire",
+  "dungeon",
+  "explorer",
+  "adventurer",
+  "mob",
+  "villager",
+  "medieval",
+  "light",
+  "brand"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "raise",
+ "tip": 0.3,
+ "colors": [
+  "#442b1a",
+  "#0e0a09",
+  "#6b6d70"
+ ],
+ "regions": [
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 1
+  },
+  {
+   "name": "ember",
+   "fabric": "burlap",
+   "dye": 2,
+   "glow": 4.0
+  },
+  {
+   "name": "battered_steel",
+   "fabric": "battered_steel",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

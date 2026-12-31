@@ -1,0 +1,36 @@
+{
+ "id": "fishing_hat",
+ "label": "Brimmed felt hat",
+ "slot": "head",
+ "tags": [
+  "hunter",
+  "fishing",
+  "outdoor"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 1.00825,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#313f26"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "felt"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Mindfront (Sweden)",
+ "title": "Fishing_Hat_01",
+ "url": "http://www.makehumancommunity.org/clothes/mindfront_fishing_hat_01.html",
+ "source": "mh-clothes-hats-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

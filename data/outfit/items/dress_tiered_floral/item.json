@@ -1,0 +1,38 @@
+{
+ "id": "dress_tiered_floral",
+ "label": "Tiered flower dress",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "summer",
+  "boho"
+ ],
+ "ref": "template",
+ "metres": 2.00509,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#edd5db",
+  "#b0ca53",
+  "#d34d82"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "georgette"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Dress with Tiered Skirt",
+ "url": "http://www.makehumancommunity.org/clothes/dress_with_tiered_skirt.html",
+ "source": "mh-clothes-dresses-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2,
+  3
+ ]
+}

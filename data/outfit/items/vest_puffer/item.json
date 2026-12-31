@@ -1,0 +1,67 @@
+{
+ "id": "vest_puffer",
+ "label": "Puffer vest",
+ "slot": "mid",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "nylon",
+   "color": "#2f3a4a"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "nylon",
+   "color": "#2f3a4a"
+  },
+  {
+   "name": "zip",
+   "dye": 0,
+   "fabric": "steel",
+   "color": "#a9adb2"
+  },
+  {
+   "name": "zip_tape",
+   "dye": 0,
+   "fabric": "canvas",
+   "color": "#22252a"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "puffer vest",
+  "body warmer",
+  "gilet",
+  "down vest",
+  "quilted",
+  "winter",
+  "padded",
+  "warm",
+  "outdoor",
+  "streetwear",
+  "casual"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.28914,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0024,
+ "title": "Puffer vest",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 55186,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "hakama",
+ "label": "Hakama",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#2a3048"
+  },
+  {
+   "name": "belt",
+   "dye": 2,
+   "fabric": "twill",
+   "color": "#2a3048"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "hakama",
+  "japanese",
+  "samurai",
+  "aikido",
+  "kendo",
+  "ronin",
+  "swordsman",
+  "wide pleated trousers",
+  "pleated trousers",
+  "archer",
+  "kyudo",
+  "miko",
+  "shrine",
+  "traditional",
+  "edo"
+ ],
+ "layer": 33,
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 2.18453,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Hakama",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 82366,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

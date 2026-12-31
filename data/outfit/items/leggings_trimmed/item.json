@@ -1,0 +1,33 @@
+{
+ "id": "leggings_trimmed",
+ "label": "Sports leggings with trim",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "gym",
+  "yoga",
+  "running"
+ ],
+ "ref": "template",
+ "metres": 1.20315,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#333333"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "female_sportsuit01",
+ "url": "http://www.makehumancommunity.org/clothes/female_sportsuit01.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+}

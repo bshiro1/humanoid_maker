@@ -1,0 +1,55 @@
+{
+ "metres": 0.93266,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "mob_cap",
+ "label": "Mob cap with frill",
+ "slot": "head",
+ "tags": [
+  "mob",
+  "cap",
+  "maid",
+  "housemaid",
+  "servant",
+  "bonnet",
+  "georgian",
+  "colonial",
+  "victorian",
+  "cook",
+  "dairy",
+  "milkmaid",
+  "grandmother",
+  "nightcap",
+  "history"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#f1ede2",
+  "#f1ede2"
+ ],
+ "regions": [
+  {
+   "name": "linen",
+   "fabric": "linen",
+   "dye": 1
+  },
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

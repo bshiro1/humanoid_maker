@@ -1,0 +1,43 @@
+{
+ "id": "beanie_slouchy",
+ "label": "Slouchy beanie",
+ "slot": "head",
+ "ref": "template",
+ "metres": 0.71258,
+ "thickness": 0.0022,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_fine",
+   "color": "#7d5a4a",
+   "dye": 1
+  },
+  {
+   "name": "cuff",
+   "fabric": "rib_fine",
+   "color": "#7d5a4a",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#7d5a4a"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "hat",
+  "knit",
+  "winter",
+  "hipster",
+  "loose"
+ ],
+ "hair": "tuck",
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

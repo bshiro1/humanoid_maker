@@ -1,0 +1,67 @@
+{
+ "metres": 1.32577,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "shield_round",
+ "label": "Round wooden shield",
+ "slot": "held_left",
+ "tags": [
+  "shield",
+  "round",
+  "viking",
+  "norse",
+  "barbarian",
+  "warrior",
+  "targe",
+  "buckler",
+  "gladiator",
+  "greek",
+  "hoplite",
+  "spartan",
+  "wood"
+ ],
+ "moves": "rigid",
+ "bone": "left_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "shield",
+ "as": "shield",
+ "colors": [
+  "#755635",
+  "#50291d",
+  "#6b6d70"
+ ],
+ "regions": [
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 1
+  },
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 2
+  },
+  {
+   "name": "battered_steel",
+   "fabric": "battered_steel",
+   "dye": 3
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "top_offshoulder",
+ "label": "Off-shoulder top",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "summer",
+  "casual"
+ ],
+ "ref": "template",
+ "metres": 1.39727,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#f7f6f4"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "offshoulder_top",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_off-shoulder_long-sleeve_top.html",
+ "source": "mh-clothes-longsleeve-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

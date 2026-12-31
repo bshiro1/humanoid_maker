@@ -1,0 +1,37 @@
+{
+ "id": "blouse_dark_ruffle",
+ "label": "Dark ruffled blouse",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "romantic",
+  "gothic"
+ ],
+ "ref": "template",
+ "metres": 1.22571,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#000103",
+  "#396449"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "georgette"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "ruffle_sleeve_peasantblouse",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_ruffle_sleeve_peasant_blouse_1.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2
+ ],
+ "plain_when_dyed": true
+}

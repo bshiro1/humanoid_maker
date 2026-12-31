@@ -1,0 +1,61 @@
+{
+ "metres": 0.5586,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "axe_battle",
+ "label": "Battle axe",
+ "slot": "held",
+ "tags": [
+  "axe",
+  "battleaxe",
+  "viking",
+  "barbarian",
+  "dwarf",
+  "warrior",
+  "orc",
+  "hatchet",
+  "weapon",
+  "executioner",
+  "lumberjack"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "down",
+ "tip": 0.56,
+ "as": "sword",
+ "colors": [
+  "#492e1c",
+  "#392416",
+  "#75787c"
+ ],
+ "regions": [
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 1
+  },
+  {
+   "name": "battered_steel",
+   "fabric": "battered_steel",
+   "dye": 3
+  },
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

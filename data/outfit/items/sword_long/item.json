@@ -1,0 +1,65 @@
+{
+ "metres": 0.40355,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "sword_long",
+ "label": "Long sword",
+ "slot": "held",
+ "tags": [
+  "sword",
+  "longsword",
+  "knight",
+  "medieval",
+  "warrior",
+  "paladin",
+  "crusader",
+  "king",
+  "hero",
+  "blade",
+  "broadsword",
+  "bastard",
+  "greatsword",
+  "weapon",
+  "claymore"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "down",
+ "tip": 0.915,
+ "as": "sword",
+ "colors": [
+  "#b18a45",
+  "#392416",
+  "#b2b6bb"
+ ],
+ "regions": [
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 2
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

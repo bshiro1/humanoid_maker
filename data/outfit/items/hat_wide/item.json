@@ -1,0 +1,56 @@
+{
+ "metres": 0.87517,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_wide",
+ "label": "Flat hat with a wide brim",
+ "slot": "head",
+ "tags": [
+  "hat",
+  "wide",
+  "brim",
+  "plague",
+  "doctor",
+  "puritan",
+  "pilgrim",
+  "priest",
+  "preacher",
+  "gaucho",
+  "amish",
+  "inquisitor",
+  "witch",
+  "hunter",
+  "vampire",
+  "hunter"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#1a1818",
+  "#0f0e0e"
+ ],
+ "regions": [
+  {
+   "name": "felt",
+   "fabric": "felt",
+   "dye": 1
+  },
+  {
+   "name": "rib_fine",
+   "fabric": "rib_fine",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

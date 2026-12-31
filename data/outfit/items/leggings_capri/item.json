@@ -1,0 +1,42 @@
+{
+ "id": "leggings_capri",
+ "label": "Capri leggings",
+ "slot": "bottom",
+ "ref": "female",
+ "metres": 1.21788,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra",
+   "color": "#3b2f45",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "lycra",
+   "color": "#3b2f45",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#3b2f45"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "sport",
+  "yoga",
+  "gym",
+  "short"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

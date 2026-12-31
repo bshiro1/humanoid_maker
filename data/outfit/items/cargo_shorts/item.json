@@ -1,0 +1,56 @@
+{
+ "id": "cargo_shorts",
+ "label": "Cargo shorts",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#a08f6c"
+  },
+  {
+   "name": "buttons",
+   "fabric": "plastic",
+   "color": "#3b382c",
+   "dye": 3
+  },
+  {
+   "name": "thread",
+   "fabric": "poplin",
+   "color": "#6d6a52",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "cargo shorts",
+  "shorts",
+  "summer",
+  "utility",
+  "outdoor",
+  "pockets"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.08687,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Cargo shorts",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 46722,
+  "2": 19999,
+  "3": 4500,
+  "4": 1293
+ }
+}

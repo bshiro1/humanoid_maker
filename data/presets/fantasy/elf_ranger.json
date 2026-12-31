@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "elf_ranger",
+ "name": "Faelan Reed",
+ "label": "Wood elf ranger",
+ "tags": [
+  "fantasy",
+  "elf",
+  "archer",
+  "outdoor"
+ ],
+ "about": "Moves through dry leaves without a sound.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "elf",
+  "back.item": "quiver"
+ }
+}

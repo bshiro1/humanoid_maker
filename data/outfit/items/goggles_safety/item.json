@@ -1,0 +1,43 @@
+{
+ "id": "goggles_safety",
+ "label": "Safety glasses",
+ "slot": "eyewear",
+ "tags": [
+  "laboratory",
+  "doctor",
+  "worker"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.001,
+ "see_through": true,
+ "ref": "template",
+ "metres": 0.19145,
+ "maps": {
+  "alpha": "alpha.png",
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#4374a8",
+  "#333333"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "plastic"
+  },
+  {
+   "name": "lens",
+   "fabric": "glass",
+   "dye": 2
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Covid Goggles1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_covid_goggles1.html",
+ "source": "mh-clothes-medical-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

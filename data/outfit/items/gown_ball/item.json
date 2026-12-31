@@ -1,0 +1,76 @@
+{
+ "id": "gown_ball",
+ "label": "Ball gown",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "satin",
+   "color": "#6f8fb8"
+  },
+  {
+   "name": "skirt",
+   "dye": 1,
+   "fabric": "satin",
+   "color": "#6f8fb8"
+  },
+  {
+   "name": "trim",
+   "dye": 2,
+   "fabric": "floral_jacquard",
+   "color": "#8ea8cb"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "satin",
+   "color": "#d9e2ee"
+  }
+ ],
+ "gap": 0.0022,
+ "tags": [
+  "ball gown",
+  "ballgown",
+  "princess dress",
+  "princess gown",
+  "princess",
+  "royal",
+  "queen",
+  "full skirt",
+  "fairytale",
+  "cinderella",
+  "debutante",
+  "waltz",
+  "wedding",
+  "prom dress",
+  "quinceanera",
+  "floor-length",
+  "evening gown",
+  "masquerade",
+  "18th century",
+  "19th century"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 3.56521,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Ball gown",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 76736,
+  "2": 20000,
+  "3": 4499,
+  "4": 1300
+ }
+}

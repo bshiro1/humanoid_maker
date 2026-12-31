@@ -1,0 +1,42 @@
+{
+ "id": "halter_top",
+ "label": "Halter top",
+ "slot": "top",
+ "ref": "female",
+ "metres": 0.82552,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "color": "#1f6f78",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "jersey",
+   "color": "#1f6f78",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#1f6f78"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "female",
+ "tags": [
+  "halter",
+  "summer",
+  "party",
+  "backless"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "files": [],
+    "title": "Mouth: no bundled files",
+    "author": "Humanoid Maker",
+    "licence": "self-made",
+    "url": "",
+    "changes": "Pictures of teeth, gums, tongue and lining are computed at run time by hm/mouth. The meshes come from the base model in data/base; braces, grills and the tongue stud are built by code."
+  }
+]

@@ -1,0 +1,32 @@
+{
+ "id": "sweater_cream",
+ "label": "Cream knitted sweater",
+ "slot": "mid",
+ "tags": [
+  "casual",
+  "winter",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 1.4245,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#a8a298"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "chunky_knit"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Mindfront (Sweden)",
+ "title": "Knitted_Sweater_01",
+ "url": "http://www.makehumancommunity.org/clothes/mindfront_knitted_sweater_01.html",
+ "source": "mh-clothes-longsleeve-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "skirt_polka",
+ "label": "Polka dot skirt",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "retro",
+  "1950s"
+ ],
+ "ref": "template",
+ "metres": 1.66889,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#ffffff",
+  "#000000",
+  "#363636"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "PolkadotSkirt",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_retro_polka_dot_skirt.html",
+ "source": "mh-clothes-skirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2,
+  3
+ ]
+}

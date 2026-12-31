@@ -1,0 +1,44 @@
+{
+ "id": "trunks",
+ "label": "Trunks",
+ "slot": "underwear_bottom",
+ "ref": "male",
+ "metres": 0.76758,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "color": "#30343d",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "webbing",
+   "color": "#1d1f25",
+   "dye": 2
+  }
+ ],
+ "colors": [
+  "#30343d",
+  "#1d1f25"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "male",
+ "tags": [
+  "underwear",
+  "boxer briefs",
+  "base",
+  "sport",
+  "plain"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

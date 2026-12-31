@@ -1,0 +1,66 @@
+{
+ "metres": 0.54533,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "boots_hiking",
+ "slot": "shoes",
+ "heel": 0.012,
+ "gap": 0.001,
+ "label": "Hiking boots",
+ "tags": [
+  "everyday",
+  "outdoor",
+  "hiking",
+  "worker"
+ ],
+ "shaft": false,
+ "sole": 0.024,
+ "colors": [
+  "#6d4c30",
+  "#3d4137",
+  "#262523"
+ ],
+ "regions": [
+  {
+   "name": "nubuck",
+   "fabric": "nubuck",
+   "dye": 1
+  },
+  {
+   "name": "cordura",
+   "fabric": "cordura",
+   "dye": 2
+  },
+  {
+   "name": "lining",
+   "fabric": "jersey",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  },
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 3
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

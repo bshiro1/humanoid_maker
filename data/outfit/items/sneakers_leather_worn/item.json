@@ -1,0 +1,34 @@
+{
+ "id": "sneakers_leather_worn",
+ "label": "Worn leather trainers",
+ "slot": "shoes",
+ "tags": [
+  "everyday",
+  "vintage",
+  "post-apocalyptic"
+ ],
+ "ref": "template",
+ "metres": 0.69412,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "heel": 0.0,
+ "colors": [
+  "#585550",
+  "#b2afc6"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "shoes02",
+ "url": "http://www.makehumancommunity.org/clothes/shoes02.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

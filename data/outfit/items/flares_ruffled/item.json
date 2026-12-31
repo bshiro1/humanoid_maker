@@ -1,0 +1,33 @@
+{
+ "id": "flares_ruffled",
+ "label": "Flared trousers with ruffles",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "1970s",
+  "dance",
+  "disco"
+ ],
+ "ref": "template",
+ "metres": 1.61764,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#3a4c65"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "denim"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "elvs_discopant_sruffle1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_disco_pants_single_ruffles.html",
+ "source": "mh-clothes-pants-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

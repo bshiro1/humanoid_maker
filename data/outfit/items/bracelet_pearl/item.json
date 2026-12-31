@@ -1,0 +1,32 @@
+{
+ "id": "bracelet_pearl",
+ "label": "Pearl bracelet",
+ "slot": "bracelet",
+ "tags": [
+  "elegant",
+  "wedding"
+ ],
+ "gap": 0.001,
+ "ref": "template",
+ "metres": 0.11476,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#ebebeb"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "pearl"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Bracelet Pearls-L1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_bracelet_pearlsl1.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "merman_corin",
+ "name": "Corin of the Deep",
+ "label": "Merman of the kelp forest",
+ "tags": [
+  "fantasy",
+  "merfolk",
+  "merman",
+  "sea"
+ ],
+ "about": "Has never seen a dry book.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "merfolk"
+ }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "files": [
+      "nails.npz",
+      "feet.npz",
+      "../base/toes.npz"
+    ],
+    "title": "Human Base Meshes (bundle v1.4.1): realistic male and female hands and feet",
+    "author": "Blender Studio and the Blender community",
+    "licence": "CC0",
+    "url": "https://www.blender.org/download/demo-files/",
+    "changes": "The shape of hands, feet, toes and nail beds was fitted to this project's own body mesh and stored as offsets and a new toe mesh; ageing, gaps and webs were added. No original file is included."
+  }
+]

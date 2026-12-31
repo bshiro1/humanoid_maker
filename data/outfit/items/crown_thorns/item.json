@@ -1,0 +1,35 @@
+{
+ "id": "crown_thorns",
+ "label": "Thorn circlet",
+ "slot": "head",
+ "tags": [
+  "fantasy",
+  "druid"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.85468,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#221e15"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "burlap"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "grinsegold",
+ "title": "Uncle_Joshi's_hat",
+ "url": "http://www.makehumancommunity.org/clothes/grinsegold_uncle_joshis_hat.html",
+ "source": "mh-clothes-hats-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

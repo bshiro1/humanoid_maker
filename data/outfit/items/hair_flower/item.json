@@ -1,0 +1,59 @@
+{
+ "metres": 0.19065,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hair_flower",
+ "label": "Flower in the hair",
+ "slot": "head",
+ "tags": [
+  "hair",
+  "flower",
+  "blossom",
+  "hibiscus",
+  "camellia",
+  "rose",
+  "tropical",
+  "hawaii",
+  "tahiti",
+  "flamenco",
+  "summer",
+  "bride",
+  "festival"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "hair": "on",
+ "push": false,
+ "colors": [
+  "#ac1f3a",
+  "#3c5a2e",
+  "#d9a63a"
+ ],
+ "regions": [
+  {
+   "name": "poplin",
+   "fabric": "poplin",
+   "dye": 1
+  },
+  {
+   "name": "velvet",
+   "fabric": "velvet",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project",
+ "crisp": true
+}

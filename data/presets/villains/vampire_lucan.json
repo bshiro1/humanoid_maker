@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "vampire_lucan",
+ "name": "Lucan Veres",
+ "label": "Vampire heir",
+ "tags": [
+  "villains",
+  "villain",
+  "vampire",
+  "fantasy",
+  "elegant"
+ ],
+ "about": "Has not seen his own face since 1791.",
+ "seed": 5,
+ "facts": {
+  "fallback_look": "little_black_dress",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "vampire"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "metres": 0.62801,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "clipboard",
+ "label": "Clipboard with a form",
+ "slot": "held_left",
+ "tags": [
+  "clipboard",
+  "form",
+  "inspector",
+  "nurse",
+  "doctor",
+  "manager",
+  "coach",
+  "surveyor",
+  "delivery",
+  "warehouse",
+  "office",
+  "checklist",
+  "list"
+ ],
+ "moves": "rigid",
+ "bone": "left_hand",
+ "push": false,
+ "hand": "phone",
+ "carry": "cradle",
+ "as": "book",
+ "colors": [
+  "#8a5d36",
+  "#f1efe8",
+  "#a6aaaf"
+ ],
+ "regions": [
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 1
+  },
+  {
+   "name": "poplin",
+   "fabric": "poplin",
+   "dye": 2
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

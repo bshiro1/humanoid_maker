@@ -1,0 +1,32 @@
+{
+ "id": "necklace_pearl_twist",
+ "label": "Two-tone pearl necklace",
+ "slot": "necklace",
+ "tags": [
+  "elegant"
+ ],
+ "gap": 0.002,
+ "ref": "template",
+ "metres": 0.28492,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#d6d3bf",
+  "#0f0f0f"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "pearl"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "twisted pearl necklace",
+ "url": "http://www.makehumancommunity.org/clothes/twisted_pearl_necklace.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

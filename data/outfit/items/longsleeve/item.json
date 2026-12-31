@@ -1,0 +1,50 @@
+{
+ "id": "longsleeve",
+ "label": "Long-sleeved T-shirt",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "jersey",
+   "color": "#5d6b58"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_fine",
+   "dye": 1,
+   "color": "#5d6b58"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "longsleeve",
+  "tee",
+  "casual",
+  "cotton",
+  "layer",
+  "basic"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.3452,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Long-sleeved T-shirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 69472,
+  "2": 19999,
+  "3": 4499,
+  "4": 1299
+ }
+}

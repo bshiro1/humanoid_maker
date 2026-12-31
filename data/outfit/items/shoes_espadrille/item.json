@@ -1,0 +1,49 @@
+{
+ "metres": 0.44928,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "shoes_espadrille",
+ "slot": "shoes",
+ "heel": 0.0,
+ "gap": 0.001,
+ "label": "Espadrilles",
+ "tags": [
+  "everyday",
+  "summer",
+  "beach"
+ ],
+ "sole": 0.018,
+ "colors": [
+  "#a4543a",
+  "#e2d6bd",
+  "#cbb084"
+ ],
+ "regions": [
+  {
+   "name": "canvas",
+   "fabric": "canvas",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "canvas",
+   "dye": 2
+  },
+  {
+   "name": "burlap",
+   "fabric": "burlap",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

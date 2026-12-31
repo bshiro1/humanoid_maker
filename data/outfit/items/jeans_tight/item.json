@@ -1,0 +1,39 @@
+{
+ "id": "jeans_tight",
+ "label": "Tight blue jeans",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "casual",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 1.33279,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#3f465d",
+  "#a89a8e"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "denim"
+  },
+  {
+   "name": "hardware",
+   "fabric": "brass",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "Tightjeans",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_female_tight_jeans.html",
+ "source": "mh-clothes-pants-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

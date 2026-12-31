@@ -1,0 +1,40 @@
+{
+ "id": "helmet_steel",
+ "label": "Steel army helmet",
+ "slot": "head",
+ "tags": [
+  "soldier",
+  "cold_war"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.94468,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "colors": [
+  "#353d21",
+  "#ce9351",
+  "#652803"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "steel"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "JALdMIC",
+ "title": "M1951-72",
+ "url": "http://www.makehumancommunity.org/clothes/jaldmic_m1951_72.html",
+ "source": "mh-clothes-helmets-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "crisp": true
+}

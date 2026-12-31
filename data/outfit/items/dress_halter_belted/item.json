@@ -1,0 +1,70 @@
+{
+ "id": "dress_halter_belted",
+ "label": "Belted halter dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#b3202e"
+  },
+  {
+   "name": "skirt",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#b3202e"
+  },
+  {
+   "name": "belt",
+   "dye": 2,
+   "fabric": "leather",
+   "color": "#1b1a1c"
+  },
+  {
+   "name": "buckle",
+   "dye": 0,
+   "fabric": "brass",
+   "color": "#b08d4a"
+  }
+ ],
+ "gap": 0.0022,
+ "tags": [
+  "halter dress",
+  "belted dress",
+  "1950s",
+  "fifties",
+  "rockabilly",
+  "swing dress",
+  "pin-up",
+  "full skirt",
+  "summer dress",
+  "party dress",
+  "dance dress",
+  "backless",
+  "open back",
+  "knee-length",
+  "red dress"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.97336,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "Belted halter dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 61362,
+  "2": 19999,
+  "3": 4500,
+  "4": 1299
+ }
+}

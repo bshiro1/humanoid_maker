@@ -1,0 +1,38 @@
+{
+ "id": "tunic_sash",
+ "label": "Sleeveless tunic with sash",
+ "slot": "top",
+ "cut": "any",
+ "tags": [
+  "boho",
+  "fantasy"
+ ],
+ "ref": "template",
+ "metres": 1.62401,
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#c8b68e",
+  "#6d4d33"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "linen",
+   "dye": 1
+  },
+  {
+   "name": "sash",
+   "fabric": "linen",
+   "dye": 2
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "DredNicolson",
+ "title": "Asymmetric_Tunic_and_Sash",
+ "url": "http://www.makehumancommunity.org/clothes/drednicolson_asymmetric_tunic_and_sash.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "Plain cloth instead of the printed flowers, relief straightened"
+}

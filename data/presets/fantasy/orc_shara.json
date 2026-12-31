@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "orc_shara",
+ "name": "Shara Ironbrow",
+ "label": "Orc chieftain",
+ "tags": [
+  "fantasy",
+  "orc",
+  "warrior",
+  "leader"
+ ],
+ "about": "Won her seat in three duels and one very long speech.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "orc"
+ }
+}

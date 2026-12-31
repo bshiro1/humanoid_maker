@@ -1,0 +1,69 @@
+{
+ "id": "leather_jacket",
+ "label": "Biker jacket",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "leather_grain",
+   "color": "#1d1b1b"
+  },
+  {
+   "name": "rib",
+   "fabric": "leather_grain",
+   "dye": 1,
+   "color": "#1d1b1b"
+  },
+  {
+   "name": "zip",
+   "fabric": "steel",
+   "color": "#a9adb2",
+   "dye": 0
+  },
+  {
+   "name": "zip_tape",
+   "fabric": "canvas",
+   "color": "#22252a",
+   "dye": 0
+  },
+  {
+   "name": "metal",
+   "fabric": "steel",
+   "color": "#b4b8bd",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "leather jacket",
+  "biker jacket",
+  "motorcycle",
+  "rock",
+  "punk",
+  "zip",
+  "jacket"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.23882,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0032,
+ "title": "Biker jacket",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 66706,
+  "2": 20000,
+  "3": 4500,
+  "4": 1439
+ }
+}

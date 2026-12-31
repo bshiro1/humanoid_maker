@@ -1,0 +1,270 @@
+[
+ {
+  "files": [
+   "fonts/block.ttf",
+   "fonts/block-OFL.txt"
+  ],
+  "title": "Anton",
+  "author": "Vernon Adams",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/narrow.ttf",
+   "fonts/narrow-OFL.txt"
+  ],
+  "title": "Bebas Neue",
+  "author": "Ryoichi Tsunekawa",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/college.ttf",
+   "fonts/college-OFL.txt"
+  ],
+  "title": "Graduate",
+  "author": "Eduardo Tunni",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/script.ttf",
+   "fonts/script-OFL.txt"
+  ],
+  "title": "Pacifico",
+  "author": "Vernon Adams and others",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/gothic.ttf",
+   "fonts/gothic-OFL.txt"
+  ],
+  "title": "Pirata One",
+  "author": "Rodrigo Fuenzalida, Nicolas Massi",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/stencil.ttf",
+   "fonts/stencil-OFL.txt"
+  ],
+  "title": "Saira Stencil One",
+  "author": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/army.ttf",
+   "fonts/army-OFL.txt"
+  ],
+  "title": "Black Ops One",
+  "author": "James Grieshaber, Eben Sorkin",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/pixel.ttf",
+   "fonts/pixel-OFL.txt"
+  ],
+  "title": "Press Start 2P",
+  "author": "CodeMan38",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/marker.ttf",
+   "fonts/marker-APACHE.txt"
+  ],
+  "title": "Permanent Marker",
+  "author": "Font Diner",
+  "licence": "Apache-2.0",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/western.ttf",
+   "fonts/western-OFL.txt"
+  ],
+  "title": "Rye",
+  "author": "Nicole Fally",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/scifi.ttf",
+   "fonts/scifi-OFL.txt"
+  ],
+  "title": "Audiowide",
+  "author": "Brian J. Bonislawsky (Astigmatic)",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/typewriter.ttf",
+   "fonts/typewriter-APACHE.txt"
+  ],
+  "title": "Special Elite",
+  "author": "Brian J. Bonislawsky (Astigmatic)",
+  "licence": "Apache-2.0",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/horror.ttf",
+   "fonts/horror-OFL.txt"
+  ],
+  "title": "Creepster",
+  "author": "Sideshow",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/comic.ttf",
+   "fonts/comic-OFL.txt"
+  ],
+  "title": "Bangers",
+  "author": "Vernon Adams",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/neon.ttf",
+   "fonts/neon-OFL.txt"
+  ],
+  "title": "Monoton",
+  "author": "Vernon Adams",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/retro.ttf",
+   "fonts/retro-OFL.txt"
+  ],
+  "title": "Righteous",
+  "author": "Brian J. Bonislawsky (Astigmatic)",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/serif.ttf",
+   "fonts/serif-OFL.txt"
+  ],
+  "title": "Abril Fatface",
+  "author": "TypeTogether",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "fonts/brush.ttf",
+   "fonts/brush-OFL.txt"
+  ],
+  "title": "Sedgwick Ave Display",
+  "author": "Pedro Vergani, Kevin Burke",
+  "licence": "OFL-1.1",
+  "url": "https://github.com/google/fonts",
+  "changes": "none, renamed"
+ },
+ {
+  "files": [
+   "shapes.npz"
+  ],
+  "title": "Icons: crown, skull",
+  "author": "game-icons.net badges",
+  "licence": "CC-BY-3.0",
+  "url": "https://game-icons.net",
+  "changes": "outlines only, scaled, used inside own compositions"
+ },
+ {
+  "files": [
+   "shapes.npz"
+  ],
+  "title": "Icons: flame, spider-alt",
+  "author": "Carl Olsen",
+  "licence": "CC-BY-3.0",
+  "url": "https://game-icons.net",
+  "changes": "outlines only, scaled, used inside own compositions"
+ },
+ {
+  "files": [
+   "shapes.npz"
+  ],
+  "title": "Icons: barn-owl, heraldic-sun",
+  "author": "Caro Asercion",
+  "licence": "CC-BY-3.0",
+  "url": "https://game-icons.net",
+  "changes": "outlines only, scaled, used inside own compositions"
+ },
+ {
+  "files": [
+   "shapes.npz"
+  ],
+  "title": "Icons: all-seeing-eye, astronaut-helmet, audio-cassette, bat, bear-head, cactus, dagger-rose, devil-mask, dream-catcher, headphones, moon-bats, mountain-road, oni, palm-tree, panda, peace-dove, samurai-helmet, sea-turtle, striped-sun, tiger-head, ufo, unicorn, yin-yang",
+  "author": "Delapouite",
+  "licence": "CC-BY-3.0",
+  "url": "https://game-icons.net",
+  "changes": "outlines only, scaled, used inside own compositions"
+ },
+ {
+  "files": [
+   "shapes.npz"
+  ],
+  "title": "Icons: alien-skull, anchor, angel-wings, bee, big-wave, broken-skull, butterfly, chewed-skull, compass, crab, crossed-axes, crossed-swords, dinosaur-rex, dragon-head, eagle-emblem, fist, fox-head, frog, guitar, horse-head, lightning-arc, lion, moon, mountains, mushroom-gills, octopus, raven, ringed-planet, rocket, rose, scarab-beetle, scorpion, shark-jaws, shut-rose, snake-totem, snake, stag-head, vintage-robot, wolf-head, wolf-howl",
+  "author": "Lorc",
+  "licence": "CC-BY-3.0",
+  "url": "https://game-icons.net",
+  "changes": "outlines only, scaled, used inside own compositions"
+ },
+ {
+  "files": [
+   "shapes.npz"
+  ],
+  "title": "Icons: retro-controller",
+  "author": "Skoll",
+  "licence": "CC-BY-3.0",
+  "url": "https://game-icons.net",
+  "changes": "outlines only, scaled, used inside own compositions"
+ },
+ {
+  "files": [
+   "patterns.npz"
+  ],
+  "title": "Drawn repeats",
+  "author": "Humanoid Maker (tools/build_prints.py)",
+  "licence": "Apache-2.0",
+  "url": "",
+  "changes": "skulls and butterflies use outlines from shapes.npz"
+ }
+]

@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "zombie_greta",
+ "name": "Greta",
+ "label": "Risen from the marsh",
+ "tags": [
+  "villains",
+  "villain",
+  "zombie",
+  "undead",
+  "horror"
+ ],
+ "about": "Follows any light.",
+ "seed": 7,
+ "facts": {
+  "fallback_look": "little_black_dress",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "zombie"
+ }
+}

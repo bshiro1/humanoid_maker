@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "half_orc_dren",
+ "name": "Dren Halloway",
+ "label": "Half-orc mercenary",
+ "tags": [
+  "fantasy",
+  "orc",
+  "half-orc",
+  "warrior"
+ ],
+ "about": "Works for coin, stays for the stew.",
+ "seed": 5,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "half_orc"
+ }
+}

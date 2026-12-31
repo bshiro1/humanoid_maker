@@ -1,0 +1,58 @@
+{
+ "metres": 0.50089,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "mask_plague",
+ "label": "Beak mask of a plague doctor",
+ "slot": "mask",
+ "tags": [
+  "plague",
+  "doctor",
+  "beak",
+  "bird",
+  "crow",
+  "medieval",
+  "leather",
+  "mask",
+  "steampunk",
+  "horror",
+  "venetian"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.001,
+ "hair": "",
+ "colors": [
+  "#37271c",
+  "#a98a4c",
+  "#14100e"
+ ],
+ "regions": [
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 2
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

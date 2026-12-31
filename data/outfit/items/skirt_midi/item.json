@@ -1,0 +1,45 @@
+{
+ "id": "skirt_midi",
+ "label": "Satin midi skirt",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "satin",
+   "color": "#5d3a44"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "midi skirt",
+  "satin",
+  "elegant",
+  "office",
+  "evening",
+  "silk",
+  "a-line"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.53524,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0012,
+ "title": "Satin midi skirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 42944,
+  "2": 20000,
+  "3": 4500,
+  "4": 1299
+ }
+}

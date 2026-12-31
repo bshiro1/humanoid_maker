@@ -1,0 +1,58 @@
+{
+ "metres": 0.2094,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "collar_spiked",
+ "label": "Spiked leather collar",
+ "slot": "neckwear",
+ "tags": [
+  "spiked",
+  "collar",
+  "spikes",
+  "studded",
+  "dog",
+  "punk",
+  "goth",
+  "metal",
+  "rock",
+  "choker",
+  "leather",
+  "post",
+  "apocalyptic",
+  "raider",
+  "barbarian"
+ ],
+ "moves": "rigid",
+ "gap": 0.0015,
+ "thickness": 0.002,
+ "bone": "neck",
+ "push": false,
+ "layer": 61,
+ "colors": [
+  "#17171a",
+  "#c3c6ca"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

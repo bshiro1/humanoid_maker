@@ -1,0 +1,46 @@
+{
+ "metres": 0.67235,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "boots_rain",
+ "slot": "shoes",
+ "heel": 0.014,
+ "gap": 0.001,
+ "label": "Rain boots",
+ "tags": [
+  "rain",
+  "farmer",
+  "worker",
+  "outdoor"
+ ],
+ "shaft": true,
+ "sole": 0.018,
+ "colors": [
+  "#2f4a35",
+  "#cfc8b8",
+  "#26392b"
+ ],
+ "regions": [
+  {
+   "name": "vinyl",
+   "fabric": "vinyl",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "jersey",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

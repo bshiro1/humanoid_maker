@@ -1,0 +1,65 @@
+{
+ "id": "kurta",
+ "label": "Kurta",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#e8dcc0"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#e8dcc0"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "pearl",
+   "color": "#efeae0"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#e9e6df"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "kurta",
+  "indian",
+  "pakistani",
+  "tunic",
+  "traditional",
+  "wedding",
+  "eid",
+  "diwali",
+  "south asian"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.61198,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0016,
+ "title": "Kurta",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 59120,
+  "2": 19999,
+  "3": 4500,
+  "4": 1299
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "name": "Punk Singer",
+ "about": "Mohawk, piercings, microphone. Tier 3.",
+ "params": {
+  "age": 25,
+  "sex": "female",
+  "hair": {
+   "style": "mohawk",
+   "color": "hot pink"
+  },
+  "eyeliner": "smudged black",
+  "lipstick": "black",
+  "outfit.look": "biker",
+  "piercing": "nose ring",
+  "held": "microphone",
+  "tattoo1.design": "skull",
+  "tattoo1.place": "upper_arm_right",
+  "mood": "singing"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "dragonborn_tharun",
+ "name": "Tharun Ashmantle",
+ "label": "Dragonborn warlord",
+ "tags": [
+  "fantasy",
+  "dragonborn",
+  "dragon",
+  "scales",
+  "warrior"
+ ],
+ "about": "Breathes smoke when he laughs.",
+ "seed": 3,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "dragonborn"
+ }
+}

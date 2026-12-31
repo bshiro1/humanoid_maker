@@ -1,0 +1,56 @@
+{
+ "id": "dress_wrap",
+ "label": "Wrap dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#2f5d50"
+  },
+  {
+   "name": "belt",
+   "dye": 2,
+   "fabric": "georgette",
+   "color": "#2f5d50"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "wrap dress",
+  "v-neck dress",
+  "tie waist",
+  "office dress",
+  "day dress",
+  "midi dress",
+  "wedding guest",
+  "work dress",
+  "elegant",
+  "crossover",
+  "belted dress",
+  "seventies"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 2.01979,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0014,
+ "title": "Wrap dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 69902,
+  "2": 20000,
+  "3": 4459,
+  "4": 1270
+ }
+}

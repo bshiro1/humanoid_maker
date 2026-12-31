@@ -1,0 +1,51 @@
+{
+ "id": "salwar",
+ "label": "Salwar, loose trousers",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#e9e2d0"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "salwar",
+  "shalwar",
+  "salwar kameez",
+  "shalwar kameez",
+  "pakistani",
+  "indian",
+  "punjabi",
+  "patiala",
+  "afghan",
+  "baggy trousers",
+  "loose trousers",
+  "sirwal",
+  "south asian"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.54745,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0016,
+ "title": "Salwar, loose trousers",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 35712,
+  "2": 20000,
+  "3": 4500,
+  "4": 1299
+ }
+}

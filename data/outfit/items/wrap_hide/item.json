@@ -1,0 +1,64 @@
+{
+ "id": "wrap_hide",
+ "label": "Wrap of hide or linen",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "suede",
+   "color": "#6b4a2f"
+  },
+  {
+   "name": "belt",
+   "dye": 2,
+   "fabric": "burlap",
+   "color": "#8a744e"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#4a3220"
+  }
+ ],
+ "gap": 0.0018,
+ "cut": "any",
+ "tags": [
+  "wrap",
+  "loincloth",
+  "hide",
+  "linen",
+  "primitive",
+  "barbarian",
+  "tribal",
+  "ancient",
+  "golem",
+  "mummy",
+  "stone age",
+  "caveman",
+  "savage"
+ ],
+ "layer": 31,
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.58383,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Wrap of hide or linen",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 77174,
+  "2": 20000,
+  "3": 4440,
+  "4": 1245
+ }
+}

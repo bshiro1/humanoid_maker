@@ -1,0 +1,40 @@
+{
+ "id": "bikini_bandeau",
+ "label": "Bandeau bikini",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "beach",
+  "swim"
+ ],
+ "ref": "template",
+ "metres": 0.63787,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#212121",
+  "#baab6b",
+  "#baab6b"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra"
+  },
+  {
+   "name": "clasp",
+   "fabric": "polished_gold",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Mindfront",
+ "title": "F Bikini 01",
+ "url": "http://www.makehumancommunity.org/clothes/f_bikini_01.html",
+ "source": "mh-clothes-swimwear-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

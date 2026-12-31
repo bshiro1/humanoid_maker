@@ -1,0 +1,46 @@
+{
+ "id": "uniform_trousers",
+ "label": "Uniform trousers with belt",
+ "slot": "bottom",
+ "tags": [
+  "police",
+  "pilot",
+  "conductor",
+  "captain",
+  "security"
+ ],
+ "ref": "template",
+ "metres": 1.5554,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#262b40",
+  "#0d0d0d"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  },
+  {
+   "name": "belt",
+   "fabric": "leather",
+   "dye": 0
+  },
+  {
+   "name": "buckle",
+   "fabric": "silver",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "uniform pants (train driver)",
+ "url": "http://www.makehumancommunity.org/clothes/uniform_pants_train_driver.html",
+ "source": "mh-clothes-pd-uniform-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

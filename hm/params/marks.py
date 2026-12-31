@@ -1,0 +1,57 @@
+"""Freckles, moles, spots, scars, bruises, sweat, dirt and blood."""
+from ..registry import choice, color, slider, text, toggle
+from ..skin import looks
+
+S = "Marks"
+A = dict(affects=("skin",))
+
+PARAMS = [
+    slider("freckles.amount", "Freckles", S, "Freckles and moles", 0, 0, 1, "covered in freckles", "none", aliases=("freckled",), **A),
+    slider("freckles.size", "Freckle size", S, "Freckles and moles", 0, -1, 1, "large", "tiny", **A),
+    slider("freckles.spread", "Freckle spread", S, "Freckles and moles", .4, 0, 1, "whole face and body", "only nose and cheeks", **A),
+    slider("freckles.contrast", "Freckle strength", S, "Freckles and moles", 0, -1, 1, "dark, distinct", "faint", **A),
+    slider("moles.amount", "Moles", S, "Freckles and moles", .28, 0, 1, "many", "none", "A few small moles make skin believable.", **A),
+    slider("moles.size", "Mole size", S, "Freckles and moles", 0, -1, 1, "large", "tiny", **A),
+    slider("moles.raised", "Raised moles", S, "Freckles and moles", 0, -1, 1, "raised", "flat", **A),
+    choice("marks.beauty", "Beauty mark", S, "Freckles and moles", "none", [("none", "None"), ("left_cheek", "Left cheek"), ("right_cheek", "Right cheek"), ("above_lip_left", "Above the lip, left"), ("above_lip_right", "Above the lip, right"),
+        ("under_eye_left", "Under the left eye"), ("under_eye_right", "Under the right eye"), ("chin_left", "Chin, left"), ("chin_right", "Chin, right"), ("nose", "Nose"), ("temple_left", "Temple"), ("forehead", "Forehead"), ("between_brows", "Between the brows"),
+        ("jaw_left", "Jaw, left"), ("jaw_right", "Jaw, right")], aliases=("mole", "beauty spot", "monroe"), **A),
+    slider("marks.age_spots", "Age spots", S, "Condition", 0, -1, 1, "many", "none", "Come with age on their own.", ("liver spots", "sun spots"), **A),
+    slider("marks.acne", "Acne", S, "Condition", 0, 0, 1, "severe", "clear", aliases=("pimples", "spots", "zits", "breakout"), **A),
+    slider("marks.acne_scars", "Acne scars", S, "Condition", 0, 0, 1, "deeply pitted", "none", aliases=("pitted skin", "pockmarks"), **A),
+    slider("marks.blackheads", "Blackheads", S, "Condition", .04, 0, 1, "many", "none", aliases=("clogged pores",), **A),
+    slider("marks.dark_circles", "Dark circles", S, "Condition", .12, -1, 1.5, "exhausted", "fresh, bright", "Shadows under the eyes.", ("tired", "sleepless", "eye bags color"), **A),
+    slider("marks.rosacea", "Rosacea", S, "Condition", 0, 0, 1, "strong", "none", **A),
+    slider("marks.capillaries", "Broken capillaries", S, "Condition", .08, 0, 1, "many", "none", aliases=("spider veins",), **A),
+    slider("marks.veins", "Visible veins", S, "Condition", .12, 0, 1, "bulging", "none", "Forearms, hands and temples.", ("vascularity", "veiny"), **A),
+    slider("marks.vitiligo", "Vitiligo", S, "Condition", 0, 0, 1, "large areas", "none", aliases=("pigment loss",), **A),
+    choice("marks.birthmark", "Birthmark", S, "Condition", "none", [("none", "None"), ("port_wine_left", "Port-wine stain, left"), ("port_wine_right", "Port-wine stain, right"), ("forehead", "Forehead"), ("eye", "Around the eye"), ("neck", "Neck"), ("cafe_au_lait", "Light brown patch on the jaw")], **A),
+    slider("marks.birthmark_size", "Birthmark size", S, "Condition", 0, -1, 1, "large", "small", **A),
+    slider("marks.sunburn", "Sunburn", S, "Condition", 0, 0, 1, "badly burnt", "none", aliases=("sunburnt",), **A),
+    *[slider("scar." + i, n + " scar", S, "Scars", 0, 0, 1, "deep and wide", "none", aliases=a, **A) for i, n, a in (("brow", "Eyebrow", ()), ("eye", "Over the eye", ("eye slash",)), ("cheek", "Cheek", ("cheek slash",)), ("lip", "Lip", ()), ("nose", "Nose", ()), ("forehead", "Forehead", ()), ("chin", "Chin", ()), ("jaw", "Jaw", ()))],
+    slider("scar.burn", "Burn scar", S, "Scars", 0, 0, 1, "half the face", "none", aliases=("burnt face", "burned"), **A),
+    choice("scars.side", "Side of the scars", S, "Scars", "left", [("left", "Left"), ("right", "Right")], **A),
+    slider("scars.freshness", "Fresh wound", S, "Scars", .4, 0, 1, "open wound", "old, healed", aliases=("wound", "cut"), **A),
+    *[slider("bruise." + i, n, S, "Bruises", 0, 0, 1, "strong", "none", aliases=a, **A) for i, n, a in (("eye_left", "Black eye, left", ("black eye",)), ("eye_right", "Black eye, right", ()), ("cheek", "Bruised cheek", ()), ("jaw", "Bruised jaw", ()), ("lip", "Swollen lip", ()), ("knuckles", "Bruised knuckles", ()), ("body", "Bruised body", ()))],
+    slider("bruise.age", "Bruise age", S, "Bruises", .3, 0, 1, "days old, green and yellow", "fresh, red", **A),
+    slider("marks.sweat", "Sweat", S, "On the skin", 0, 0, 1, "dripping", "dry", aliases=("sweaty",), **A),
+    slider("marks.wet", "Wet", S, "On the skin", 0, 0, 1, "soaked", "dry", aliases=("water", "rain", "shower"), **A),
+    slider("marks.dirt", "Dirt", S, "On the skin", 0, 0, 1, "filthy", "clean", aliases=("dirty", "grime", "soot"), **A),
+    slider("marks.mud", "Mud", S, "On the skin", 0, 0, 1, "covered", "none", **A),
+    slider("blood.splatter", "Blood splatter", S, "Blood", 0, 0, 1, "covered", "none", aliases=("blood", "bloody"), **A),
+    slider("blood.nose", "Nosebleed", S, "Blood", 0, 0, 1, "heavy", "none", aliases=("bloody nose",), **A),
+    slider("blood.mouth", "Blood from the mouth", S, "Blood", 0, 0, 1, "heavy", "none", aliases=("bloody lip", "vampire"), **A),
+    slider("blood.head", "Head wound", S, "Blood", 0, 0, 1, "running down the face", "none", **A),
+    slider("blood.hands", "Bloody hands", S, "Blood", 0, 0, 1, "covered", "none", **A),
+    slider("blood.dry", "Dried blood", S, "Blood", .35, 0, 1, "dry, brown", "fresh, wet", **A),
+    *[q for i, place in ((1, "forearm_left"), (2, "upper_arm_right"), (3, "chest_left"), (4, "neck_right")) for q in (
+        choice(f"tattoo{i}.design", f"Tattoo {i}", S, f"Tattoo {i}", "none", [("none", "None")] + [(k, k.replace("_", " ").capitalize()) for k in looks.TATTOOS], "Bands go all the way round an arm or leg.", ("tattoo", "ink") if i == 1 else (), **A),
+        choice(f"tattoo{i}.place", f"Tattoo {i} place", S, f"Tattoo {i}", place, [(k, l) for k, (l, _) in looks.TATTOO_PLACES.items()], **A),
+        slider(f"tattoo{i}.size", f"Tattoo {i} size", S, f"Tattoo {i}", 0, -1.5, 1.5, "very large", "tiny", **A),
+        slider(f"tattoo{i}.turn", f"Tattoo {i} turn", S, f"Tattoo {i}", 0, -180, 180, unit="degrees", **A),
+        toggle(f"tattoo{i}.flip", f"Tattoo {i} mirrored", S, f"Tattoo {i}", False, **A),
+        color(f"tattoo{i}.color", f"Tattoo {i} colour", S, f"Tattoo {i}", "", "Empty: black ink.", **A),
+        slider(f"tattoo{i}.faded", f"Tattoo {i} age", S, f"Tattoo {i}", .15, 0, 1, "old, blurred, blue-green", "fresh, crisp", **A),
+        text(f"tattoo{i}.text", f"Tattoo {i} words", S, f"Tattoo {i}", "", "For the design 'text'. A | starts a new line.", **A),
+        text(f"tattoo{i}.image", f"Tattoo {i} own image", S, f"Tattoo {i}", "", "Path of a PNG. Transparent or white parts stay skin.", **A))],
+]

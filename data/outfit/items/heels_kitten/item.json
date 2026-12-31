@@ -1,0 +1,54 @@
+{
+ "metres": 0.39065,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "heels_kitten",
+ "slot": "shoes",
+ "heel": 0.038,
+ "gap": 0.001,
+ "label": "Kitten heels",
+ "tags": [
+  "elegant",
+  "wedding",
+  "formal",
+  "vintage"
+ ],
+ "cut": "female",
+ "sole": 0.004,
+ "colors": [
+  "#a8967f",
+  "#e2ceb4"
+ ],
+ "regions": [
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

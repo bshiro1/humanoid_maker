@@ -1,0 +1,38 @@
+{
+ "id": "wings_dragon",
+ "label": "Dragon wings",
+ "slot": "back",
+ "tags": [
+  "demon",
+  "dragon",
+  "fantasy"
+ ],
+ "moves": "rigid",
+ "bone": "spine_3",
+ "see_through": true,
+ "push": false,
+ "ref": "template",
+ "metres": 3.38441,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#cc5651",
+  "#725f52",
+  "#e7c6c0"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Static Wings2 Dragon1",
+ "url": "http://www.makehumancommunity.org/clothes/static_wings2_dragon1.html",
+ "source": "mh-fantasy-parts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

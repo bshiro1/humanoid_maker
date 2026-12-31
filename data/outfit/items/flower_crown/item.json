@@ -1,0 +1,68 @@
+{
+ "metres": 0.33189,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "flower_crown",
+ "label": "Flower crown",
+ "slot": "head",
+ "tags": [
+  "flower",
+  "crown",
+  "wreath",
+  "floral",
+  "garland",
+  "festival",
+  "bride",
+  "spring",
+  "may",
+  "queen",
+  "elf",
+  "fairy",
+  "boho",
+  "hippie",
+  "druid",
+  "midsommar",
+  "nymph"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "hair": "tuck",
+ "push": false,
+ "colors": [
+  "#e6ddd0",
+  "#d08592",
+  "#be4d66"
+ ],
+ "regions": [
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 0
+  },
+  {
+   "name": "poplin",
+   "fabric": "poplin",
+   "dye": 1
+  },
+  {
+   "name": "velvet",
+   "fabric": "velvet",
+   "dye": 0
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project",
+ "crisp": true
+}

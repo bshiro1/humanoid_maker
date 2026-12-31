@@ -1,0 +1,53 @@
+{
+ "id": "hospital_gown",
+ "label": "Hospital gown",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#cfe3e6"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#cfe3e6"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "hospital gown",
+  "patient",
+  "hospital",
+  "sick",
+  "clinic",
+  "surgery",
+  "asylum"
+ ],
+ "pattern": "pin_dots",
+ "pattern_color": "#5f93a3",
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.72974,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0014,
+ "title": "Hospital gown",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 58684,
+  "2": 19999,
+  "3": 4499,
+  "4": 1299
+ }
+}

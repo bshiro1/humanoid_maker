@@ -1,0 +1,52 @@
+{
+ "metres": 6.89472,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "alpha": "alpha.png",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "glasses_cateye",
+ "label": "Cat-eye glasses",
+ "slot": "eyewear",
+ "tags": [
+  "retro",
+  "fifties",
+  "librarian"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0002,
+ "see_through": true,
+ "push": false,
+ "colors": [
+  "#5a1524",
+  "#eef3f5",
+  "#c8a45a"
+ ],
+ "regions": [
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 1
+  },
+  {
+   "name": "gold",
+   "fabric": "gold",
+   "dye": 3
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,54 @@
+{
+ "metres": 0.46129,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "sneakers_low",
+ "slot": "shoes",
+ "heel": 0.0,
+ "gap": 0.001,
+ "label": "Leather sneakers",
+ "tags": [
+  "everyday",
+  "street",
+  "sport"
+ ],
+ "sole": 0.02,
+ "colors": [
+  "#eceae4",
+  "#d8d4cc",
+  "#e8e6e0"
+ ],
+ "regions": [
+  {
+   "name": "leather_grain",
+   "fabric": "leather_grain",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "jersey",
+   "dye": 2
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 3
+  },
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

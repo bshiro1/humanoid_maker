@@ -1,0 +1,60 @@
+{
+ "metres": 0.44646,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "shoes_maryjane_platform",
+ "slot": "shoes",
+ "heel": 0.058,
+ "gap": 0.001,
+ "label": "Platform Mary Janes",
+ "tags": [
+  "mary janes",
+  "mary jane",
+  "platform",
+  "goth",
+  "punk",
+  "alternative",
+  "party",
+  "strap"
+ ],
+ "cut": "female",
+ "sole": 0.03,
+ "colors": [
+  "#171616",
+  "#c9ad8c",
+  "#b9bcc2"
+ ],
+ "regions": [
+  {
+   "name": "vinyl",
+   "fabric": "vinyl",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 1
+  },
+  {
+   "name": "silver",
+   "fabric": "silver",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

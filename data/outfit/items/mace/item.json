@@ -1,0 +1,66 @@
+{
+ "metres": 0.5084,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "mace",
+ "label": "Flanged mace",
+ "slot": "held",
+ "tags": [
+  "mace",
+  "flanged",
+  "club",
+  "morningstar",
+  "knight",
+  "cleric",
+  "priest",
+  "medieval",
+  "weapon",
+  "warhammer",
+  "hammer",
+  "cudgel"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "down",
+ "tip": 0.47,
+ "as": "sword",
+ "colors": [
+  "#392416",
+  "#a1a3a7"
+ ],
+ "regions": [
+  {
+   "name": "battered_steel",
+   "fabric": "battered_steel",
+   "dye": 2
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 2
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 2
+  },
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

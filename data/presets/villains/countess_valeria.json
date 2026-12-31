@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "countess_valeria",
+ "name": "Countess Valeria",
+ "label": "Vampire countess",
+ "tags": [
+  "villains",
+  "villain",
+  "vampire",
+  "fantasy",
+  "elegant"
+ ],
+ "about": "Two hundred candles and not one mirror.",
+ "seed": 12,
+ "facts": {
+  "fallback_look": "little_black_dress",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "vampire"
+ }
+}

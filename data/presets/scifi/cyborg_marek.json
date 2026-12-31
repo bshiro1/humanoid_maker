@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "cyborg_marek",
+ "name": "Marek Stahl",
+ "label": "Cyborg bounty hunter",
+ "tags": [
+  "scifi",
+  "science-fiction",
+  "cyborg",
+  "cyberpunk"
+ ],
+ "about": "Half the price for half the man.",
+ "seed": 3,
+ "facts": {
+  "fallback_look": "star_pilot",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "cyborg",
+  "outfit.look": "street_metal"
+ }
+}

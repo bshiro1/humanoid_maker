@@ -1,0 +1,50 @@
+{
+ "id": "rash_guard",
+ "label": "Rash guard",
+ "slot": "top",
+ "ref": "male",
+ "metres": 1.3382,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra",
+   "color": "#20262e",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "lycra",
+   "color": "#20262e",
+   "dye": 2
+  },
+  {
+   "name": "sleeve",
+   "fabric": "lycra",
+   "color": "#2f7f86",
+   "dye": 3
+  }
+ ],
+ "colors": [
+  "#20262e",
+  "#20262e",
+  "#2f7f86"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "surf",
+  "swimming",
+  "sport",
+  "long sleeves"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

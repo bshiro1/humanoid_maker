@@ -1,0 +1,1649 @@
+{
+ "victorian_worker_him": {
+  "label": "Working man of the 19th century",
+  "for": "male",
+  "tags": [
+   "victorian",
+   "history",
+   "worker",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#cfc6b2",
+    "fabric": "linen",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#4a3f33",
+    "fabric": "tweed"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#3a352f"
+   },
+   "head": {
+    "item": "cap_flat",
+    "color": "#4b463d"
+   },
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#2b211a"
+   },
+   "socks": "socks_wool"
+  }
+ },
+ "victorian_trader_him": {
+  "label": "Market trader of the 19th century",
+  "for": "male",
+  "tags": [
+   "victorian",
+   "history",
+   "shop",
+   "market"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_striped",
+    "color": "#ddd8ca",
+    "pattern_color": "#5b6470",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#39332c",
+    "fabric": "coat_wool"
+   },
+   "outer": {
+    "item": "apron_leather",
+    "color": "#d8d2c2",
+    "fabric": "canvas",
+    "pattern": "stripes",
+    "pattern_color": "#31486b"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#33302c"
+   },
+   "head": {
+    "item": "hat_bowler",
+    "color": "#1d1b1a"
+   },
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#241c17"
+   }
+  }
+ },
+ "victorian_clerk": {
+  "label": "Clerk of the 19th century",
+  "for": "male",
+  "tags": [
+   "victorian",
+   "history",
+   "office"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#ece8de",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#2b2d33",
+    "fabric": "coat_wool"
+   },
+   "bottom": {
+    "item": "trousers_pinstripe",
+    "color": "#2e2f35"
+   },
+   "outer": {
+    "item": "overcoat",
+    "color": "#26262a"
+   },
+   "neckwear": {
+    "item": "tie_silk",
+    "color": "#4a2028"
+   },
+   "head": {
+    "item": "hat_bowler",
+    "color": "#151416"
+   },
+   "shoes": "shoes_oxford"
+  }
+ },
+ "victorian_constable": {
+  "label": "Constable of the 19th century",
+  "for": "male",
+  "tags": [
+   "victorian",
+   "history",
+   "police"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#141519"
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#1b2233"
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#1b2233"
+   },
+   "head": {
+    "item": "helmet_pith",
+    "color": "#171b26",
+    "fabric": "felt"
+   },
+   "belt": "belt_leather_black",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#121214"
+   }
+  }
+ },
+ "victorian_worker_her": {
+  "label": "Working woman of the 19th century",
+  "for": "female",
+  "tags": [
+   "victorian",
+   "history",
+   "worker",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#d6cdb9",
+    "fabric": "linen",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#4b4038",
+    "fabric": "coat_wool"
+   },
+   "outer": {
+    "item": "apron_frilled",
+    "color": "#d9d3c4",
+    "fabric": "linen"
+   },
+   "neckwear": {
+    "item": "scarf_wool",
+    "color": "#6b4a3a"
+   },
+   "head": {
+    "item": "headscarf",
+    "color": "#8a7a62",
+    "fabric": "linen"
+   },
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#2a201a"
+   },
+   "socks": "socks_wool"
+  }
+ },
+ "victorian_seller_her": {
+  "label": "Flower seller of the 19th century",
+  "for": "female",
+  "tags": [
+   "victorian",
+   "history",
+   "market",
+   "flowers"
+  ],
+  "wear": {
+   "top": {
+    "item": "blouse_dark_ruffle",
+    "color": "#b9a98c",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#3f4a45",
+    "fabric": "coat_wool"
+   },
+   "outer": {
+    "item": "apron_floral",
+    "color": "#cfc6b0",
+    "fabric": "linen",
+    "pattern": "solid"
+   },
+   "neckwear": {
+    "item": "scarf_wool",
+    "color": "#7c3b34"
+   },
+   "head": {
+    "item": "hat_straw_wide",
+    "color": "#c7a86a"
+   },
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#2b211b"
+   },
+   "socks": "socks_wool"
+  }
+ },
+ "victorian_day_her": {
+  "label": "Day dress of the 19th century",
+  "for": "female",
+  "tags": [
+   "victorian",
+   "history"
+  ],
+  "wear": {
+   "top": {
+    "item": "blouse_silk",
+    "color": "#efe9dc",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#2c3a52",
+    "fabric": "coat_wool"
+   },
+   "belt": "belt_leather_black",
+   "necklace": "necklace_pendant",
+   "earrings": "earrings_pearl",
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#1c181a"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#2a2226"
+   }
+  }
+ },
+ "victorian_walk_her": {
+  "label": "Out for a walk in the 19th century",
+  "for": "female",
+  "tags": [
+   "victorian",
+   "history",
+   "rich",
+   "formal"
+  ],
+  "wear": {
+   "top": {
+    "item": "blouse_dark_ruffle",
+    "color": "#efe7d8",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#5b2333",
+    "fabric": "velvet"
+   },
+   "belt": {
+    "item": "corset_belt",
+    "color": "#4a1d2a"
+   },
+   "head": {
+    "item": "hat_wide",
+    "color": "#e4d9c4"
+   },
+   "gloves": {
+    "item": "gloves_long",
+    "color": "#e9e2d3"
+   },
+   "earrings": "earrings_drop",
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#2a1a1c"
+   }
+  }
+ },
+ "town_him_old_west": {
+  "label": "Townsman of the old west",
+  "for": "male",
+  "tags": [
+   "western",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#e3dccb",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#5a4632",
+    "fabric": "coat_wool"
+   },
+   "bottom": {
+    "item": "trousers_pinstripe",
+    "color": "#4b453d"
+   },
+   "neckwear": {
+    "item": "bow_tie_silk",
+    "color": "#2a1f1c"
+   },
+   "head": {
+    "item": "hat_bowler",
+    "color": "#3b2c22"
+   },
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#3a261a"
+   }
+  }
+ },
+ "town_her_old_west": {
+  "label": "Townswoman of the old west",
+  "for": "female",
+  "tags": [
+   "western",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "blouse_silk",
+    "color": "#d8c7a8",
+    "fabric": "linen",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#6d4a35",
+    "fabric": "twill"
+   },
+   "neckwear": {
+    "item": "scarf_wool",
+    "color": "#a08868"
+   },
+   "head": {
+    "item": "hat_straw_wide",
+    "color": "#c9a86c"
+   },
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#3a281e"
+   }
+  }
+ },
+ "tunic_him_antique": {
+  "label": "Plain tunic of antiquity",
+  "for": "male",
+  "tags": [
+   "roman",
+   "greek",
+   "history",
+   "worker"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "tunic_antique",
+    "color": "#cdbb98",
+    "color2": "#6b4426"
+   },
+   "shoes": "sandals_gladiator"
+  }
+ },
+ "tunic_red_antique": {
+  "label": "Red tunic of antiquity",
+  "for": "male",
+  "tags": [
+   "roman",
+   "greek",
+   "history",
+   "worker"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "tunic_antique",
+    "color": "#8f4030",
+    "color2": "#5a3a22"
+   },
+   "shoes": "sandals_gladiator"
+  }
+ },
+ "gown_her_antique": {
+  "label": "Pleated linen gown of antiquity",
+  "for": "female",
+  "tags": [
+   "roman",
+   "greek",
+   "history"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "chiton_long",
+    "color": "#d9cdb2",
+    "color2": "#8a5a34"
+   },
+   "shoes": "sandals_gladiator"
+  }
+ },
+ "gown_blue_antique": {
+  "label": "Pleated blue gown of antiquity",
+  "for": "female",
+  "tags": [
+   "roman",
+   "greek",
+   "history"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "chiton_long",
+    "color": "#6d87a3",
+    "color2": "#a07d37"
+   },
+   "earrings": "earrings_drop",
+   "bracelet": "bracelet_spiral",
+   "shoes": "sandals_gladiator"
+  }
+ },
+ "nile_worker_him": {
+  "label": "Worker on the Nile",
+  "for": "male",
+  "tags": [
+   "egyptian",
+   "history",
+   "worker"
+  ],
+  "wear": {
+   "bottom": {
+    "item": "kilt",
+    "color": "#e8dfc9",
+    "color2": "#d6c7a2",
+    "fabric": "linen",
+    "pattern": "solid"
+   },
+   "head": {
+    "item": "headscarf",
+    "color": "#e6dcc4",
+    "fabric": "linen"
+   },
+   "shoes": "sandals"
+  }
+ },
+ "nile_worker_her": {
+  "label": "Woman on the Nile",
+  "for": "female",
+  "tags": [
+   "egyptian",
+   "history",
+   "worker"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_shift",
+    "color": "#e9e0ca",
+    "fabric": "linen"
+   },
+   "shoes": "sandals",
+   "necklace": "necklace_beads",
+   "bracelet": "bracelet_cuff_gold"
+  }
+ },
+ "rice_farmer_him": {
+  "label": "Rice farmer",
+  "for": "male",
+  "tags": [
+   "japan",
+   "history",
+   "worker",
+   "farmer"
+  ],
+  "wear": {
+   "top": {
+    "item": "tunic_sash",
+    "color": "#3a4a63",
+    "color2": "#c9bda2",
+    "color3": "#2a3548",
+    "fabric": "linen"
+   },
+   "bottom": {
+    "item": "trousers_harem",
+    "color": "#4d4a40",
+    "fabric": "linen"
+   },
+   "head": {
+    "item": "hat_straw_wide",
+    "color": "#c5a564"
+   },
+   "shoes": "sandals"
+  }
+ },
+ "rice_farmer_her": {
+  "label": "Rice farmer in indigo",
+  "for": "female",
+  "tags": [
+   "japan",
+   "history",
+   "worker",
+   "farmer"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "yukata",
+    "color": "#34486a",
+    "color2": "#d9cfba",
+    "pattern": "solid",
+    "fabric": "linen"
+   },
+   "head": {
+    "item": "headscarf",
+    "color": "#dcd3bf",
+    "fabric": "linen"
+   },
+   "shoes": "sandals"
+  }
+ },
+ "harbour_him_1700": {
+  "label": "Harbour worker of the 18th century",
+  "for": "male",
+  "tags": [
+   "pirate",
+   "history",
+   "worker",
+   "sea"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#d9cfb9",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#4f3f30"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#5b4c3b"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#cbbfa6"
+   },
+   "neckwear": {
+    "item": "scarf_wool",
+    "color": "#7b2e29"
+   },
+   "shoes": {
+    "item": "shoes_monk_strap",
+    "color": "#2b211b"
+   }
+  }
+ },
+ "harbour_her_1700": {
+  "label": "Harbour woman of the 18th century",
+  "for": "female",
+  "tags": [
+   "pirate",
+   "history",
+   "worker",
+   "sea",
+   "tavern"
+  ],
+  "wear": {
+   "top": {
+    "item": "blouse_laceup",
+    "color": "#dcd2bc",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#6a3a30",
+    "fabric": "linen"
+   },
+   "outer": {
+    "item": "apron_floral",
+    "color": "#cfc5ae",
+    "fabric": "linen",
+    "pattern": "solid"
+   },
+   "belt": {
+    "item": "corset_belt",
+    "color": "#4a3022"
+   },
+   "head": {
+    "item": "headscarf",
+    "color": "#d8cdb6",
+    "fabric": "linen"
+   },
+   "shoes": {
+    "item": "shoes_flats",
+    "color": "#3a2a20"
+   }
+  }
+ },
+ "gentleman_1700": {
+  "label": "Gentleman of the 18th century",
+  "for": "male",
+  "tags": [
+   "pirate",
+   "history",
+   "rich",
+   "formal"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#f0eadc",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#b79b5a",
+    "fabric": "floral_jacquard"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#3b4a63",
+    "color2": "#8a6d3a"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#d3c7ad",
+    "color3": "#b9b9bd"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#ece6d8"
+   },
+   "head": {
+    "item": "hat_tricorn",
+    "color": "#1c1a1b"
+   },
+   "shoes": {
+    "item": "shoes_monk_strap",
+    "color": "#1b1718"
+   }
+  }
+ },
+ "lady_1700": {
+  "label": "Lady of the 18th century",
+  "for": "female",
+  "tags": [
+   "pirate",
+   "history",
+   "rich",
+   "formal"
+  ],
+  "wear": {
+   "top": {
+    "item": "blouse_laceup",
+    "color": "#8fa6b8",
+    "fabric": "satin",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#8fa6b8",
+    "fabric": "satin"
+   },
+   "belt": {
+    "item": "corset_belt",
+    "color": "#d8ccb4"
+   },
+   "gloves": {
+    "item": "gloves_long",
+    "color": "#efe8da"
+   },
+   "necklace": "choker_lace",
+   "earrings": "earrings_pearl_drop",
+   "shoes": {
+    "item": "heels_kitten",
+    "color": "#d8ccb4"
+   }
+  }
+ },
+ "twenties_worker_him": {
+  "label": "Working man of the 1920s",
+  "for": "male",
+  "tags": [
+   "twenties",
+   "history",
+   "worker",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#c9c3b3",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#4a443b"
+   },
+   "belt": {
+    "item": "braces",
+    "color": "#3a2a1e"
+   },
+   "head": {
+    "item": "cap_newsboy",
+    "color": "#5a5246"
+   },
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#3a281c"
+   },
+   "socks": "socks_wool"
+  }
+ },
+ "twenties_suit_him": {
+  "label": "Tweed suit of the 1920s",
+  "for": "male",
+  "tags": [
+   "twenties",
+   "thirties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#e6e1d4",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#6a5b45",
+    "fabric": "tweed"
+   },
+   "outer": {
+    "item": "blazer",
+    "color": "#6a5b45",
+    "fabric": "tweed"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#5d503d"
+   },
+   "neckwear": {
+    "item": "tie_silk",
+    "color": "#3b4a3a"
+   },
+   "head": {
+    "item": "cap_flat",
+    "color": "#5f523f"
+   },
+   "shoes": "shoes_brogue"
+  }
+ },
+ "twenties_day_her": {
+  "label": "Day dress of the 1920s",
+  "for": "female",
+  "tags": [
+   "twenties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_shift",
+    "color": "#7d8f86",
+    "fabric": "georgette"
+   },
+   "outer": {
+    "item": "cardigan_long",
+    "color": "#d6c9ae"
+   },
+   "head": {
+    "item": "hat_cloche",
+    "color": "#5a3b34"
+   },
+   "necklace": "necklace_beads",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#cdb79a"
+   },
+   "shoes": {
+    "item": "shoes_maryjane",
+    "color": "#2f2320"
+   }
+  }
+ },
+ "twenties_coat_her": {
+  "label": "Coat and cloche of the 1920s",
+  "for": "female",
+  "tags": [
+   "twenties",
+   "history",
+   "street",
+   "winter"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_shift",
+    "color": "#3a3340"
+   },
+   "outer": {
+    "item": "overcoat",
+    "color": "#6b3a35"
+   },
+   "head": {
+    "item": "hat_cloche",
+    "color": "#2a2326"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#2b2022"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#cbb497"
+   },
+   "shoes": {
+    "item": "shoes_tbar",
+    "color": "#241c1c"
+   }
+  }
+ },
+ "forties_day_her": {
+  "label": "Day dress of the 1940s",
+  "for": "female",
+  "tags": [
+   "forties",
+   "thirties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_shirt_long",
+    "color": "#5f7a86",
+    "pattern": "polka_dots",
+    "pattern_color": "#ece7da"
+   },
+   "outer": {
+    "item": "cardigan_long",
+    "color": "#8c3b36"
+   },
+   "head": {
+    "item": "hat_beret",
+    "color": "#7c2f2c"
+   },
+   "shoes": {
+    "item": "heels_block",
+    "color": "#4a2f23"
+   },
+   "earrings": "earrings_pearl"
+  }
+ },
+ "forties_worker_her": {
+  "label": "Factory worker of the 1940s",
+  "for": "female",
+  "tags": [
+   "forties",
+   "history",
+   "worker",
+   "factory"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_denim_blue",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "trousers_belted",
+    "color": "#2f3a4a"
+   },
+   "neckwear": {
+    "item": "scarf_wool",
+    "color": "#a8322c"
+   },
+   "head": {
+    "item": "headscarf",
+    "color": "#b23a32",
+    "pattern": "polka_dots",
+    "pattern_color": "#f0ebdf"
+   },
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#4a3020"
+   }
+  }
+ },
+ "forties_worker_him": {
+  "label": "Working man of the 1940s",
+  "for": "male",
+  "tags": [
+   "forties",
+   "thirties",
+   "history",
+   "worker",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#b9c0c4",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#4f4a42"
+   },
+   "belt": {
+    "item": "braces",
+    "color": "#2f241c"
+   },
+   "head": {
+    "item": "cap_flat",
+    "color": "#46423b"
+   },
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#32241b"
+   },
+   "outer": {
+    "item": "denim_jacket",
+    "color": "#3f4a5a"
+   }
+  }
+ },
+ "forties_coat_him": {
+  "label": "Overcoat and trilby of the 1940s",
+  "for": "male",
+  "tags": [
+   "forties",
+   "thirties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#ebe7dd",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#3a3a3e"
+   },
+   "outer": {
+    "item": "overcoat",
+    "color": "#5c5344"
+   },
+   "neckwear": {
+    "item": "tie_silk",
+    "color": "#6a2b2b"
+   },
+   "head": {
+    "item": "hat_trilby",
+    "color": "#4a4238"
+   },
+   "shoes": "shoes_oxford"
+  }
+ },
+ "fifties_greaser": {
+  "label": "Leather jacket of the 1950s",
+  "for": "male",
+  "tags": [
+   "fifties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_white",
+    "tuck": true
+   },
+   "outer": {
+    "item": "leather_jacket",
+    "color": "#17161a"
+   },
+   "bottom": {
+    "item": "jeans_classic",
+    "color": "#2c3a55"
+   },
+   "belt": "belt_leather_black",
+   "shoes": "boots_biker"
+  }
+ },
+ "fifties_dad": {
+  "label": "Cardigan man of the 1950s",
+  "for": "male",
+  "tags": [
+   "fifties",
+   "sixties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#e9e6db",
+    "tuck": true
+   },
+   "mid": {
+    "item": "cardigan",
+    "color": "#7c5a3c"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#6a6455"
+   },
+   "head": {
+    "item": "hat_trilby",
+    "color": "#5a4d3c"
+   },
+   "shoes": "shoes_loafer"
+  }
+ },
+ "fifties_swing_her": {
+  "label": "Polka dot dress of the 1950s",
+  "for": "female",
+  "tags": [
+   "fifties",
+   "history"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_halter_knee",
+    "color": "#b3262b",
+    "pattern": "polka_dots",
+    "pattern_color": "#f5f1e8"
+   },
+   "necklace": "necklace_pearl",
+   "earrings": "earrings_pearl",
+   "shoes": {
+    "item": "heels_pump",
+    "color": "#a82428"
+   }
+  }
+ },
+ "fifties_day_her": {
+  "label": "Twinset and skirt of the 1950s",
+  "for": "female",
+  "tags": [
+   "fifties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#d9b6b4",
+    "tuck": true
+   },
+   "outer": {
+    "item": "cardigan_long",
+    "color": "#d9b6b4"
+   },
+   "bottom": {
+    "item": "skirt_midi",
+    "color": "#4b5a6d"
+   },
+   "necklace": "necklace_pearl",
+   "shoes": {
+    "item": "heels_kitten",
+    "color": "#2b2626"
+   }
+  }
+ },
+ "sixties_mod_him": {
+  "label": "Mod suit of the 1960s",
+  "for": "male",
+  "tags": [
+   "sixties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#d8cfbd"
+   },
+   "bottom": {
+    "item": "suit_trousers",
+    "color": "#3a4a5c"
+   },
+   "outer": {
+    "item": "blazer",
+    "color": "#3a4a5c"
+   },
+   "shoes": {
+    "item": "boots_chelsea",
+    "color": "#1f1a19"
+   }
+  }
+ },
+ "sixties_shift_her": {
+  "label": "Shift dress and boots of the 1960s",
+  "for": "female",
+  "tags": [
+   "sixties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_shift",
+    "color": "#e08a2e",
+    "pattern": "colour_block",
+    "pattern_color": "#f3ece0"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#f2ede4"
+   },
+   "shoes": {
+    "item": "boots_knee",
+    "color": "#efeae0"
+   },
+   "earrings": "earrings_hoops"
+  }
+ },
+ "seventies_day_her": {
+  "label": "Flares and rust knit of the 1970s",
+  "for": "female",
+  "tags": [
+   "seventies",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#a8562c",
+    "tuck": true
+   },
+   "mid": {
+    "item": "vest_leather",
+    "color": "#7a5230",
+    "fabric": "suede"
+   },
+   "bottom": "flares_patched",
+   "belt": "belt_leather",
+   "shoes": {
+    "item": "boots_platform",
+    "color": "#5a3a26"
+   },
+   "necklace": "necklace_pendant"
+  }
+ },
+ "seventies_street_him": {
+  "label": "Brown leather and open collar of the 1970s",
+  "for": "male",
+  "tags": [
+   "seventies",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_black_casual",
+    "color": "#b5702e"
+   },
+   "bottom": {
+    "item": "chinos",
+    "color": "#6b5138"
+   },
+   "outer": {
+    "item": "leather_jacket",
+    "color": "#6a4327"
+   },
+   "belt": "belt_leather",
+   "shoes": {
+    "item": "boots_chelsea",
+    "color": "#4a2f1e"
+   }
+  }
+ },
+ "eighties_denim_him": {
+  "label": "Denim on denim of the 1980s",
+  "for": "male",
+  "tags": [
+   "eighties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": "tshirt_rock",
+   "outer": {
+    "item": "denim_jacket",
+    "color": "#6f8bab"
+   },
+   "bottom": "jeans_washed",
+   "shoes": "sneakers_high",
+   "bracelet": "wristbands"
+  }
+ },
+ "eighties_office_her": {
+  "label": "Power suit of the 1980s",
+  "for": "female",
+  "tags": [
+   "eighties",
+   "history",
+   "office"
+  ],
+  "wear": {
+   "top": {
+    "item": "blouse_silk",
+    "color": "#f0e6ee",
+    "tuck": true
+   },
+   "outer": {
+    "item": "blazer",
+    "color": "#8a2a5a"
+   },
+   "bottom": {
+    "item": "skirt_business",
+    "color": "#8a2a5a"
+   },
+   "earrings": "earrings_hoops_large",
+   "shoes": {
+    "item": "heels_pump",
+    "color": "#1b1a1d"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#26222a"
+   }
+  }
+ },
+ "eighties_knit_him": {
+  "label": "Patterned knit of the 1980s",
+  "for": "male",
+  "tags": [
+   "eighties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#e8e4da",
+    "tuck": true
+   },
+   "mid": {
+    "item": "sweater_crew",
+    "color": "#2f5a6b",
+    "pattern": "argyle",
+    "pattern_color": "#d9a441"
+   },
+   "bottom": "jeans_washed",
+   "shoes": "sneakers_retro_blue"
+  }
+ },
+ "nurse_victorian": {
+  "label": "Nurse of the 19th century",
+  "for": "female",
+  "tags": [
+   "victorian",
+   "western",
+   "history",
+   "hospital",
+   "medic",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#5f7184",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#5f7184"
+   },
+   "outer": {
+    "item": "apron_frilled",
+    "color": "#f3f1ea"
+   },
+   "head": {
+    "item": "mob_cap",
+    "color": "#f3f1ea"
+   },
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#1f1b1a"
+   }
+  }
+ },
+ "nurse_forties": {
+  "label": "Nurse of the 1940s",
+  "for": "female",
+  "tags": [
+   "forties",
+   "thirties",
+   "twenties",
+   "fifties",
+   "history",
+   "hospital",
+   "medic",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#a9bfd0",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_midi",
+    "color": "#a9bfd0"
+   },
+   "outer": {
+    "item": "apron_frilled",
+    "color": "#f3f1ea"
+   },
+   "head": {
+    "item": "mob_cap",
+    "color": "#f3f1ea"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#e8e2d6"
+   },
+   "shoes": {
+    "item": "shoes_flats",
+    "color": "#e8e4da"
+   }
+  }
+ },
+ "doctor_forties_him": {
+  "label": "Doctor of the 1940s",
+  "for": "male",
+  "tags": [
+   "forties",
+   "thirties",
+   "twenties",
+   "fifties",
+   "history",
+   "hospital",
+   "medic",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#ebe7dd",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#4a463f"
+   },
+   "outer": "lab_coat",
+   "neckwear": {
+    "item": "tie_silk",
+    "color": "#5a2b2b"
+   },
+   "head": "head_mirror",
+   "shoes": "shoes_oxford"
+  }
+ },
+ "doctor_forties_her": {
+  "label": "Woman doctor of the 1940s",
+  "for": "female",
+  "tags": [
+   "forties",
+   "thirties",
+   "twenties",
+   "fifties",
+   "history",
+   "hospital",
+   "medic",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#ebe7dd",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_midi",
+    "color": "#4a463f"
+   },
+   "outer": "lab_coat",
+   "neckwear": "stethoscope",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#d9c3a8"
+   },
+   "shoes": "shoes_oxford"
+  }
+ },
+ "saffron_robe": {
+  "label": "Buddhist monk",
+  "for": "any",
+  "tags": [
+   "monk",
+   "temple",
+   "history",
+   "peaceful"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#c8741c",
+    "color2": "#8a2f1c",
+    "fabric": "linen"
+   },
+   "shoes": "sandals",
+   "necklace": "necklace_beads"
+  }
+ },
+ "plain_clothes_her": {
+  "label": "Plain-clothes detective",
+  "for": "female",
+  "tags": [
+   "job",
+   "police",
+   "detective",
+   "city"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#dfe3e8",
+    "tuck": true
+   },
+   "outer": {
+    "item": "blazer_open",
+    "color": "#2c3038"
+   },
+   "bottom": {
+    "item": "suit_trousers",
+    "color": "#2c3038"
+   },
+   "belt": "belt_leather_black",
+   "watch": "watch_leather",
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#1c1a1a"
+   }
+  }
+ },
+ "nineties_baggy_him": {
+  "label": "Baggy street wear of the 1990s",
+  "for": "male",
+  "tags": [
+   "nineties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_oversized",
+    "color": "#f0ede6"
+   },
+   "mid": {
+    "item": "hoodie_zip",
+    "color": "#2a3a5c"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#6b6f78"
+   },
+   "head": {
+    "item": "cap_baseball",
+    "color": "#7a1f24"
+   },
+   "necklace": "necklace_curb",
+   "shoes": "sneakers_chunky"
+  }
+ },
+ "nineties_slip_her": {
+  "label": "Slip dress and boots of the 1990s",
+  "for": "female",
+  "tags": [
+   "nineties",
+   "history",
+   "street"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "nightgown",
+    "color": "#4a5340",
+    "fabric": "satin"
+   },
+   "outer": {
+    "item": "denim_jacket",
+    "color": "#7f97b0"
+   },
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#1b1a1c"
+   },
+   "necklace": "choker_lace"
+  }
+ },
+ "colonial_her": {
+  "label": "Working woman of the 1770s",
+  "for": "female",
+  "tags": [
+   "colonial",
+   "georgian",
+   "history",
+   "settler",
+   "housewife",
+   "work"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#e8e0cf",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#4f6070",
+    "fabric": "linen"
+   },
+   "outer": {
+    "item": "apron_floral",
+    "color": "#e6dec9",
+    "fabric": "linen",
+    "pattern": "solid"
+   },
+   "head": "mob_cap",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#ded5c2"
+   },
+   "shoes": {
+    "item": "flats_buckle",
+    "color": "#1d1917"
+   }
+  }
+ },
+ "pioneer_her": {
+  "label": "Pioneer woman with bonnet and apron",
+  "for": "female",
+  "tags": [
+   "western",
+   "history",
+   "farm",
+   "prairie",
+   "street"
+  ],
+  "ages": [
+   18,
+   85
+  ],
+  "wear": {
+   "top": {
+    "item": "blouse_silk",
+    "color": "#d9c8a6",
+    "color3": "#7d6a4e",
+    "fabric": "poplin",
+    "pattern": "ditsy",
+    "pattern_color": "#8a5b48",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#56677a",
+    "fabric": "twill"
+   },
+   "outer": {
+    "item": "apron_frilled",
+    "color": "#ebe4d3",
+    "color2": "#ebe4d3"
+   },
+   "head": {
+    "item": "bonnet",
+    "color": "#cbb283",
+    "color2": "#6f7f92"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#5b4b3f"
+   },
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#4a3324"
+   }
+  }
+ },
+ "pioneer_him": {
+  "label": "Pioneer in shirt sleeves and braces",
+  "for": "male",
+  "tags": [
+   "western",
+   "history",
+   "farm",
+   "prairie",
+   "street"
+  ],
+  "ages": [
+   18,
+   85
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#cdbf9f",
+    "fabric": "linen",
+    "tuck": true
+   },
+   "belt": {
+    "item": "braces",
+    "color": "#5a3b26",
+    "color3": "#3a2417"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#54493c"
+   },
+   "head": {
+    "item": "hat_wide",
+    "color": "#6b553c",
+    "color2": "#3a2a1e"
+   },
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#3d2819"
+   }
+  }
+ }
+}

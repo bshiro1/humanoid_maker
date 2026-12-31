@@ -1,0 +1,10 @@
+{
+  "name": "com.humanoidmaker.importer",
+  "version": "1.0.0",
+  "displayName": "Humanoid Maker",
+  "description": "Brings characters of Humanoid Maker into Unity: Humanoid avatar, skin, hair and eye materials, levels of detail, expressions, blinking, looking, lip sync, swinging hair, ragdoll. Works with URP, HDRP and the Built-in pipeline.",
+  "unity": "2022.3",
+  "keywords": ["character", "humanoid", "skin", "hair", "face"],
+  "author": { "name": "Humanoid Maker" },
+  "dependencies": { "com.unity.modules.animation": "1.0.0", "com.unity.modules.physics": "1.0.0", "com.unity.modules.audio": "1.0.0" }
+}

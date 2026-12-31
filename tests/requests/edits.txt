@@ -1,0 +1,30 @@
+# who | wish | controls it must change (+ and - mean more and less than before, = the same as before)
+a 30 year old woman with ram horns, black feathered wings, a fox tail and long nails | remove the horns | horns.style=none
+a 30 year old woman with ram horns, black feathered wings, a fox tail and long nails | make the horns longer | horns.length+ horns.style=
+a 30 year old woman with ram horns, black feathered wings, a fox tail and long nails | make her horns much bigger and black | horns.length+ horns.color=#0b0b0c
+a 30 year old woman with ram horns, black feathered wings, a fox tail and long nails | turn the wings white | grown_wings.color=#f4f3f0 grown_wings.style=
+a 30 year old woman with ram horns, black feathered wings, a fox tail and long nails | make the wings smaller | grown_wings.size-
+a 30 year old woman with ram horns, black feathered wings, a fox tail and long nails | take away the tail | tail.style=none
+a 30 year old woman with ram horns, black feathered wings, a fox tail and long nails | paint her nails red | nails.color=#b3161f dress.item=
+a 30 year old woman with ram horns, black feathered wings, a fox tail and long nails | shorter nails | nails.length-
+a 30 year old woman with ram horns, black feathered wings, a fox tail and long nails | give her cat ears | animal_ears.style=cat
+a 30 year old woman with ram horns, black feathered wings, a fox tail and long nails | change the horns to bull horns | horns.style=bull
+a 30 year old woman with ram horns, black feathered wings, a fox tail and long nails | no wings | grown_wings.style=none
+a 30 year old woman | give her a scar on the cheek and a metal left arm | scar.cheek+ cyber.arms=left
+a 30 year old woman | turn her right arm into a robot arm | cyber.arms=right
+a 30 year old woman | add a black eye | bruise.eye_left+ eyes.color=
+a 30 year old woman | cover her in mud | marks.mud+ outfit.mud+
+a 30 year old woman | make her eyes different colors | eyes.right_color=brown
+a 30 year old woman | make her look angry | expression.mood=angry identity.european=
+a 30 year old woman | give her glowing green runes | fantasy.glow=runes fantasy.glow_color=#38ff5a
+a 30 year old woman | bigger ears | ears.size+ animal_ears.style=
+a 30 year old woman | wider nose, short red hair, a leather jacket | nose.width+ jacket.item=leather_jacket
+a 30 year old woman | make her 20 years older | identity.age+
+a 30 year old woman | a bit taller and more muscular | body.height+ body.muscle+
+a freckled 30 year old woman | remove the freckles | freckles.amount-
+an orc warrior | remove the tusks | teeth.tusks-
+an orc warrior | bigger tusks | teeth.tusks+
+an orc warrior | black war paint across the eyes | face_paint.design=war_band face_paint.color=#0b0b0c
+a demon | bigger horns | horns.length+ horns.style=
+a demon | black horns | horns.color=#0b0b0c horns.style=
+an angel | make the wings black | grown_wings.color=#0b0b0c grown_wings.style=

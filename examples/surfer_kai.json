@@ -1,0 +1,20 @@
+{
+ "name": "Surfer Kai",
+ "about": "Beach: bare chest, sun-bleached hair, tattoo. Tier 3.",
+ "params": {
+  "age": 26,
+  "sex": "male",
+  "ethnicity": "polynesian",
+  "build": "athletic",
+  "hair": "long wavy sun-bleached brown",
+  "skin": "tan",
+  "clothes": {
+   "bottom": "floral board shorts"
+  },
+  "tattoos": [
+   "polynesian on the left shoulder"
+  ],
+  "hair.wetness": 0.4,
+  "mood": "happy"
+ }
+}

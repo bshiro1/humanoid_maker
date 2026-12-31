@@ -1,0 +1,31 @@
+{
+ "id": "hoodie_navy",
+ "label": "Navy half-zip hoodie",
+ "slot": "mid",
+ "cut": "female",
+ "tags": [
+  "casual",
+  "sport"
+ ],
+ "ref": "template",
+ "metres": 2.11907,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#010010"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "melange"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "ladieshoodiedown1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_hooded_sweat_jacket1.html",
+ "source": "mh-clothes-longsleeve-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "breeches",
+ "label": "Knee breeches",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "coat_wool",
+   "color": "#8a7a60"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "coat_wool",
+   "color": "#8a7a60"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "plastic",
+   "color": "#6a5639"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#6f6350"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "breeches",
+  "knee breeches",
+  "knickerbockers",
+  "knickers",
+  "small clothes",
+  "colonial",
+  "history",
+  "georgian",
+  "pirate",
+  "musketeer",
+  "baroque",
+  "renaissance",
+  "knee trousers"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.26426,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Knee breeches",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 52356,
+  "2": 19999,
+  "3": 4500,
+  "4": 1300
+ }
+}

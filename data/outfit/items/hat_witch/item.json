@@ -1,0 +1,37 @@
+{
+ "id": "hat_witch",
+ "label": "Witch hat",
+ "slot": "head",
+ "tags": [
+  "witch",
+  "halloween",
+  "fantasy"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 1.36252,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#1f1f1f",
+  "#e5b923"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "felt"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "Unknown",
+ "title": "witchy_hat1_elv",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_witchy_hallows_hat1.html",
+ "source": "mh-clothes-hats-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

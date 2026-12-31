@@ -1,0 +1,8 @@
+{
+ "name": "Passer By",
+ "about": "The smallest useful spec: everything else is chosen by the name. Tier 4.",
+ "params": {
+  "age": 36,
+  "sex": "female"
+ }
+}

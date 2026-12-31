@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "orc_grusk",
+ "name": "Grusk the Patient",
+ "label": "Orc warrior",
+ "tags": [
+  "fantasy",
+  "orc",
+  "warrior",
+  "muscular"
+ ],
+ "about": "Counts to ten. Then hits.",
+ "seed": 3,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "orc"
+ }
+}

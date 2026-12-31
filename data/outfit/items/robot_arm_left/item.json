@@ -1,0 +1,38 @@
+{
+ "id": "robot_arm_left",
+ "label": "Robot arm (left)",
+ "slot": "armor",
+ "tags": [
+  "cyberpunk",
+  "cyborg",
+  "prosthesis",
+  "bionic"
+ ],
+ "moves": "cloth",
+ "gap": 0.001,
+ "ref": "template",
+ "metres": 0.5824,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#787a7d",
+  "#b5b7ba",
+  "#363637"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "steel"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "Punkducks Zombie killer bionic left arm",
+ "url": "http://www.makehumancommunity.org/clothes/punkducks_zombie_killer_bionic_left_arm.html",
+ "source": "mh-clothes-elvs-casual-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

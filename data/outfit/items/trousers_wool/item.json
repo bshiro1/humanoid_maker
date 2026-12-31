@@ -1,0 +1,31 @@
+{
+ "id": "trousers_wool",
+ "label": "Grey wool trousers",
+ "slot": "bottom",
+ "tags": [
+  "office",
+  "autumn",
+  "worker"
+ ],
+ "ref": "template",
+ "metres": 1.60713,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#3d3e40"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "coat_wool"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Pants_Wool",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_wool_pants.html",
+ "source": "mh-clothes-pants-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

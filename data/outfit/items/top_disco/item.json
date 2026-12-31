@@ -1,0 +1,36 @@
+{
+ "id": "top_disco",
+ "label": "Disco halter top",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "1970s",
+  "party",
+  "dance"
+ ],
+ "ref": "template",
+ "metres": 1.03493,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#cbbf28",
+  "#050500",
+  "#86831e"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "satin"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Disco Top2",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_disco_top2.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

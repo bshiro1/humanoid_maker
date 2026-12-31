@@ -1,0 +1,69 @@
+{
+ "metres": 1.09691,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_shako",
+ "label": "Shako with plate and plume",
+ "slot": "head",
+ "tags": [
+  "shako",
+  "napoleonic",
+  "hussar",
+  "1812",
+  "waterloo",
+  "drummer",
+  "marching",
+  "nutcracker",
+  "military",
+  "parade",
+  "history",
+  "plume"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#15161a",
+  "#c39a45",
+  "#a4222a"
+ ],
+ "regions": [
+  {
+   "name": "felt",
+   "fabric": "felt",
+   "dye": 1
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 0
+  },
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 2
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 2
+  },
+  {
+   "name": "feathers",
+   "fabric": "feathers",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

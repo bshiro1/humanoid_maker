@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "robot_s09",
+ "name": "Unit S-09",
+ "label": "Scout robot",
+ "tags": [
+  "scifi",
+  "science-fiction",
+  "robot",
+  "machine"
+ ],
+ "about": "Collects pictures of birds.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "star_pilot",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "robot",
+  "cyber.body": "scout"
+ }
+}

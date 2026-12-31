@@ -1,0 +1,52 @@
+{
+ "id": "dress_summer",
+ "label": "Summer dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#e9dcc3",
+   "pattern": "ditsy"
+  },
+  {
+   "name": "rib",
+   "fabric": "linen",
+   "dye": 1,
+   "color": "#e9dcc3"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "summer dress",
+  "sundress",
+  "floral",
+  "casual",
+  "beach",
+  "sleeveless",
+  "light"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.57161,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0016,
+ "title": "Summer dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 59552,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

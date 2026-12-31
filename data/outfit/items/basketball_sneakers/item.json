@@ -1,0 +1,23 @@
+{
+ "id": "basketball_sneakers",
+ "label": "Basketball sneakers",
+ "slot": "shoes",
+ "ref": "template",
+ "metres": 0.92665,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#0e100f",
+  "#9f4034",
+  "#ebebeb"
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "comfortable sneakers",
+ "url": "http://www.makehumancommunity.org/clothes/sneakers.html",
+ "source": "mh-clothes-footwear-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

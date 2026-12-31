@@ -1,0 +1,24 @@
+{
+ "humanoid": 1,
+ "id": "elf_ilaria",
+ "name": "Ilaria of the Silver Birches",
+ "label": "Elf of the high court",
+ "tags": [
+  "fantasy",
+  "high-elf",
+  "elf",
+  "elegant",
+  "noble",
+  "magic"
+ ],
+ "about": "Remembers when the oldest oak was an acorn.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "high_elf"
+ }
+}

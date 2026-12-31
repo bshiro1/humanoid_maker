@@ -1,0 +1,62 @@
+{
+ "id": "coat_pea",
+ "label": "Pea coat",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "coat_wool",
+   "color": "#1c2536"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "plastic",
+   "color": "#14161c"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#121826"
+  }
+ ],
+ "gap": 0.0035,
+ "tags": [
+  "pea coat",
+  "peacoat",
+  "reefer jacket",
+  "sailor",
+  "navy",
+  "naval",
+  "double-breasted",
+  "wool coat",
+  "winter",
+  "short coat",
+  "caban",
+  "fisherman",
+  "maritime"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.468,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0048,
+ "title": "Pea coat",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 67288,
+  "2": 19999,
+  "3": 4499,
+  "4": 1300
+ }
+}

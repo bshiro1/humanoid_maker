@@ -1,0 +1,45 @@
+{
+ "id": "sports_bra",
+ "label": "Sports bra",
+ "slot": "underwear_top",
+ "ref": "female",
+ "metres": 0.69592,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra",
+   "color": "#3a4657",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "webbing",
+   "color": "#2c3646",
+   "dye": 2
+  }
+ ],
+ "colors": [
+  "#3a4657",
+  "#2c3646"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "female",
+ "tags": [
+  "bra",
+  "sport",
+  "gym",
+  "running",
+  "yoga",
+  "racerback"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

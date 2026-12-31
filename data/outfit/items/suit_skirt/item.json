@@ -1,0 +1,54 @@
+{
+ "id": "suit_skirt",
+ "label": "Skirt suit",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "business",
+  "office",
+  "lawyer"
+ ],
+ "ref": "template",
+ "metres": 1.76211,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "colors": [
+  "#323232",
+  "#f2eeee",
+  "#bfa33b"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  },
+  {
+   "name": "blouse",
+   "fabric": "satin",
+   "dye": 2
+  },
+  {
+   "name": "brooch",
+   "fabric": "polished_gold",
+   "dye": 0
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Fem_Suit",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_female_suit.html",
+ "source": "mh-clothes-suits-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "gives_way": {
+  "top": [
+   "blouse"
+  ]
+ },
+ "crisp": true
+}

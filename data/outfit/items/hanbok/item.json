@@ -1,0 +1,76 @@
+{
+ "id": "hanbok",
+ "label": "Hanbok",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 2,
+   "fabric": "georgette",
+   "color": "#f3e3b8"
+  },
+  {
+   "name": "skirt",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#b3273f"
+  },
+  {
+   "name": "accent",
+   "dye": 3,
+   "fabric": "floral_jacquard",
+   "color": "#7a2a3c"
+  },
+  {
+   "name": "ribbon",
+   "dye": 1,
+   "fabric": "satin",
+   "color": "#b3273f"
+  },
+  {
+   "name": "white",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#f6f4ee"
+  }
+ ],
+ "gap": 0.0022,
+ "tags": [
+  "hanbok",
+  "korean",
+  "korean dress",
+  "joseon",
+  "jeogori",
+  "chima",
+  "traditional korean",
+  "k-drama",
+  "seollal",
+  "chuseok",
+  "gisaeng",
+  "palace",
+  "historical",
+  "wedding"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 2.92054,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Hanbok",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 86606,
+  "2": 19999,
+  "3": 4241,
+  "4": 1157
+ }
+}

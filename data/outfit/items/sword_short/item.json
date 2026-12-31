@@ -1,0 +1,68 @@
+{
+ "metres": 0.31671,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "sword_short",
+ "label": "Short sword",
+ "slot": "held",
+ "tags": [
+  "sword",
+  "shortsword",
+  "gladius",
+  "roman",
+  "gladiator",
+  "legionary",
+  "legionnaire",
+  "centurion",
+  "soldier",
+  "viking",
+  "warrior",
+  "blade",
+  "weapon"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "down",
+ "tip": 0.6,
+ "as": "sword",
+ "colors": [
+  "#694323",
+  "#d2c4aa",
+  "#b4b8bd"
+ ],
+ "regions": [
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 1
+  },
+  {
+   "name": "bone",
+   "fabric": "bone",
+   "dye": 2
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

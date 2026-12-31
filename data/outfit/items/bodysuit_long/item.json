@@ -1,0 +1,43 @@
+{
+ "id": "bodysuit_long",
+ "label": "Long-sleeved bodysuit",
+ "slot": "top",
+ "ref": "female",
+ "metres": 1.28681,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "color": "#26282e",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "jersey",
+   "color": "#26282e",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#26282e"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "female",
+ "tags": [
+  "bodysuit",
+  "long sleeves",
+  "everyday",
+  "tucked"
+ ],
+ "tuck": true,
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

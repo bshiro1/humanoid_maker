@@ -1,0 +1,33 @@
+{
+ "id": "bracelet_infinity",
+ "label": "Fine gold bracelet",
+ "slot": "bracelet",
+ "tags": [
+  "elegant"
+ ],
+ "gap": 0.001,
+ "ref": "template",
+ "metres": 0.05889,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#ffdb91",
+  "#faf6f2"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "polished_gold"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "bracelet infinity love",
+ "url": "http://www.makehumancommunity.org/clothes/bracelet_infinity_love.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

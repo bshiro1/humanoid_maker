@@ -1,0 +1,46 @@
+{
+ "metres": 0.16524,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hairband",
+ "label": "Hair band (Alice band)",
+ "slot": "head",
+ "tags": [
+  "hairband",
+  "hair",
+  "band",
+  "alice",
+  "band",
+  "hoop",
+  "headband",
+  "fifties",
+  "sixties",
+  "retro",
+  "maid",
+  "preppy",
+  "elegant"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#1f2027"
+ ],
+ "regions": [
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

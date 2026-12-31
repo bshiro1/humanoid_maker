@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Village</title><link rel="icon" href="data:,">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#1b1712;color:#f4ead8;font:16px/1.45 Georgia,'Times New Roman',serif}canvas{display:block}
+#hud{position:fixed;inset:0;pointer-events:none;text-shadow:0 1px 3px #000c}
+#keys{position:absolute;left:18px;bottom:14px;font:13px/1.6 system-ui,sans-serif;opacity:.85}#keys b{display:inline-block;min-width:1.2em;padding:0 5px;margin-right:4px;border:1px solid #fff6;border-radius:4px;text-align:center;font-weight:600}
+#fps{position:absolute;right:14px;top:10px;font:12px system-ui,sans-serif;opacity:.7}
+#hint{position:absolute;left:50%;bottom:19%;transform:translateX(-50%);padding:6px 14px;border-radius:6px;background:#1b1712b8;font-size:15px}
+#talk{position:absolute;left:50%;bottom:7%;transform:translateX(-50%);width:min(720px,84vw);padding:14px 22px 16px;border-radius:8px;background:#1b1712d9;border:1px solid #d9b87855}#talk b{display:block;color:#e9c584;font-size:15px}#talk p{margin:4px 0 0;font-size:19px}
+#load{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:#1b1712;font-size:22px;transition:opacity .6s}#load i{display:block;width:260px;height:4px;margin-top:14px;background:#0008}#load i i{margin:0;width:0;background:#e9c584}
+[hidden]{display:none!important}
+</style>
+<div id="hud"><div id="fps"></div><div id="hint" hidden></div><div id="talk" hidden><b></b><p></p></div>
+<div id="keys"><b>W</b><b>A</b><b>S</b><b>D</b> walk &nbsp; <b>Shift</b> run &nbsp; <b>Alt</b> stroll &nbsp; <b>Space</b> jump &nbsp; <b>E</b> talk, sit &nbsp; <b>F</b> sword &nbsp; <b>R</b> put it away &nbsp; <b>Q</b> wave &nbsp; mouse: look, wheel: nearer</div></div>
+<div id="load">The village wakes up<i><i id="bar"></i></i></div>
+<script type="importmap">{"imports":{"three":"./vendor/build/three.module.js","three/addons/":"./vendor/"}}</script>
+<script type="module" src="./game.js"></script></html>

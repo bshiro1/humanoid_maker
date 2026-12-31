@@ -1,0 +1,35 @@
+{
+ "id": "helmet_army_net",
+ "label": "Army helmet with net",
+ "slot": "head",
+ "tags": [
+  "soldier",
+  "world_war"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 2.18578,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#394033"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "steel"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MrGreaterThan",
+ "title": "M1Helmet",
+ "url": "http://www.makehumancommunity.org/clothes/mrgreaterthan_m1_helmet.html",
+ "source": "mh-clothes-helmets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

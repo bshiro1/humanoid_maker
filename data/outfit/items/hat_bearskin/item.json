@@ -1,0 +1,56 @@
+{
+ "metres": 0.77041,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_bearskin",
+ "label": "Bearskin of a palace guard",
+ "slot": "head",
+ "tags": [
+  "bearskin",
+  "busby",
+  "guard",
+  "palace",
+  "grenadier",
+  "ceremonial",
+  "parade",
+  "british",
+  "london",
+  "sentry"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#141213",
+  "#b99344"
+ ],
+ "regions": [
+  {
+   "name": "fur_long",
+   "fabric": "fur_long",
+   "dye": 1
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 0
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

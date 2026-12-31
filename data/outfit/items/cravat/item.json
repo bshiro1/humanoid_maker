@@ -1,0 +1,61 @@
+{
+ "metres": 0.44067,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "cravat",
+ "label": "Cravat with a pin",
+ "slot": "neckwear",
+ "tags": [
+  "cravat",
+  "ascot",
+  "jabot",
+  "regency",
+  "georgian",
+  "victorian",
+  "gentleman",
+  "dandy",
+  "vampire",
+  "aristocrat",
+  "baroque",
+  "pirate",
+  "captain",
+  "lace",
+  "neckcloth"
+ ],
+ "moves": "cloth",
+ "gap": 0.002,
+ "thickness": 0.002,
+ "colors": [
+  "#ece7db",
+  "#c9a558",
+  "#efe9df"
+ ],
+ "regions": [
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 1
+  },
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 2
+  },
+  {
+   "name": "pearl",
+   "fabric": "pearl",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

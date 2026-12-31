@@ -1,0 +1,57 @@
+{
+ "id": "dress_handkerchief",
+ "label": "Handkerchief halter dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#5b1a66"
+  },
+  {
+   "name": "skirt",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#5b1a66"
+  }
+ ],
+ "gap": 0.0022,
+ "tags": [
+  "halter dress",
+  "handkerchief hem",
+  "asymmetric hem",
+  "pointed hem",
+  "fairy",
+  "pixie",
+  "summer",
+  "party dress",
+  "flowing",
+  "layered",
+  "bohemian",
+  "dance dress",
+  "backless",
+  "witch"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.87849,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "Handkerchief halter dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 79050,
+  "2": 20000,
+  "3": 4500,
+  "4": 1300
+ }
+}

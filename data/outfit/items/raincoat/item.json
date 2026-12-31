@@ -1,0 +1,81 @@
+{
+ "id": "raincoat",
+ "label": "Raincoat",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "vinyl",
+   "color": "#d9a514"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "vinyl",
+   "color": "#d9a514"
+  },
+  {
+   "name": "cord",
+   "dye": 2,
+   "fabric": "canvas",
+   "color": "#2c2b26"
+  },
+  {
+   "name": "metal",
+   "dye": 0,
+   "fabric": "steel",
+   "color": "#b9bcc0"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "steel",
+   "color": "#9ea2a6"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#a87e10"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "raincoat",
+  "rain jacket",
+  "rain coat",
+  "yellow raincoat",
+  "slicker",
+  "mackintosh",
+  "fisherman",
+  "waterproof",
+  "oilskin",
+  "poncho",
+  "rain",
+  "storm",
+  "hooded"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.64927,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0026,
+ "title": "Raincoat",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 67240,
+  "2": 19999,
+  "3": 4500,
+  "4": 1300
+ }
+}

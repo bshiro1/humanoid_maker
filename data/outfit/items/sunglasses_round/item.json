@@ -1,0 +1,52 @@
+{
+ "metres": 6.84975,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "alpha": "alpha.png",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "sunglasses_round",
+ "label": "Round sunglasses",
+ "slot": "eyewear",
+ "tags": [
+  "summer",
+  "retro",
+  "sixties"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0002,
+ "see_through": true,
+ "push": false,
+ "colors": [
+  "#24262a",
+  "#33363d",
+  "#a39b8a"
+ ],
+ "regions": [
+  {
+   "name": "black_metal",
+   "fabric": "black_metal",
+   "dye": 1
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 3
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

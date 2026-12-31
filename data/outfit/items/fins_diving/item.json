@@ -1,0 +1,51 @@
+{
+ "metres": 2.53389,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "fins_diving",
+ "label": "Diving fins",
+ "slot": "shoes",
+ "tags": [
+  "diving",
+  "fins",
+  "flippers",
+  "scuba",
+  "snorkel",
+  "diver",
+  "underwater",
+  "sea",
+  "frogman",
+  "swim"
+ ],
+ "moves": "parts",
+ "gap": 0.0015,
+ "sole": 0.008,
+ "heel": 0.0,
+ "colors": [
+  "#d6a71f",
+  "#1b1d20"
+ ],
+ "regions": [
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 2
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "sweatband",
+ "label": "Sweatband",
+ "slot": "head",
+ "ref": "template",
+ "metres": 0.58119,
+ "thickness": 0.0062,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "terry",
+   "color": "#ececea",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#ececea"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "sport",
+  "tennis",
+  "eighties",
+  "gym",
+  "running"
+ ],
+ "hair": "tuck",
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

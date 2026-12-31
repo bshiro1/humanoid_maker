@@ -1,0 +1,64 @@
+{
+ "id": "kaftan",
+ "label": "Kaftan",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#1f6f78"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#1f6f78"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "floral_jacquard",
+   "color": "#c9a24a"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "kaftan",
+  "caftan",
+  "moroccan",
+  "arabic",
+  "middle eastern",
+  "loose dress",
+  "resort",
+  "beach cover-up",
+  "bohemian",
+  "embroidered",
+  "djellaba",
+  "eid",
+  "ramadan",
+  "maxi dress"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 2.1482,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0016,
+ "title": "Kaftan",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 57596,
+  "2": 19999,
+  "3": 4500,
+  "4": 1300
+ }
+}

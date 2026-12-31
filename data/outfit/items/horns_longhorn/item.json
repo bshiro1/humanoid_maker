@@ -1,0 +1,35 @@
+{
+ "id": "horns_longhorn",
+ "label": "Longhorn steer horns",
+ "slot": "head",
+ "tags": [
+  "demon",
+  "minotaur",
+  "fantasy"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "push": false,
+ "ref": "template",
+ "metres": 0.54245,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#d5c589"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "suede"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Longhorn steer horns1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_longhorn_steer_horns1.html",
+ "source": "mh-fantasy-parts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

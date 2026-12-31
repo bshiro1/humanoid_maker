@@ -1,0 +1,49 @@
+{
+ "metres": 3.75892,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "mask_sack",
+ "label": "Sack mask with a rope",
+ "slot": "mask",
+ "tags": [
+  "sack",
+  "mask",
+  "burlap",
+  "hessian",
+  "scarecrow",
+  "horror",
+  "slasher",
+  "killer",
+  "executioner",
+  "cult",
+  "hood",
+  "halloween",
+  "creepy"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.002,
+ "hair": "hide",
+ "colors": [
+  "#a28a60",
+  "#8b7448"
+ ],
+ "regions": [
+  {
+   "name": "burlap",
+   "fabric": "burlap",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

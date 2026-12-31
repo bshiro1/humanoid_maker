@@ -1,0 +1,72 @@
+{
+ "id": "waistcoat_open",
+ "label": "Leather waistcoat, open",
+ "slot": "mid",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "leather_worn",
+   "color": "#5a3c28"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "leather_worn",
+   "color": "#5a3c28"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "brass",
+   "color": "#8a6f3e"
+  },
+  {
+   "name": "metal",
+   "dye": 0,
+   "fabric": "brass",
+   "color": "#8a6f3e"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#c0a070"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "leather vest",
+  "waistcoat",
+  "vest",
+  "cowboy",
+  "western",
+  "pirate",
+  "biker",
+  "medieval",
+  "smuggler",
+  "open"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.22072,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Leather waistcoat, open",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 40660,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

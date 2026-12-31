@@ -1,0 +1,81 @@
+{
+ "id": "tabard",
+ "label": "Tabard (surcoat) with belt",
+ "slot": "outer",
+ "layer": 61,
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#e9e4d6"
+  },
+  {
+   "name": "belt",
+   "dye": 3,
+   "fabric": "leather_worn",
+   "color": "#4a2f1c"
+  },
+  {
+   "name": "metal",
+   "dye": 0,
+   "fabric": "brass",
+   "color": "#a98a4a"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#d8d2c2"
+  }
+ ],
+ "gap": 0.0085,
+ "arms": 0.265,
+ "parting": 1.175,
+ "gives_way": {
+  "belt": [
+   "belt",
+   "metal"
+  ]
+ },
+ "tags": [
+  "tabard",
+  "surcoat",
+  "knight",
+  "crusader",
+  "templar",
+  "herald",
+  "heraldry",
+  "coat of arms",
+  "medieval",
+  "castle guard",
+  "squire",
+  "man at arms",
+  "jousting",
+  "tournament",
+  "paladin",
+  "livery"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.53908,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Tabard (surcoat) with belt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 30924,
+  "2": 20000,
+  "3": 4408,
+  "4": 1264
+ }
+}

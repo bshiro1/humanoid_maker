@@ -1,0 +1,39 @@
+{
+ "id": "skirt_border",
+ "label": "Skirt with woven border",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "ethnic",
+  "elegant"
+ ],
+ "ref": "template",
+ "metres": 1.3746,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#0e0e0e",
+  "#ebebeb",
+  "#d3cc70"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "NamFashionSkirt",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_skirt_native_american_fashion.html",
+ "source": "mh-clothes-skirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2,
+  3
+ ]
+}

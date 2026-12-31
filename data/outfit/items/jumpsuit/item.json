@@ -1,0 +1,76 @@
+{
+ "id": "jumpsuit",
+ "label": "Jumpsuit",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#36506e"
+  },
+  {
+   "name": "zip",
+   "dye": 0,
+   "fabric": "steel",
+   "color": "#a9adb2"
+  },
+  {
+   "name": "zip_tape",
+   "dye": 1,
+   "fabric": "canvas",
+   "color": "#2f465f"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "steel",
+   "color": "#8d9094"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#28384c"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "jumpsuit",
+  "coverall",
+  "boiler suit",
+  "overall",
+  "mechanic",
+  "engineer",
+  "prison inmate",
+  "prisoner",
+  "janitor",
+  "painter",
+  "worker",
+  "flight suit",
+  "pilot",
+  "astronaut"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.9979,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Jumpsuit",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 85800,
+  "2": 19999,
+  "3": 4500,
+  "4": 1300
+ }
+}

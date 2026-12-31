@@ -1,0 +1,31 @@
+{
+ "id": "earrings_studs",
+ "label": "Ball ear studs",
+ "slot": "earrings",
+ "tags": [
+  "everyday"
+ ],
+ "moves": "parts",
+ "ref": "template",
+ "metres": 0.01506,
+ "maps": {
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#dcdad6"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "silver",
+   "color": "#dcdad6",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "WojackOWL",
+ "title": "Earring Studs",
+ "url": "http://www.makehumancommunity.org/clothes/earring_studs.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

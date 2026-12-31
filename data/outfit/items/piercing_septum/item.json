@@ -1,0 +1,31 @@
+{
+ "id": "piercing_septum",
+ "label": "Septum ring",
+ "slot": "piercing",
+ "tags": [
+  "punk"
+ ],
+ "moves": "parts",
+ "ref": "template",
+ "metres": 0.01169,
+ "maps": {
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#dcdad6"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "silver",
+   "color": "#dcdad6",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "WojackOWL",
+ "title": "Nose Ring Center",
+ "url": "http://www.makehumancommunity.org/clothes/nose_ring_center.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

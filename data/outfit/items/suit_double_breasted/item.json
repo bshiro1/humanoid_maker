@@ -1,0 +1,64 @@
+{
+ "id": "suit_double_breasted",
+ "label": "Double-breasted suit",
+ "slot": "one_piece",
+ "cut": "male",
+ "tags": [
+  "business",
+  "formal",
+  "mafia",
+  "1930s"
+ ],
+ "ref": "template",
+ "metres": 1.99536,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "colors": [
+  "#4a4e6e",
+  "#2b2d40",
+  "#c6d9bf"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  },
+  {
+   "name": "hardware",
+   "fabric": "plastic",
+   "dye": 0
+  },
+  {
+   "name": "shirt",
+   "fabric": "poplin",
+   "dye": 2
+  },
+  {
+   "name": "tie",
+   "fabric": "satin",
+   "dye": 3
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Suit_Double_Breasted",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_male_double-breasted_suit.html",
+ "source": "mh-clothes-suits-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "gives_way": {
+  "top": [
+   "shirt",
+   "tie"
+  ],
+  "neckwear": [
+   "tie"
+  ]
+ },
+ "crisp": true
+}

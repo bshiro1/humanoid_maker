@@ -1,0 +1,35 @@
+{
+ "id": "veil_black",
+ "label": "Long black veil",
+ "slot": "head",
+ "cut": "female",
+ "tags": [
+  "widow",
+  "nun",
+  "gothic"
+ ],
+ "moves": "cloth",
+ "gap": 0.006,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 10.06687,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#2e2e2e"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "georgette"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "elvs_charity_veil_m1a_over",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_charity_veil1.html",
+ "source": "mh-clothes-hats-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

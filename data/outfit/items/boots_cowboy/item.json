@@ -1,0 +1,56 @@
+{
+ "metres": 0.65022,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "boots_cowboy",
+ "slot": "shoes",
+ "heel": 0.036,
+ "gap": 0.001,
+ "label": "Cowboy boots",
+ "tags": [
+  "cowboy",
+  "western",
+  "country",
+  "biker"
+ ],
+ "shaft": true,
+ "sole": 0.006,
+ "colors": [
+  "#744222",
+  "#8a5530",
+  "#3a2a1e"
+ ],
+ "regions": [
+  {
+   "name": "leather_grain",
+   "fabric": "leather_grain",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 3
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "stethoscope",
+ "label": "Stethoscope",
+ "slot": "neckwear",
+ "layer": 61,
+ "tags": [
+  "doctor",
+  "nurse"
+ ],
+ "gap": 0.004,
+ "see_through": true,
+ "ref": "template",
+ "metres": 0.46549,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#2d2d2e",
+  "#d4d4d4",
+  "#d4d4d4"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rubber"
+  },
+  {
+   "name": "metal",
+   "fabric": "steel",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "Stethoscope",
+ "url": "http://www.makehumancommunity.org/clothes/stethoscope.html",
+ "source": "mh-clothes-medical-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

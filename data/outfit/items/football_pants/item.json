@@ -1,0 +1,31 @@
+{
+ "id": "football_pants",
+ "label": "Football trousers",
+ "slot": "bottom",
+ "tags": [
+  "american_football",
+  "sport"
+ ],
+ "ref": "template",
+ "metres": 1.34211,
+ "maps": {
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#c9ccd0"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra",
+   "color": "#c9ccd0",
+   "dye": 1
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "jwoodwor",
+ "title": "BTH Football Player Pants",
+ "url": "http://www.makehumancommunity.org/clothes/bth_football_player_pants.html",
+ "source": "mh-clothes-football-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

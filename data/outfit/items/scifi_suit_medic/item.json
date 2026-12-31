@@ -1,0 +1,66 @@
+{
+ "id": "scifi_suit_medic",
+ "label": "Station medic suit",
+ "slot": "one_piece",
+ "ref": "male",
+ "metres": 1.78424,
+ "thickness": 0.0016,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch",
+   "color": "#e6e8e6",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "stretch",
+   "color": "#2f8f82",
+   "dye": 2
+  },
+  {
+   "name": "panel",
+   "fabric": "neoprene",
+   "color": "#2f8f82",
+   "dye": 2
+  },
+  {
+   "name": "grey",
+   "fabric": "pique",
+   "color": "#8d969a",
+   "dye": 3
+  },
+  {
+   "name": "light",
+   "fabric": "gloss_plastic",
+   "color": "#9dffd8",
+   "dye": 0,
+   "glow": 2.5
+  }
+ ],
+ "colors": [
+  "#e6e8e6",
+  "#2f8f82",
+  "#8d969a"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "sci-fi",
+  "space",
+  "medic",
+  "doctor",
+  "nurse",
+  "clean"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work",
+ "layer": 12
+}

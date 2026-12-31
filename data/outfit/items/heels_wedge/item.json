@@ -1,0 +1,62 @@
+{
+ "metres": 0.4097,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "heels_wedge",
+ "slot": "shoes",
+ "heel": 0.066,
+ "gap": 0.001,
+ "label": "Rope wedge sandals",
+ "tags": [
+  "everyday",
+  "summer",
+  "beach",
+  "elegant"
+ ],
+ "cut": "female",
+ "see_through": true,
+ "sole": 0.024,
+ "colors": [
+  "#2c4a63",
+  "#ba9870",
+  "#a68d65"
+ ],
+ "regions": [
+  {
+   "name": "burlap",
+   "fabric": "burlap",
+   "dye": 3
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "canvas",
+   "fabric": "canvas",
+   "dye": 1
+  },
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

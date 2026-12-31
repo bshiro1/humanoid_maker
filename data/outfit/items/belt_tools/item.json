@@ -1,0 +1,132 @@
+{
+ "metres": 0.69926,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "belt_tools",
+ "label": "Tool belt",
+ "slot": "belt",
+ "layer": 46,
+ "tags": [
+  "worker",
+  "carpenter",
+  "building"
+ ],
+ "stiff": [
+  "bag_cordura",
+  "bag_plastic",
+  "bag_black_metal",
+  "bag_rubber",
+  "bag_leather",
+  "bag_wood",
+  "bag_webbing",
+  "bag_steel",
+  "bag_gloss_plastic",
+  "bag_brass",
+  "bag_silver",
+  "bag_canvas",
+  "bag_suede",
+  "bag_nylon",
+  "bag_feathers",
+  "bag_polished_gold",
+  "bag_leather_worn",
+  "bag_athletic_mesh",
+  "hammer_cordura",
+  "hammer_plastic",
+  "hammer_black_metal",
+  "hammer_rubber",
+  "hammer_leather",
+  "hammer_wood",
+  "hammer_webbing",
+  "hammer_steel",
+  "hammer_gloss_plastic",
+  "hammer_brass",
+  "hammer_silver",
+  "hammer_canvas",
+  "hammer_suede",
+  "hammer_nylon",
+  "hammer_feathers",
+  "hammer_polished_gold",
+  "hammer_leather_worn",
+  "hammer_athletic_mesh",
+  "tape_cordura",
+  "tape_plastic",
+  "tape_black_metal",
+  "tape_rubber",
+  "tape_leather",
+  "tape_wood",
+  "tape_webbing",
+  "tape_steel",
+  "tape_gloss_plastic",
+  "tape_brass",
+  "tape_silver",
+  "tape_canvas",
+  "tape_suede",
+  "tape_nylon",
+  "tape_feathers",
+  "tape_polished_gold",
+  "tape_leather_worn",
+  "tape_athletic_mesh"
+ ],
+ "moves": "cloth",
+ "gap": 0.003,
+ "thickness": 0.003,
+ "see_through": true,
+ "colors": [
+  "#8a5a2f",
+  "#bb8b52",
+  "#8d9196"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "bag_leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "bag_gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 2
+  },
+  {
+   "name": "hammer_wood",
+   "fabric": "wood",
+   "dye": 2
+  },
+  {
+   "name": "hammer_steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "hammer_leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "tape_gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

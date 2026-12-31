@@ -1,0 +1,62 @@
+{
+ "id": "choli",
+ "label": "Choli, short blouse",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "satin",
+   "color": "#8c1633"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "satin",
+   "color": "#8c1633"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "floral_jacquard",
+   "color": "#cda349"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "choli",
+  "sari blouse",
+  "indian blouse",
+  "crop blouse",
+  "lehenga choli",
+  "ghagra choli",
+  "bollywood",
+  "indian",
+  "south asian",
+  "belly dancer",
+  "cropped",
+  "short blouse"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 0.93411,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "Choli, short blouse",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 33800,
+  "2": 19999,
+  "3": 4500,
+  "4": 1300
+ }
+}

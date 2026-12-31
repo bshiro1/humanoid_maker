@@ -1,0 +1,40 @@
+{
+ "id": "scifi_fighter",
+ "label": "Space fighter outfit",
+ "slot": "one_piece",
+ "tags": [
+  "sci_fi",
+  "space",
+  "pilot",
+  "rebel"
+ ],
+ "ref": "template",
+ "metres": 2.21235,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#bab99e",
+  "#411b1e",
+  "#7b510e"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra"
+  },
+  {
+   "name": "metal",
+   "fabric": "copper",
+   "dye": 0
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "unknown",
+ "title": "Glactic_Warrior_02",
+ "url": "http://www.makehumancommunity.org/clothes/thegreatengineer_galactic_warrior_uniform.html",
+ "source": "mh-clothes-scifi-fantasy-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

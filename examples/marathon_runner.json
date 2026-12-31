@@ -1,0 +1,19 @@
+{
+ "name": "Marathon Runner",
+ "about": "Very lean athlete in motion. Tier 3 or 4.",
+ "params": {
+  "age": 28,
+  "sex": "male",
+  "ethnicity": "kenyan",
+  "height": 175,
+  "weight": 58,
+  "hair": "buzz cut",
+  "clothes": {
+   "top": "yellow tank top",
+   "bottom": "running tights",
+   "shoes": "running shoes"
+  },
+  "marks.sweat": 0.5,
+  "pose": "run"
+ }
+}

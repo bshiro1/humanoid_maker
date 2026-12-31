@@ -1,0 +1,71 @@
+{
+ "id": "chiton_long",
+ "label": "Chiton, long Greek dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#ece6d6"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#ece6d6"
+  },
+  {
+   "name": "belt",
+   "dye": 2,
+   "fabric": "satin",
+   "color": "#b08d3c"
+  },
+  {
+   "name": "buttons",
+   "dye": 2,
+   "fabric": "brushed_gold",
+   "color": "#c9a24a"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "chiton",
+  "greek dress",
+  "roman dress",
+  "stola",
+  "peplos",
+  "ancient",
+  "antique",
+  "goddess",
+  "priestess",
+  "muse",
+  "nymph",
+  "elf",
+  "white gown",
+  "history"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 2.27259,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0014,
+ "title": "Chiton, long Greek dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 87956,
+  "2": 20000,
+  "3": 4499,
+  "4": 1720
+ },
+ "ropes": true
+}

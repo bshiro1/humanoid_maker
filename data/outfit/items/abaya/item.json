@@ -1,0 +1,63 @@
+{
+ "id": "abaya",
+ "label": "Abaya",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#141416"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#141416"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "satin",
+   "color": "#26262b"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "abaya",
+  "black abaya",
+  "muslim",
+  "arabic",
+  "modest",
+  "saudi",
+  "emirati",
+  "middle eastern",
+  "jilbab",
+  "islamic",
+  "gulf",
+  "long black dress",
+  "chador"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 2.2133,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0016,
+ "title": "Abaya",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 56772,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

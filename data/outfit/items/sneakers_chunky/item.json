@@ -1,0 +1,55 @@
+{
+ "metres": 0.49829,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "sneakers_chunky",
+ "slot": "shoes",
+ "heel": 0.012,
+ "gap": 0.001,
+ "label": "Chunky sneakers",
+ "tags": [
+  "everyday",
+  "street",
+  "hip-hop",
+  "1990s"
+ ],
+ "sole": 0.032,
+ "colors": [
+  "#ddd9cf",
+  "#9aa0a2",
+  "#efede6"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "jersey",
+   "dye": 2
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 3
+  },
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

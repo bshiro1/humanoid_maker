@@ -1,0 +1,124 @@
+{
+ "doctor_coat": {
+  "label": "Doctor in a white coat",
+  "for": "any",
+  "tags": [
+   "doctor",
+   "hospital",
+   "physician",
+   "medical",
+   "pharmacist"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f2f4f5"
+   },
+   "bottom": {
+    "item": "suit_trousers",
+    "color": "#2f3746"
+   },
+   "outer": "lab_coat",
+   "shoes": "shoes_oxford",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#22252b"
+   }
+  }
+ },
+ "wizard_robe": {
+  "label": "Wizard",
+  "for": "any",
+  "tags": [
+   "wizard",
+   "mage",
+   "sorcerer",
+   "magic",
+   "fantasy"
+  ],
+  "wear": {
+   "one_piece": "robe_wizard",
+   "head": {
+    "item": "hat_wizard",
+    "color": "#2b4379"
+   },
+   "shoes": "boots_medieval"
+  }
+ },
+ "spa_guest": {
+  "label": "Spa guest in a bathrobe",
+  "for": "any",
+  "tags": [
+   "spa",
+   "hotel",
+   "bathrobe",
+   "morning",
+   "wellness",
+   "sauna"
+  ],
+  "wear": {
+   "one_piece": "bathrobe",
+   "shoes": {
+    "item": "slippers",
+    "color": "#efece5"
+   }
+  }
+ },
+ "tea_ceremony": {
+  "label": "Kimono for the tea ceremony",
+  "for": "female",
+  "tags": [
+   "kimono",
+   "japanese",
+   "tea ceremony",
+   "geisha",
+   "japan",
+   "traditional"
+  ],
+  "wear": {
+   "one_piece": "kimono",
+   "shoes": "sandals"
+  }
+ },
+ "summer_festival": {
+  "label": "Yukata at the summer festival",
+  "for": "male",
+  "tags": [
+   "yukata",
+   "japanese",
+   "festival",
+   "onsen",
+   "japan"
+  ],
+  "wear": {
+   "one_piece": "yukata",
+   "shoes": "flip_flops"
+  }
+ },
+ "winter_scarf": {
+  "label": "Winter coat and red scarf",
+  "for": "any",
+  "tags": [
+   "winter",
+   "snow",
+   "cold",
+   "scarf",
+   "christmas",
+   "christmas market"
+  ],
+  "wear": {
+   "mid": {
+    "item": "sweater_crew",
+    "color": "#cfc6b4"
+   },
+   "bottom": {
+    "item": "jeans",
+    "color": "#2f3d52"
+   },
+   "outer": "overcoat",
+   "neckwear": "scarf_wool",
+   "shoes": "boots_winter",
+   "socks": "socks_wool"
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "skirt_pleated",
+ "label": "Pleated skirt",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#2f3b57"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "skirt",
+  "pleated",
+  "tennis skirt",
+  "school",
+  "mini",
+  "preppy"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.8901,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0016,
+ "title": "Pleated skirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 55360,
+  "2": 20000,
+  "3": 4500,
+  "4": 1299
+ }
+}

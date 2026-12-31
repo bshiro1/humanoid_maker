@@ -1,0 +1,56 @@
+{
+ "id": "overcoat",
+ "label": "Overcoat",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "coat_wool",
+   "color": "#8b6f50"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "plastic",
+   "color": "#3a2c20"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#1d2230"
+  }
+ ],
+ "gap": 0.0035,
+ "tags": [
+  "overcoat",
+  "coat",
+  "camel coat",
+  "winter",
+  "wool",
+  "formal",
+  "business"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.79428,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0044,
+ "title": "Overcoat",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 89968,
+  "2": 20000,
+  "3": 4499,
+  "4": 1300
+ }
+}

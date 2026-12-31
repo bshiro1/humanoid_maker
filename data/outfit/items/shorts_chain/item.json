@@ -1,0 +1,38 @@
+{
+ "id": "shorts_chain",
+ "label": "Long shorts with chain",
+ "slot": "bottom",
+ "cut": "male",
+ "tags": [
+  "punk",
+  "skater"
+ ],
+ "ref": "template",
+ "metres": 1.2181,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#1f1f1f",
+  "#8f8f8f"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "twill"
+  },
+  {
+   "name": "hardware",
+   "fabric": "silver",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "mens_trouser_short_elv1crf",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_male_trouser_short_1.html",
+ "source": "mh-clothes-shorts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

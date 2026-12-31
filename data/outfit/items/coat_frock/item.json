@@ -1,0 +1,70 @@
+{
+ "id": "coat_frock",
+ "label": "Frock coat, open",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "coat_wool",
+   "color": "#6a1b1d"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "brass",
+   "color": "#b08a3e"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#1d2230"
+  },
+  {
+   "name": "facing",
+   "dye": 2,
+   "fabric": "coat_wool",
+   "color": "#2a2320"
+  }
+ ],
+ "gap": 0.0035,
+ "tags": [
+  "frock coat",
+  "open coat",
+  "pirate coat",
+  "captain's coat",
+  "redcoat",
+  "colonial",
+  "tricorn",
+  "napoleonic",
+  "18th century",
+  "17th century",
+  "highwayman",
+  "musketeer",
+  "historical",
+  "victorian",
+  "long coat"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.8433,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0044,
+ "title": "Frock coat, open",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 85000,
+  "2": 19244,
+  "3": 4440,
+  "4": 1285
+ }
+}

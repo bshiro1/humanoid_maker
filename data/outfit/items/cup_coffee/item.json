@@ -1,0 +1,61 @@
+{
+ "metres": 0.2841,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "cup_coffee",
+ "label": "Paper cup of coffee",
+ "slot": "held",
+ "tags": [
+  "coffee",
+  "cup",
+  "mug",
+  "tea",
+  "takeaway",
+  "to-go",
+  "drink",
+  "latte",
+  "paper",
+  "hot",
+  "cocoa",
+  "beverage"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip_thick",
+ "carry": "cup",
+ "as": "cup",
+ "colors": [
+  "#efe9de",
+  "#8d6136",
+  "#23211f"
+ ],
+ "regions": [
+  {
+   "name": "poplin",
+   "fabric": "poplin",
+   "dye": 1
+  },
+  {
+   "name": "burlap",
+   "fabric": "burlap",
+   "dye": 2
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

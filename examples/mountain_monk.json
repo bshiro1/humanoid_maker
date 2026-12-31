@@ -1,0 +1,17 @@
+{
+ "name": "Mountain Monk",
+ "about": "Calm, shaved head, wooden beads. Tier 3.",
+ "params": {
+  "age": 49,
+  "sex": "male",
+  "ethnicity": "chinese",
+  "hair": "shaved",
+  "clothes": {
+   "dress": "brown monk habit",
+   "shoes": "sandals"
+  },
+  "necklace": "wooden beads",
+  "pose": "prayer",
+  "mood": "relieved"
+ }
+}

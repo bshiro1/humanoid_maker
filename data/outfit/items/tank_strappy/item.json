@@ -1,0 +1,36 @@
+{
+ "id": "tank_strappy",
+ "label": "Strappy printed top",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "summer"
+ ],
+ "ref": "template",
+ "metres": 1.24657,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#472164",
+  "#2b178e"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "ladiestank1elv",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_ladies_tank1.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2
+ ],
+ "plain_when_dyed": true
+}

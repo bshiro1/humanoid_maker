@@ -1,0 +1,15 @@
+{
+ "name": "Cowgirl June",
+ "about": "Western, freckles, plait. Tier 3.",
+ "params": {
+  "age": 30,
+  "sex": "female",
+  "outfit.look": "cowhand",
+  "hair": "ginger side braid",
+  "freckles": 0.7,
+  "skin": "fair sunburnt",
+  "eyes": "green",
+  "pose": "hands_on_hips",
+  "mood": "confident"
+ }
+}

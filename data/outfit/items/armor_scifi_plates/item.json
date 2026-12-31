@@ -1,0 +1,37 @@
+{
+ "id": "armor_scifi_plates",
+ "label": "Sci-fi plate armour",
+ "slot": "armor",
+ "tags": [
+  "sci_fi",
+  "soldier",
+  "knight"
+ ],
+ "moves": "cloth",
+ "gap": 0.005,
+ "ref": "template",
+ "metres": 2.20962,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#757069",
+  "#060605",
+  "#c5c7bf"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "steel"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MatCreator",
+ "title": "MC-SciFi-Armor_Jupiter7",
+ "url": "http://www.makehumancommunity.org/clothes/matcreator_mc-scifi-armor_jupiter7.html",
+ "source": "mh-clothes-scifi-fantasy-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "swim_shorts_blue",
+ "label": "Blue swim shorts",
+ "slot": "bottom",
+ "cut": "male",
+ "tags": [
+  "beach",
+  "swim",
+  "summer"
+ ],
+ "ref": "template",
+ "metres": 0.80981,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#6b8d9f"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "nylon"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Mindfront",
+ "title": "M Swimming trunks 01",
+ "url": "http://www.makehumancommunity.org/clothes/m_swimming_trunks_01.html",
+ "source": "mh-clothes-swimwear-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

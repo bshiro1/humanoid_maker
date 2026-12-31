@@ -1,0 +1,31 @@
+{
+ "id": "dress_keyhole",
+ "label": "Keyhole neck dress",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "print",
+  "cocktail"
+ ],
+ "ref": "template",
+ "metres": 1.24799,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#434343"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "georgette"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Keyhole Neck Dress",
+ "url": "http://www.makehumancommunity.org/clothes/keyhole_neck_dress.html",
+ "source": "mh-clothes-dresses-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

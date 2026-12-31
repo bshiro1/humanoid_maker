@@ -1,0 +1,37 @@
+{
+ "id": "robot_arm_right",
+ "label": "Robot arm (right)",
+ "slot": "armor",
+ "tags": [
+  "cyberpunk",
+  "cyborg",
+  "prosthesis",
+  "bionic"
+ ],
+ "moves": "cloth",
+ "gap": 0.001,
+ "ref": "template",
+ "metres": 0.56387,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#7e7f83",
+  "#373738"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "steel"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "culturalibre",
+ "title": "Bionic right arm",
+ "url": "http://www.makehumancommunity.org/clothes/bionic_right_arm.html",
+ "source": "mh-clothes-elvs-casual-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

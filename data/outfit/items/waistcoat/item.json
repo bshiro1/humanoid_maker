@@ -1,0 +1,73 @@
+{
+ "id": "waistcoat",
+ "label": "Waistcoat",
+ "slot": "mid",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#33363d"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "satin",
+   "color": "#24262c"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "plastic",
+   "color": "#17181b"
+  },
+  {
+   "name": "metal",
+   "dye": 0,
+   "fabric": "steel",
+   "color": "#a5a8ac"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#24262b"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "waistcoat",
+  "vest",
+  "suit vest",
+  "gentleman",
+  "bartender",
+  "waiter",
+  "butler",
+  "victorian",
+  "steampunk",
+  "formal",
+  "three-piece"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.20878,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Waistcoat",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 40660,
+  "2": 19999,
+  "3": 4499,
+  "4": 1300
+ }
+}

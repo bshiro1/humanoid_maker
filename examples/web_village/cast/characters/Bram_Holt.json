@@ -1,0 +1,24 @@
+{
+ "humanoid": 1,
+ "name": "Bram Holt",
+ "seed": 595177554,
+ "params": {
+  "identity.sex": 1.0,
+  "identity.age": 54.0,
+  "identity.european": 1.0,
+  "body.bmi": 31.0,
+  "body.muscle": 0.5,
+  "neck.thickness": 0.4,
+  "shoulders.width": 0.6,
+  "chest.depth": 0.5,
+  "belly.size": 0.2,
+  "hair.style": "bald",
+  "hair.color": "grey",
+  "beard.style": "full",
+  "beard.color": "grey",
+  "outfit.look": "blacksmith",
+  "marks.dirt": 0.7,
+  "expression.mood": "stern",
+  "expression.strength": 0.6
+ }
+}

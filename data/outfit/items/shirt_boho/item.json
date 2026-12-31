@@ -1,0 +1,33 @@
+{
+ "id": "shirt_boho",
+ "label": "Embroidered boho shirt",
+ "slot": "top",
+ "cut": "any",
+ "tags": [
+  "festival",
+  "summer"
+ ],
+ "ref": "template",
+ "metres": 1.5136,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#1f1f1f",
+  "#7b5824"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "linen"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "mens_boho_top1elv",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_male_boho_top1.html",
+ "source": "mh-clothes-longsleeve-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

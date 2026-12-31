@@ -1,0 +1,36 @@
+{
+ "id": "hat_fedora",
+ "label": "Fedora",
+ "slot": "head",
+ "tags": [
+  "1940s",
+  "detective",
+  "gangster"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.3717,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#736c6c"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "herringbone"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "fedora",
+ "url": "http://www.makehumancommunity.org/clothes/fedora01.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

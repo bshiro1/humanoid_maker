@@ -1,0 +1,64 @@
+{
+ "id": "cardigan",
+ "label": "Cardigan",
+ "slot": "mid",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "sweater_knit",
+   "color": "#5a6350"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_knit",
+   "dye": 1,
+   "color": "#5a6350"
+  },
+  {
+   "name": "buttons",
+   "fabric": "wood",
+   "color": "#4a3424",
+   "dye": 3
+  },
+  {
+   "name": "thread",
+   "fabric": "poplin",
+   "color": "#33302b",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "cardigan",
+  "knit",
+  "buttoned",
+  "wool",
+  "casual",
+  "grandpa",
+  "layer",
+  "v-neck"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.31503,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0044,
+ "title": "Cardigan",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 58228,
+  "2": 20000,
+  "3": 4499,
+  "4": 1300
+ }
+}

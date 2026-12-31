@@ -1,0 +1,53 @@
+{
+ "id": "racing_suit",
+ "label": "Racing driver suit",
+ "slot": "one_piece",
+ "ref": "male",
+ "metres": 1.78181,
+ "thickness": 0.0018,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "twill",
+   "color": "#b3262b",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "twill",
+   "color": "#1a1b1f",
+   "dye": 2
+  },
+  {
+   "name": "white",
+   "fabric": "twill",
+   "color": "#e9e8e4",
+   "dye": 3
+  }
+ ],
+ "colors": [
+  "#b3262b",
+  "#1a1b1f",
+  "#e9e8e4"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "motorsport",
+  "driver",
+  "karting",
+  "pilot",
+  "stripes"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work",
+ "layer": 12,
+ "fit": 0.7
+}

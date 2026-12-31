@@ -1,0 +1,79 @@
+{
+ "metres": 0.32147,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "alpha": "alpha.png",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "goggles_forehead",
+ "label": "Goggles pushed up on the forehead",
+ "slot": "eyewear",
+ "tags": [
+  "goggles",
+  "flying",
+  "aviator",
+  "aviation",
+  "pilot",
+  "steampunk",
+  "biplane",
+  "airship",
+  "mechanic",
+  "desert",
+  "wasteland",
+  "post",
+  "apocalyptic",
+  "rider",
+  "motorcycle",
+  "explorer",
+  "inventor",
+  "welder",
+  "brass",
+  "retro",
+  "forehead",
+  "pushed",
+  "up",
+  "head"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0002,
+ "see_through": true,
+ "push": false,
+ "hair": "tuck",
+ "colors": [
+  "#a37f3e",
+  "#4a2f1d",
+  "#39443d"
+ ],
+ "regions": [
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 2
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 1
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project",
+ "layer": 69,
+ "over_hat": true,
+ "crisp": true
+}

@@ -1,0 +1,50 @@
+{
+ "id": "tshirt_oversized",
+ "label": "Oversized T-shirt",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "jersey",
+   "color": "#b9b2a3"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_fine",
+   "dye": 1,
+   "color": "#b9b2a3"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "tee",
+  "oversized",
+  "streetwear",
+  "boxy",
+  "loose",
+  "cotton"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.4276,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Oversized T-shirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 70528,
+  "2": 20000,
+  "3": 4500,
+  "4": 1299
+ }
+}

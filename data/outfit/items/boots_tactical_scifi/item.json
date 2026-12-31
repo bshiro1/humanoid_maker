@@ -1,0 +1,56 @@
+{
+ "metres": 0.72316,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "boots_tactical_scifi",
+ "slot": "shoes",
+ "heel": 0.012,
+ "gap": 0.001,
+ "label": "Armoured space boots",
+ "tags": [
+  "sci-fi",
+  "soldier",
+  "cyberpunk",
+  "astronaut"
+ ],
+ "shaft": true,
+ "sole": 0.024,
+ "colors": [
+  "#23272c",
+  "#c9ccce",
+  "#17191c"
+ ],
+ "regions": [
+  {
+   "name": "neoprene",
+   "fabric": "neoprene",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "neoprene",
+   "dye": 1
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

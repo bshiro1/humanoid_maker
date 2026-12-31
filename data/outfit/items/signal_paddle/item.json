@@ -1,0 +1,35 @@
+{
+ "id": "signal_paddle",
+ "label": "Signal paddle",
+ "slot": "held",
+ "tags": [
+  "railway",
+  "traffic"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "ref": "template",
+ "metres": 0.32666,
+ "maps": {
+  "alpha": "alpha.png",
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#ffffff",
+  "#000000"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "plastic"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "signal",
+ "url": "http://www.makehumancommunity.org/clothes/signal.html",
+ "source": "mh-clothes-pd-uniform-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

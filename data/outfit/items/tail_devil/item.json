@@ -1,0 +1,35 @@
+{
+ "id": "tail_devil",
+ "label": "Devil's tail",
+ "slot": "back",
+ "tags": [
+  "costume",
+  "demon"
+ ],
+ "moves": "rigid",
+ "bone": "hips",
+ "push": false,
+ "ref": "template",
+ "metres": 0.62823,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#7a0000",
+  "#3a0000"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rubber"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "culturalibre",
+ "title": "CL devil tail",
+ "url": "http://www.makehumancommunity.org/clothes/cl_devil_tail.html",
+ "source": "mh-fantasy-parts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "gown_fluted",
+ "label": "Halter gown with fluted hem",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "evening",
+  "red_carpet",
+  "formal"
+ ],
+ "ref": "template",
+ "metres": 2.65891,
+ "maps": {
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#6d1220"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "satin",
+   "color": "#6d1220",
+   "dye": 1
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Halter Dress with Fluted Skirt",
+ "url": "http://www.makehumancommunity.org/clothes/halter_dress_with_fluted_skirt.html",
+ "source": "mh-clothes-dresses-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail; without the painted crinkles"
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Humanoid Maker in Babylon.js</title>
+<!-- ?model=Mara/Mara.glb  (&level=1 shows the second level of a file with several)  export with: ./humanoid.bat export Mara --engine babylon -o engines/web/Mara -->
+<style>html,body,canvas{margin:0;width:100%;height:100%;display:block}</style><canvas id="c"></canvas>
+<script src="https://cdn.jsdelivr.net/npm/babylonjs@9/babylon.js"></script><script src="https://cdn.jsdelivr.net/npm/babylonjs-loaders@9/babylonjs.loaders.min.js"></script>
+<script type="module">
+const ask = new URLSearchParams(location.search), url = ask.get('model') ?? 'Humanoid/Humanoid.glb', level = +(ask.get('level') ?? 0);
+const info = await (await fetch(url.replace(/\.glb$/, '.humanoid.json'))).json();
+const engine = new BABYLON.Engine(document.getElementById('c'), true), scene = new BABYLON.Scene(engine);
+scene.createDefaultEnvironment({ createGround: false, createSkybox: false }); scene.environmentIntensity = .6;
+const { meshes, skeletons } = await BABYLON.ImportMeshAsync(url, scene);
+const look = m => { const [, name, l] = /^(.*?)(?:_LOD(\d))?$/.exec(m?.name ?? ''); return Object.values(info.materials)[l ?? 0]?.[name]; };
+for (const m of meshes) { const l = /_LOD(\d)/.exec(m.name); if (l) m.setEnabled(+l[1] === level); } // several tiers in one file: show one of them
+for (const m of scene.materials) { const L = look(m); if (L?.kind === 'skin') { m.subSurface.isTranslucencyEnabled = true; m.subSurface.translucencyIntensity = .25; m.subSurface.tintColor = new BABYLON.Color3(.85, .25, .15); } }
+// hair is drawn twice: the dense part with depth, then the fine ends softly over it. One hard pass leaves flakes in a beard
+for (const o of [...meshes]) {
+  const L = look(o.material); if (L?.kind !== 'hair_cards' || L.alpha_mode !== 'MASK') continue;
+  const fine = o.clone(o.name + '_fine', o.parent), m = fine.material = o.material.clone(o.material.name); o.material.alphaCutOff = .5;
+  m.transparencyMode = 2; m.disableDepthWrite = true; fine.skeleton = o.skeleton; fine.morphTargetManager = o.morphTargetManager; fine.alphaIndex = 1000;
+}
+// blend shapes: the same names as everywhere
+const shapes = {}; for (const m of meshes) for (let i = 0; i < (m.morphTargetManager?.numTargets ?? 0); i++) { const t = m.morphTargetManager.getTarget(i); (shapes[t.name] ??= []).push(t); }
+const set = (n, w) => shapes[n]?.forEach(t => t.influence = w);
+const setMood = (name, k = 1) => { for (const n in shapes) set(n, 0); for (const [n, w] of Object.entries(info.expressions.moods[name] ?? {})) set(n, w * k); };
+setMood('happy', .6);
+const blink = async () => { for (const w of [.5, 1, 1, .6, .2, 0]) { set('eyeBlinkLeft', w); set('eyeBlinkRight', w); await new Promise(r => setTimeout(r, 33)); } setTimeout(blink, 1500 + Math.random() * 5000); }; blink();
+const y = info.height_cm / 100 * .93, cam = new BABYLON.ArcRotateCamera('cam', Math.PI / 2, 1.5, 1.4, new BABYLON.Vector3(0, y, 0), scene); cam.fov = .4; cam.minZ = .02; cam.wheelDeltaPercentage = .01; cam.attachControl();
+const sun = new BABYLON.DirectionalLight('sun', new BABYLON.Vector3(.5, -.6, -1), scene); sun.intensity = 2.5;
+Object.assign(window, { set, setMood, scene }); document.title = 'ready'; engine.runRenderLoop(() => scene.render()); addEventListener('resize', () => engine.resize());
+</script></html>

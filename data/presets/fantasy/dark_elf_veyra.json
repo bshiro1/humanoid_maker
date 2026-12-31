@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "dark_elf_veyra",
+ "name": "Veyra Noct",
+ "label": "Dark elf envoy",
+ "tags": [
+  "fantasy",
+  "elf",
+  "dark-elf",
+  "drow",
+  "elegant"
+ ],
+ "about": "Never raises her voice. Never needs to.",
+ "seed": 3,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "dark_elf"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "angel_maravel",
+ "name": "Maravel",
+ "label": "Angel of the last gate",
+ "tags": [
+  "fantasy",
+  "angel",
+  "wings",
+  "holy"
+ ],
+ "about": "Has closed the gate only once.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "upper_body"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "angel"
+ }
+}

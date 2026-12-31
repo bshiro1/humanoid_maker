@@ -1,0 +1,31 @@
+{
+ "id": "tshirt_blue",
+ "label": "Loose T-shirt",
+ "slot": "top",
+ "cut": "male",
+ "tags": [
+  "casual",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 1.09412,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#2c558b"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "male_casualsuit04",
+ "url": "http://www.makehumancommunity.org/clothes/male_casualsuit04.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+}

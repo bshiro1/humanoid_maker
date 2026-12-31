@@ -1,0 +1,52 @@
+{
+ "metres": 0.34416,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "heels_strap",
+ "slot": "shoes",
+ "heel": 0.078,
+ "gap": 0.001,
+ "label": "Strappy heels",
+ "tags": [
+  "elegant",
+  "party",
+  "summer",
+  "evening"
+ ],
+ "cut": "female",
+ "see_through": true,
+ "sole": 0.005,
+ "colors": [
+  "#1b1412",
+  "#a67f58",
+  "#d8b566"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 1
+  },
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

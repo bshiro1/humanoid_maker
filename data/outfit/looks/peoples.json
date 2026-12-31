@@ -1,0 +1,1442 @@
+{
+ "raider_hides": {
+  "label": "Raider in hides and fur",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "warrior",
+   "barbarian",
+   "orc"
+  ],
+  "wear": {
+   "top": {
+    "item": "tunic_sash",
+    "color": "#4a3c2d",
+    "color2": "#33261b",
+    "color3": "#1d1713",
+    "fabric": "suede"
+   },
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#3a3027"
+   },
+   "shoes": {
+    "item": "boots_fur",
+    "color": "#6b5439"
+   },
+   "back": {
+    "item": "cape_fur",
+    "color": "#2f2822",
+    "color2": "#33271d",
+    "color3": "#54432f"
+   },
+   "bracelet": "bracelet_leather"
+  }
+ },
+ "war_leathers": {
+  "label": "Worn war leathers",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "warrior",
+   "orc",
+   "mercenary"
+  ],
+  "wear": {
+   "top": {
+    "item": "compression_shirt",
+    "color": "#51483a",
+    "color2": "#51483a",
+    "color3": "#51483a",
+    "fabric": "linen"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#2f2821",
+    "fabric": "leather_worn"
+   },
+   "armor": {
+    "item": "armor_leather",
+    "color": "#4b3322",
+    "color2": "#271a11",
+    "color3": "#77716a"
+   },
+   "belt": "belt_sword",
+   "shoes": "boots_medieval",
+   "gloves": {
+    "item": "gloves_fingerless",
+    "color": "#2c2119"
+   }
+  }
+ },
+ "rags": {
+  "label": "Rags of a thief",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "goblin",
+   "beggar",
+   "poor",
+   "thief"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#5d5340",
+    "color2": "#40372a"
+   },
+   "bottom": {
+    "item": "trousers_harem",
+    "color": "#4a4335",
+    "color2": "#51493a",
+    "color3": "#3f392d",
+    "fabric": "canvas"
+   },
+   "bracelet": {
+    "item": "arm_bandage",
+    "color": "#7d7058"
+   }
+  }
+ },
+ "hide_wrap": {
+  "label": "Hides of a cave dweller",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "troll",
+   "giant",
+   "primitive"
+  ],
+  "wear": {
+   "top": {
+    "item": "tunic_sash",
+    "color": "#51463a",
+    "color2": "#3a3027",
+    "color3": "#241d17",
+    "fabric": "suede"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#3f3930"
+   },
+   "back": {
+    "item": "cape_fur",
+    "color": "#3b332a",
+    "color2": "#33291f",
+    "color3": "#5b4b38"
+   }
+  }
+ },
+ "beast_wanderer": {
+  "label": "Wanderer without shoes",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "beastfolk",
+   "wanderer",
+   "druid"
+  ],
+  "wear": {
+   "top": {
+    "item": "tunic_sash",
+    "color": "#575143",
+    "color2": "#4f493c",
+    "color3": "#463f34",
+    "fabric": "linen"
+   },
+   "bottom": {
+    "item": "trousers_harem",
+    "color": "#3e3a33",
+    "color2": "#494238",
+    "color3": "#35312a",
+    "fabric": "canvas"
+   },
+   "belt": "belt_leather",
+   "bracelet": "bracelet_leather"
+  }
+ },
+ "marsh_hunter": {
+  "label": "Hunter of the marshes",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "lizardfolk",
+   "hunter",
+   "tribal"
+  ],
+  "wear": {
+   "top": {
+    "item": "tunic_sash",
+    "color": "#4a4030",
+    "color2": "#4a4030",
+    "color3": "#3a3126",
+    "fabric": "leather_worn"
+   },
+   "bottom": {
+    "item": "trousers_harem",
+    "color": "#3b3428",
+    "color2": "#3b3428",
+    "color3": "#3b3428",
+    "fabric": "canvas"
+   },
+   "bracelet": "bracelet_leather"
+  }
+ },
+ "grave_clothes": {
+  "label": "Clothes from the grave",
+  "for": "any",
+  "tags": [
+   "horror",
+   "undead",
+   "zombie",
+   "halloween"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#8a826f",
+    "color2": "#6a6354"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#3b3a37"
+   }
+  }
+ },
+ "dark_noble": {
+  "label": "Dark noble",
+  "for": "male",
+  "tags": [
+   "fantasy",
+   "gothic",
+   "vampire",
+   "demon",
+   "noble"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#17171a",
+    "color2": "#3b1216",
+    "tuck": true
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#1c1a22",
+    "color2": "#5a1f26"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#17151a",
+    "color2": "#5a1218",
+    "color3": "#a9a39a"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#1b1b1f"
+   },
+   "belt": "belt_leather_black",
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#15110f"
+   }
+  }
+ },
+ "dark_lady": {
+  "label": "Dark lady",
+  "for": "female",
+  "tags": [
+   "fantasy",
+   "gothic",
+   "vampire",
+   "demon",
+   "noble"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_medieval",
+    "color": "#31090d",
+    "color2": "#141214"
+   },
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#131110"
+   },
+   "necklace": {
+    "item": "necklace_pendant",
+    "color": "#3b3532"
+   }
+  }
+ },
+ "hill_folk": {
+  "label": "Traveller from the hills",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "dwarf",
+   "halfling",
+   "traveller",
+   "medieval"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#8c7c60",
+    "color2": "#5a4128",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#4a3524"
+   },
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#463a2c"
+   },
+   "belt": "belt_leather",
+   "shoes": "boots_viking",
+   "back": {
+    "item": "cape_travel",
+    "color": "#46402f"
+   }
+  }
+ },
+ "giant_furs": {
+  "label": "Leather and furs of the north",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "giant",
+   "barbarian",
+   "primitive"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_top",
+    "color": "#4a3d2e",
+    "fabric": "linen"
+   },
+   "mid": {
+    "item": "vest_leather",
+    "color": "#46321f"
+   },
+   "belt": "belt_leather",
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#3b3329"
+   },
+   "shoes": {
+    "item": "boots_viking",
+    "color": "#3d2d20"
+   },
+   "back": {
+    "item": "cape_fur",
+    "color": "#3b332a",
+    "color2": "#33291f",
+    "color3": "#5b4b38"
+   },
+   "bracelet": "bracelet_leather"
+  }
+ },
+ "garden_folk": {
+  "label": "Old gardener",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "gnome",
+   "gardener",
+   "farmer",
+   "medieval"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#7d7460",
+    "color2": "#4c3c2a",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#6b7a3f"
+   },
+   "belt": "belt_leather",
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#4a3f31"
+   },
+   "shoes": {
+    "item": "boots_medieval",
+    "color": "#3f2f22"
+   }
+  }
+ },
+ "burrow_folk": {
+  "label": "Farmer without shoes",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "halfling",
+   "farmer",
+   "medieval"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#a39678",
+    "color2": "#6a5134",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#8a5a24"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#544a37"
+   },
+   "belt": "belt_leather"
+  }
+ },
+ "wood_ranger": {
+  "label": "Ranger of the woods",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "elf",
+   "archer",
+   "forest",
+   "medieval"
+  ],
+  "wear": {
+   "top": {
+    "item": "compression_shirt",
+    "color": "#6d6a52",
+    "color2": "#6d6a52",
+    "color3": "#6d6a52",
+    "fabric": "linen"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#3a3226",
+    "fabric": "suede"
+   },
+   "armor": {
+    "item": "armor_leather",
+    "color": "#574229",
+    "color2": "#2c2015",
+    "color3": "#8a8069"
+   },
+   "back": {
+    "item": "cape_travel",
+    "color": "#39402f"
+   },
+   "shoes": "boots_medieval"
+  }
+ },
+ "street_metal": {
+  "label": "Street mercenary",
+  "for": "any",
+  "tags": [
+   "sci-fi",
+   "cyberpunk",
+   "future",
+   "cyborg"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#26282b"
+   },
+   "outer": {
+    "item": "leather_jacket",
+    "color": "#221f1e"
+   },
+   "bottom": {
+    "item": "jeans_grimy",
+    "color": "#2b2e33"
+   },
+   "shoes": "boots_tactical_scifi",
+   "gloves": "gloves_fingerless"
+  }
+ },
+ "street_metal_bare": {
+  "label": "Street mercenary without a jacket",
+  "for": "any",
+  "tags": [
+   "sci-fi",
+   "cyberpunk",
+   "future",
+   "cyborg"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_tight",
+    "color": "#33352f"
+   },
+   "bottom": {
+    "item": "jeans_grimy",
+    "color": "#2b2e33"
+   },
+   "shoes": "boots_tactical_scifi"
+  }
+ },
+ "service_suit": {
+  "label": "Service suit",
+  "for": "any",
+  "tags": [
+   "sci-fi",
+   "android",
+   "future",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#c9cbcc"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#3a3e44"
+   },
+   "shoes": "boots_scifi"
+  }
+ },
+ "elf_gown": {
+  "label": "Gown of the elves",
+  "for": "female",
+  "tags": [
+   "fantasy",
+   "elf",
+   "court",
+   "elegant"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_medieval",
+    "color": "#7f8f86",
+    "color2": "#c9c2ae"
+   },
+   "shoes": {
+    "item": "shoes_flats",
+    "color": "#8a8069"
+   },
+   "earrings": "earrings_drop"
+  }
+ },
+ "elf_lord": {
+  "label": "Lord of the elves",
+  "for": "male",
+  "tags": [
+   "fantasy",
+   "elf",
+   "court",
+   "noble"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#cfc8b4",
+    "color2": "#8f8a74"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#4a4638",
+    "fabric": "suede"
+   },
+   "belt": "belt_leather",
+   "back": {
+    "item": "cape_travel",
+    "color": "#5a675f"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#4a3b2c"
+   }
+  }
+ },
+ "tide_walker": {
+  "label": "Scale mail and wet leather of the sea people",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "water",
+   "merfolk"
+  ],
+  "wear": {
+   "top": {
+    "item": "tunic_sash",
+    "color": "#4f5a55",
+    "color2": "#3d4742",
+    "color3": "#36403b",
+    "fabric": "scale_mail"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#2b2f2c",
+    "fabric": "leather_worn"
+   },
+   "bracelet": {
+    "item": "bracelet_leather",
+    "color": "#3b2f24"
+   }
+  }
+ },
+ "voyager": {
+  "label": "Dark suit of a voyager",
+  "for": "any",
+  "tags": [
+   "scifi",
+   "alien",
+   "space"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "scifi_suit_stealth",
+    "color": "#34373a",
+    "color2": "#1f2123",
+    "color3": "#6a6455"
+   },
+   "shoes": "boots_scifi"
+  }
+ },
+ "voyager_pale": {
+  "label": "Pale suit of a voyager",
+  "for": "any",
+  "tags": [
+   "scifi",
+   "alien",
+   "space"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "scifi_suit_stealth",
+    "color": "#7d7a6f",
+    "color2": "#4a4a46",
+    "color3": "#3d3a33"
+   },
+   "shoes": "boots_scifi"
+  }
+ },
+ "winged_linen": {
+  "label": "Undyed linen gown",
+  "for": "female",
+  "tags": [
+   "fantasy",
+   "angel"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_fluted",
+    "color": "#a89f8c",
+    "fabric": "linen"
+   },
+   "shoes": "sandals_strappy"
+  }
+ },
+ "winged_wool": {
+  "label": "Undyed wool habit",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "angel"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_hooded",
+    "color": "#8d8472",
+    "color2": "#5b4c38"
+   },
+   "shoes": "sandals"
+  }
+ },
+ "leaf_folk": {
+  "label": "Forest folk in moss and bark",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "fairy",
+   "forest"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#5d5c46",
+    "color2": "#41392a"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#453c2c",
+    "fabric": "suede"
+   }
+  }
+ },
+ "stone_wrap": {
+  "label": "Kilt of old hide, nothing else",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "golem",
+   "gargoyle",
+   "monster"
+  ],
+  "wear": {
+   "bottom": {
+    "item": "wrap_hide",
+    "color": "#463d33",
+    "color2": "#3d352c",
+    "color3": "#3f372e",
+    "fabric": "leather_worn",
+    "pattern": "solid"
+   }
+  }
+ },
+ "tomb_linen": {
+  "label": "Linen kilt from a tomb",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "mummy",
+   "egyptian",
+   "tomb"
+  ],
+  "wear": {
+   "bottom": {
+    "item": "wrap_hide",
+    "color": "#8f8165",
+    "color2": "#83755a",
+    "color3": "#877a5e",
+    "fabric": "linen",
+    "pattern": "solid"
+   }
+  }
+ },
+ "wastes_bare": {
+  "label": "Rags of the wasteland, face free",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "mutant",
+   "wasteland",
+   "post apocalyptic"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_wrinkled",
+    "color": "#4d483d"
+   },
+   "bottom": "jeans_grimy",
+   "gloves": "gloves_fingerless",
+   "belt": "belt_studded",
+   "bracelet": {
+    "item": "arm_bandage",
+    "color": "#7d7058"
+   },
+   "shoes": "boots_biker"
+  }
+ },
+ "lamp_djinn": {
+  "label": "Vest and wide trousers of a djinn",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "djinn",
+   "genie",
+   "oriental"
+  ],
+  "wear": {
+   "mid": {
+    "item": "vest_leather",
+    "color": "#5a2430"
+   },
+   "bottom": {
+    "item": "trousers_harem",
+    "color": "#8a6a34",
+    "color2": "#6d5327",
+    "color3": "#5a2430",
+    "fabric": "satin"
+   },
+   "necklace": "necklace_gold",
+   "belt": {
+    "item": "belt_leather",
+    "color": "#5a2430"
+   }
+  }
+ },
+ "sari_red": {
+  "label": "Red silk sari with a gold border",
+  "for": "female",
+  "tags": [
+   "indian",
+   "south asian",
+   "hindu",
+   "traditional",
+   "festive",
+   "wedding",
+   "sari"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "sari",
+    "color": "#a3142a",
+    "color2": "#d3a63a",
+    "color3": "#d3a63a"
+   },
+   "bracelet": "bracelet_bangles",
+   "earrings": "earrings_drop",
+   "shoes": "sandals_strappy"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "sari_teal": {
+  "label": "Teal sari, everyday",
+  "for": "female",
+  "tags": [
+   "indian",
+   "south asian",
+   "traditional",
+   "everyday life",
+   "sari"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "sari",
+    "color": "#0f6d6a",
+    "color2": "#c98a3a",
+    "color3": "#8c2f4a"
+   },
+   "bracelet": "bracelet_bangles",
+   "earrings": "earrings_studs",
+   "shoes": "sandals"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "lehenga_bride": {
+  "label": "Lehenga choli of a bride",
+  "for": "female",
+  "tags": [
+   "indian",
+   "south asian",
+   "wedding",
+   "bride",
+   "festive",
+   "lehenga"
+  ],
+  "wear": {
+   "top": {
+    "item": "choli",
+    "color": "#8c1230"
+   },
+   "bottom": {
+    "item": "skirt_lehenga",
+    "color": "#8c1230"
+   },
+   "bracelet": "bracelet_bangles",
+   "earrings": "earrings_drop",
+   "shoes": "sandals_strappy"
+  },
+  "ages": [
+   18,
+   50
+  ]
+ },
+ "abaya_her": {
+  "label": "Black abaya with hijab",
+  "for": "female",
+  "tags": [
+   "arab",
+   "muslim",
+   "gulf",
+   "modest",
+   "hijab",
+   "abaya"
+  ],
+  "wear": {
+   "one_piece": "abaya",
+   "head": {
+    "item": "hijab",
+    "color": "#17181b"
+   },
+   "shoes": "shoes_flats"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "abaya_sand": {
+  "label": "Sand-coloured abaya",
+  "for": "female",
+  "tags": [
+   "arab",
+   "muslim",
+   "modest",
+   "hijab",
+   "modern",
+   "abaya"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "abaya",
+    "color": "#b89f7d",
+    "color2": "#8d744f"
+   },
+   "head": {
+    "item": "hijab",
+    "color": "#e6dccb"
+   },
+   "shoes": "flats_suede"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "kaftan_her": {
+  "label": "Kaftan with gold braid",
+  "for": "female",
+  "tags": [
+   "moroccan",
+   "north african",
+   "arab",
+   "festive",
+   "kaftan"
+  ],
+  "wear": {
+   "one_piece": "kaftan",
+   "earrings": "earrings_hoops",
+   "bracelet": "bracelet_bangles",
+   "shoes": {
+    "item": "sandals_strappy",
+    "color": "#b98f4a"
+   }
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "thobe_him": {
+  "label": "White thobe",
+  "for": "male",
+  "tags": [
+   "arab",
+   "muslim",
+   "gulf",
+   "saudi",
+   "modest",
+   "thobe"
+  ],
+  "wear": {
+   "one_piece": "thobe",
+   "head": {
+    "item": "keffiyeh"
+   },
+   "shoes": "sandals"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "boubou_him": {
+  "label": "Boubou with embroidery",
+  "for": "male",
+  "tags": [
+   "african",
+   "west african",
+   "nigerian",
+   "senegalese",
+   "festive",
+   "traditional",
+   "boubou"
+  ],
+  "wear": {
+   "one_piece": "boubou",
+   "shoes": "sandals"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "hanfu_her": {
+  "label": "Hanfu with wide sleeves",
+  "for": "female",
+  "tags": [
+   "chinese",
+   "traditional",
+   "history",
+   "wuxia",
+   "hanfu"
+  ],
+  "wear": {
+   "one_piece": "hanfu",
+   "earrings": "earrings_drop",
+   "shoes": "flats_flower"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "hanfu_red": {
+  "label": "Red hanfu",
+  "for": "female",
+  "tags": [
+   "chinese",
+   "traditional",
+   "history",
+   "wuxia",
+   "wedding",
+   "hanfu"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "hanfu",
+    "color": "#8c1424",
+    "color2": "#d9b45a",
+    "color3": "#a3182b"
+   },
+   "earrings": "earrings_drop",
+   "shoes": "flats_flower"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "hakama_haori_him": {
+  "label": "Hakama and haori",
+  "for": "male",
+  "tags": [
+   "japanese",
+   "traditional",
+   "history",
+   "formal",
+   "hakama"
+  ],
+  "wear": {
+   "top": {
+    "item": "gi_jacket",
+    "color": "#e9e6dd"
+   },
+   "bottom": {
+    "item": "hakama",
+    "color": "#2a2c33"
+   },
+   "outer": {
+    "item": "haori",
+    "color": "#1f2430"
+   },
+   "shoes": "sandals"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "kendo_student": {
+  "label": "Hakama of a fencer",
+  "for": "any",
+  "tags": [
+   "japanese",
+   "martial",
+   "dojo",
+   "sport",
+   "hakama"
+  ],
+  "wear": {
+   "top": {
+    "item": "gi_jacket",
+    "color": "#232a45"
+   },
+   "bottom": {
+    "item": "hakama",
+    "color": "#232a45"
+   },
+   "shoes": "sandals"
+  },
+  "ages": [
+   18,
+   70
+  ]
+ },
+ "poncho_rider": {
+  "label": "Rider in a poncho",
+  "for": "male",
+  "tags": [
+   "western",
+   "outlaw",
+   "desert",
+   "traveller",
+   "wanderer"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_denim_blue",
+    "color": "#5b6470"
+   },
+   "outer": "poncho",
+   "bottom": "jeans_grimy",
+   "belt": "belt_gun",
+   "head": "hat_cowboy_black",
+   "shoes": "boots_cowboy",
+   "socks": "socks_crew"
+  },
+  "ages": [
+   20,
+   70
+  ]
+ },
+ "serape_traveller": {
+  "label": "Traveller in a serape",
+  "for": "any",
+  "tags": [
+   "western",
+   "mexican",
+   "desert",
+   "traveller",
+   "country"
+  ],
+  "wear": {
+   "top": "shirt_henley_grey",
+   "outer": "serape",
+   "bottom": "trousers_wool",
+   "head": "hat_straw_wide",
+   "shoes": "boots_medieval"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "gambeson_guard": {
+  "label": "Quilted gambeson of a town guard",
+  "for": "any",
+  "tags": [
+   "medieval",
+   "history",
+   "guard",
+   "warrior",
+   "soldier"
+  ],
+  "wear": {
+   "top": "shirt_boho",
+   "outer": "gambeson",
+   "bottom": "trousers_viking",
+   "belt": "belt_sword",
+   "gloves": "gloves_leather",
+   "head": "helmet_nasal",
+   "shoes": "boots_medieval"
+  },
+  "ages": [
+   18,
+   60
+  ]
+ },
+ "gambeson_archer": {
+  "label": "Archer in a green gambeson",
+  "for": "any",
+  "tags": [
+   "medieval",
+   "fantasy",
+   "archer",
+   "hunter"
+  ],
+  "wear": {
+   "outer": {
+    "item": "gambeson",
+    "color": "#4a5a3c"
+   },
+   "top": "shirt_boho",
+   "bottom": "trousers_viking",
+   "back": "quiver",
+   "shoes": "boots_medieval"
+  },
+  "ages": [
+   18,
+   60
+  ]
+ },
+ "victorian_dress_her": {
+  "label": "Victorian dress with a high collar",
+  "for": "female",
+  "tags": [
+   "victorian",
+   "history",
+   "gothic",
+   "steampunk",
+   "formal"
+  ],
+  "wear": {
+   "one_piece": "dress_victorian",
+   "earrings": "earrings_pearl",
+   "shoes": "boots_ankle"
+  },
+  "ages": [
+   20,
+   75
+  ]
+ },
+ "governess": {
+  "label": "Black dress of a governess",
+  "for": "female",
+  "tags": [
+   "victorian",
+   "history",
+   "servant",
+   "mourning",
+   "horror"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_victorian",
+    "color": "#1b1b20",
+    "color2": "#101013"
+   },
+   "shoes": "boots_ankle"
+  },
+  "ages": [
+   22,
+   75
+  ]
+ },
+ "salwar_kameez_her": {
+  "label": "Salwar kameez",
+  "for": "female",
+  "tags": [
+   "pakistani",
+   "indian",
+   "south asian",
+   "punjabi",
+   "traditional",
+   "modest"
+  ],
+  "wear": {
+   "top": {
+    "item": "kurta",
+    "color": "#7a2f5f"
+   },
+   "bottom": {
+    "item": "salwar",
+    "color": "#ece6d8"
+   },
+   "earrings": "earrings_drop",
+   "shoes": "flats_gem"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "salwar_kameez_him": {
+  "label": "Shalwar kameez with a waistcoat",
+  "for": "male",
+  "tags": [
+   "pakistani",
+   "afghan",
+   "south asian",
+   "traditional",
+   "modest"
+  ],
+  "wear": {
+   "top": {
+    "item": "kurta",
+    "color": "#d9d2c0"
+   },
+   "bottom": {
+    "item": "salwar",
+    "color": "#d9d2c0"
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#3a342c"
+   },
+   "shoes": "sandals"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "sherwani_groom": {
+  "label": "Sherwani of a groom",
+  "for": "male",
+  "tags": [
+   "indian",
+   "south asian",
+   "wedding",
+   "groom",
+   "festive",
+   "royal",
+   "sherwani"
+  ],
+  "wear": {
+   "outer": "sherwani",
+   "bottom": {
+    "item": "salwar",
+    "color": "#efe6cf"
+   },
+   "head": {
+    "item": "hat_turban",
+    "color": "#9c1c34"
+   },
+   "shoes": {
+    "item": "shoes_loafer",
+    "color": "#6b4a22"
+   }
+  },
+  "ages": [
+   18,
+   65
+  ]
+ },
+ "sherwani_black": {
+  "label": "Black sherwani",
+  "for": "male",
+  "tags": [
+   "indian",
+   "pakistani",
+   "formal",
+   "evening",
+   "sherwani"
+  ],
+  "wear": {
+   "outer": {
+    "item": "sherwani",
+    "color": "#17181c",
+    "color2": "#b08d3e"
+   },
+   "bottom": {
+    "item": "salwar",
+    "color": "#e9e2d0"
+   },
+   "shoes": "shoes_loafer"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "hanbok_her": {
+  "label": "Hanbok",
+  "for": "female",
+  "tags": [
+   "korean",
+   "traditional",
+   "festival",
+   "history",
+   "hanbok"
+  ],
+  "wear": {
+   "one_piece": "hanbok",
+   "shoes": "flats_buckle"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "hanbok_blue": {
+  "label": "Hanbok in blue and white",
+  "for": "female",
+  "tags": [
+   "korean",
+   "traditional",
+   "history",
+   "hanbok"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "hanbok",
+    "color": "#2f4f86",
+    "color2": "#eef0ec",
+    "color3": "#1f2f55"
+   },
+   "shoes": "flats_buckle"
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "ao_dai_her": {
+  "label": "Ao dai",
+  "for": "female",
+  "tags": [
+   "vietnamese",
+   "traditional",
+   "elegant",
+   "ao dai"
+  ],
+  "wear": {
+   "top": "ao_dai",
+   "bottom": {
+    "item": "trousers_palazzo",
+    "color": "#f4f1ea"
+   },
+   "earrings": "earrings_studs",
+   "shoes": "heels_kitten"
+  },
+  "ages": [
+   18,
+   60
+  ]
+ },
+ "ao_dai_white": {
+  "label": "White ao dai with a straw hat",
+  "for": "female",
+  "tags": [
+   "vietnamese",
+   "traditional",
+   "student",
+   "ao dai"
+  ],
+  "wear": {
+   "top": {
+    "item": "ao_dai",
+    "color": "#f2efe8"
+   },
+   "bottom": {
+    "item": "trousers_palazzo",
+    "color": "#f2efe8"
+   },
+   "head": "hat_straw_wide",
+   "shoes": "flats_buckle"
+  },
+  "ages": [
+   18,
+   40
+  ]
+ },
+ "dirndl_her": {
+  "label": "Dirndl",
+  "for": "female",
+  "tags": [
+   "bavarian",
+   "alpine",
+   "festival",
+   "tavern",
+   "traditional",
+   "dirndl"
+  ],
+  "wear": {
+   "one_piece": "dirndl",
+   "socks": {
+    "item": "socks_knee",
+    "color": "#f1ede4"
+   },
+   "shoes": "shoes_maryjane"
+  },
+  "ages": [
+   18,
+   65
+  ]
+ }
+}

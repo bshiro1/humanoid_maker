@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "cyborg_rhea",
+ "name": "Rhea Castell",
+ "label": "Cyborg mechanic",
+ "tags": [
+  "scifi",
+  "science-fiction",
+  "cyborg",
+  "cyberpunk"
+ ],
+ "about": "Repairs everything, herself first.",
+ "seed": 5,
+ "facts": {
+  "fallback_look": "star_pilot",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "cyborg",
+  "outfit.look": "street_metal_bare"
+ }
+}

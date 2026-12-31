@@ -1,0 +1,53 @@
+{
+ "metres": 0.77871,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "helmet_firefighter",
+ "label": "Firefighter helmet",
+ "slot": "head",
+ "tags": [
+  "firefighter",
+  "fireman",
+  "fire",
+  "helmet",
+  "rescue",
+  "emergency",
+  "job"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#a81d18",
+  "#e9e4d6",
+  "#d3e02b"
+ ],
+ "regions": [
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 1
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 1
+  },
+  {
+   "name": "brushed_gold",
+   "fabric": "brushed_gold",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

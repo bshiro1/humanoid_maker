@@ -1,0 +1,35 @@
+{
+ "id": "cap_newsboy",
+ "label": "Newsboy cap",
+ "slot": "head",
+ "tags": [
+  "1920s",
+  "worker"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.50441,
+ "maps": {
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#77706a"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "herringbone",
+   "color": "#77706a",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "Unknown",
+ "title": "newsboy_cap",
+ "url": "http://www.makehumancommunity.org/clothes/jujube_newsboy_cap.html",
+ "source": "mh-clothes-hats-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "top_vintage_red",
+ "label": "Vintage red top",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "retro",
+  "1950s"
+ ],
+ "ref": "template",
+ "metres": 0.98595,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#d10206"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "VintageTop",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_retro_top.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

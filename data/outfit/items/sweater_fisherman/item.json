@@ -1,0 +1,32 @@
+{
+ "id": "sweater_fisherman",
+ "label": "Fisherman's sweater",
+ "slot": "mid",
+ "tags": [
+  "sailor",
+  "winter",
+  "worker"
+ ],
+ "ref": "template",
+ "metres": 1.18801,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#8f2f2f"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "chunky_knit"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Sweater_Fisherman",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_fisherman_sweater.html",
+ "source": "mh-clothes-shirts-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

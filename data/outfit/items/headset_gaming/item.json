@@ -1,0 +1,68 @@
+{
+ "metres": 1.76605,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "headset_gaming",
+ "label": "Gaming headset with microphone",
+ "slot": "head",
+ "tags": [
+  "gamer",
+  "pilot",
+  "office",
+  "modern"
+ ],
+ "hair": "",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0005,
+ "push": false,
+ "see_through": true,
+ "colors": [
+  "#1b1d21",
+  "#c43b34",
+  "#a9adb2"
+ ],
+ "regions": [
+  {
+   "name": "padded_leather",
+   "fabric": "padded_leather",
+   "dye": 1
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 1
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 2
+  },
+  {
+   "name": "athletic_mesh",
+   "fabric": "athletic_mesh",
+   "dye": 1
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "neoprene",
+   "fabric": "neoprene",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

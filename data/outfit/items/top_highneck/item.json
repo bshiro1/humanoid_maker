@@ -1,0 +1,35 @@
+{
+ "id": "top_highneck",
+ "label": "High-neck striped crop top",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "summer",
+  "modern"
+ ],
+ "ref": "template",
+ "metres": 0.93623,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#d0d1d2",
+  "#223239",
+  "#73818e"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "HighNeckCropTop",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_high_neck_crop_top.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

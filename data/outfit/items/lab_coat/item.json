@@ -1,0 +1,60 @@
+{
+ "id": "lab_coat",
+ "label": "Lab coat",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#eef0f0"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "plastic",
+   "color": "#e6e4dc"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#d4d6d6"
+  }
+ ],
+ "gap": 0.0035,
+ "tags": [
+  "lab coat",
+  "white coat",
+  "scientist",
+  "doctor",
+  "laboratory",
+  "chemist",
+  "medical",
+  "pharmacist",
+  "researcher",
+  "professor",
+  "buttoned"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.65305,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Lab coat",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 81480,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

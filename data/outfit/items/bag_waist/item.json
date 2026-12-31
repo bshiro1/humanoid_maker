@@ -1,0 +1,78 @@
+{
+ "metres": 0.49963,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "bag_waist",
+ "label": "Waist bag",
+ "slot": "belt",
+ "tags": [
+  "fanny",
+  "pack",
+  "waist-bag",
+  "bum",
+  "bag",
+  "belt",
+  "hip",
+  "pouch",
+  "tourist",
+  "nineties",
+  "retro",
+  "hiking",
+  "runner",
+  "festival"
+ ],
+ "stiff": [
+  "pouch_cordura",
+  "pouch_nylon",
+  "pouch_black_metal",
+  "clip_plastic"
+ ],
+ "moves": "cloth",
+ "gap": 0.003,
+ "thickness": 0.003,
+ "see_through": true,
+ "layer": 52,
+ "colors": [
+  "#2a5e88",
+  "#1a1b1e",
+  "#e0632b"
+ ],
+ "regions": [
+  {
+   "name": "webbing",
+   "fabric": "webbing",
+   "dye": 2
+  },
+  {
+   "name": "pouch_cordura",
+   "fabric": "cordura",
+   "dye": 1
+  },
+  {
+   "name": "pouch_nylon",
+   "fabric": "nylon",
+   "dye": 2
+  },
+  {
+   "name": "pouch_black_metal",
+   "fabric": "black_metal",
+   "dye": 0
+  },
+  {
+   "name": "clip_plastic",
+   "fabric": "plastic",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

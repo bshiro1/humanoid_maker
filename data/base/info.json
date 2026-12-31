@@ -1,0 +1,23 @@
+{
+ "source": "GNM v4.0 body, head and OpenXR head weights, Google, Apache License 2.0",
+ "vertices": 37105,
+ "quads": 37000,
+ "faces_per_part": {
+  "head": 11047,
+  "body": 20325,
+  "mouth": 376,
+  "teeth": 1640,
+  "gums": 1188,
+  "tongue": 912,
+  "eye_l": 372,
+  "eye_r": 372,
+  "cornea_l": 384,
+  "cornea_r": 384
+ },
+ "deform_joints": 88,
+ "expressions": 60,
+ "max_influences": 5,
+ "level1_quads": 148000,
+ "level2_quads": 592000,
+ "stature_m": 1.7083497047424316
+}

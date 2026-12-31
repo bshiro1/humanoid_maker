@@ -1,0 +1,8252 @@
+{
+ "swat": {
+  "label": "Special police unit",
+  "for": "any",
+  "tags": [
+   "job",
+   "police",
+   "tactical"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#1a1c20"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#1d2025"
+   },
+   "armor": "armor_vest_black",
+   "head": "helmet_combat_black",
+   "gloves": "gloves_tactical",
+   "belt": "belt_duty",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#151517"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1b1b1e"
+   }
+  }
+ },
+ "swat_masked": {
+  "label": "Special police unit with mask",
+  "for": "any",
+  "tags": [
+   "police",
+   "tactical"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#1a1c20"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#1d2025"
+   },
+   "armor": "armor_vest_black",
+   "head": "helmet_combat_black",
+   "mask": "balaclava",
+   "gloves": "gloves_tactical",
+   "belt": "belt_duty",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#151517"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1b1b1e"
+   }
+  }
+ },
+ "police_patrol": {
+  "label": "Police officer on patrol",
+  "for": "any",
+  "tags": [
+   "job",
+   "police",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#2a3b5c",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#1b2335"
+   },
+   "armor": "armor_vest_black",
+   "belt": "belt_duty",
+   "head": {
+    "item": "cap_uniform",
+    "color": "#1b2335"
+   },
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#151517"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#17191f"
+   }
+  }
+ },
+ "prison_guard": {
+  "label": "Prison guard",
+  "for": "any",
+  "tags": [
+   "job",
+   "guard",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#8d979f",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#23262b"
+   },
+   "belt": "belt_duty",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#151517"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1b1b1e"
+   }
+  }
+ },
+ "prison_inmate": {
+  "label": "Prison inmate in orange",
+  "for": "any",
+  "tags": [
+   "crime",
+   "prison"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "jumpsuit",
+    "color": "#c9591c"
+   },
+   "shoes": {
+    "item": "sneakers_slipon",
+    "color": "#e4e1d8"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#e9e7e0"
+   }
+  }
+ },
+ "firefighter": {
+  "label": "Firefighter",
+  "for": "any",
+  "tags": [
+   "job",
+   "rescue",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#23262c"
+   },
+   "outer": {
+    "item": "jacket_paramedic",
+    "color": "#a07a3c"
+   },
+   "bottom": {
+    "item": "trousers_paramedic",
+    "color": "#a07a3c"
+   },
+   "head": "helmet_firefighter",
+   "gloves": {
+    "item": "gloves_work",
+    "color": "#3a3935",
+    "color2": "#a58a3c"
+   },
+   "shoes": {
+    "item": "boots_rain",
+    "color": "#1c1c1c"
+   },
+   "socks": "socks_wool"
+  }
+ },
+ "bodyguard": {
+  "label": "Bodyguard",
+  "for": "male",
+  "tags": [
+   "job",
+   "security",
+   "formal"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "suit_slim",
+    "color": "#17181c"
+   },
+   "eyewear": "sunglasses_square",
+   "shoes": "shoes_oxford",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#151517"
+   }
+  }
+ },
+ "army_officer": {
+  "label": "Army officer in service dress",
+  "for": "any",
+  "tags": [
+   "military",
+   "officer",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#b3a688",
+    "tuck": true
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#4b4f3a"
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#4b4f3a"
+   },
+   "head": {
+    "item": "cap_uniform",
+    "color": "#4b4f3a"
+   },
+   "shoes": {
+    "item": "shoes_oxford",
+    "color": "#2a1c13"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#3a3626"
+   }
+  }
+ },
+ "naval_officer": {
+  "label": "Naval officer",
+  "for": "any",
+  "tags": [
+   "military",
+   "navy",
+   "sea",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f1f1ee",
+    "tuck": true
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#161d30"
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#161d30"
+   },
+   "head": {
+    "item": "cap_uniform",
+    "color": "#eceae4"
+   },
+   "shoes": {
+    "item": "shoes_oxford",
+    "color": "#141416"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#15171f"
+   }
+  }
+ },
+ "special_forces": {
+  "label": "Special forces",
+  "for": "any",
+  "tags": [
+   "military",
+   "soldier",
+   "tactical"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#7d7257"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#75694e"
+   },
+   "armor": "armor_vest",
+   "belt": "belt_duty",
+   "head": {
+    "item": "cap_baseball_washed",
+    "color": "#6e664c"
+   },
+   "eyewear": "sunglasses_sport",
+   "gloves": "gloves_tactical",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#75603f"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#6c634a"
+   }
+  }
+ },
+ "desert_soldier": {
+  "label": "Soldier in desert camouflage",
+  "for": "any",
+  "tags": [
+   "military",
+   "soldier",
+   "desert"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#a8946d",
+    "pattern": "camo_desert"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#a8946d",
+    "pattern": "camo_desert"
+   },
+   "armor": "armor_vest",
+   "head": {
+    "item": "helmet_combat",
+    "color": "#9c8a66"
+   },
+   "gloves": "gloves_tactical",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#8a7049"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#8a7a58"
+   }
+  }
+ },
+ "winter_soldier": {
+  "label": "Soldier in the snow",
+  "for": "any",
+  "tags": [
+   "military",
+   "soldier",
+   "winter",
+   "snow"
+  ],
+  "wear": {
+   "mid": {
+    "item": "sweater_turtle",
+    "color": "#5a5d58"
+   },
+   "outer": {
+    "item": "parka",
+    "color": "#d9dad6"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#cfd1cd"
+   },
+   "head": {
+    "item": "hat_ushanka",
+    "color": "#7d8078",
+    "color2": "#8b8478"
+   },
+   "gloves": "gloves_tactical",
+   "shoes": "boots_winter",
+   "socks": "socks_wool"
+  }
+ },
+ "ww2_infantry": {
+  "label": "Infantry soldier of the 1940s",
+  "for": "any",
+  "tags": [
+   "military",
+   "soldier",
+   "world_war",
+   "history",
+   "forties"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#7a7352",
+    "tuck": true
+   },
+   "outer": {
+    "item": "field_jacket",
+    "color": "#6a6446"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#5d5941"
+   },
+   "belt": {
+    "item": "belt_canvas",
+    "color": "#716a4c",
+    "layer": 55
+   },
+   "head": "helmet_army_net",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#4d3524"
+   },
+   "socks": {
+    "item": "socks_wool",
+    "color": "#6a6446"
+   }
+  }
+ },
+ "ww1_infantry": {
+  "label": "Infantry soldier of the First World War",
+  "for": "any",
+  "tags": [
+   "job",
+   "history",
+   "army",
+   "soldier",
+   "ww1",
+   "world war one",
+   "first world war",
+   "great war",
+   "trench",
+   "tommy",
+   "doughboy"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#8a8062",
+    "tuck": true
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#6d6343",
+    "color2": "#8d7a45"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#685f41",
+    "color2": "#685f41"
+   },
+   "socks": {
+    "item": "socks_knee",
+    "color": "#776d4e"
+   },
+   "belt": {
+    "item": "belt_leather",
+    "color": "#4a3018",
+    "layer": 55
+   },
+   "back": {
+    "item": "bag_canvas",
+    "color": "#7b7150"
+   },
+   "head": "helmet_brodie",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#3a2616"
+   }
+  },
+  "ages": [
+   18,
+   45
+  ]
+ },
+ "ww2_field_grey": {
+  "label": "Infantry in field grey, 1940s",
+  "for": "male",
+  "tags": [
+   "history",
+   "army",
+   "soldier",
+   "ww2",
+   "world war two",
+   "second world war",
+   "infantry"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#7f8176",
+    "tuck": true
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#5a5f52",
+    "color2": "#8e9088"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#55594e"
+   },
+   "belt": {
+    "item": "belt_leather_black",
+    "layer": 55
+   },
+   "head": {
+    "item": "helmet_steel",
+    "color": "#454a42"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#17171a"
+   },
+   "socks": {
+    "item": "socks_wool",
+    "color": "#6a6a62"
+   }
+  },
+  "ages": [
+   18,
+   45
+  ]
+ },
+ "ww2_eastern": {
+  "label": "Infantry of the eastern front, 1940s",
+  "for": "any",
+  "tags": [
+   "history",
+   "army",
+   "soldier",
+   "ww2",
+   "world war two",
+   "second world war",
+   "infantry",
+   "soviet",
+   "red army"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#857a55",
+    "tuck": true
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#7c714b",
+    "color2": "#9a8240"
+   },
+   "bottom": {
+    "item": "riding_breeches",
+    "color": "#6d6443"
+   },
+   "belt": {
+    "item": "belt_leather",
+    "color": "#5a3a20",
+    "layer": 55
+   },
+   "head": {
+    "item": "helmet_steel",
+    "color": "#4d5338"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#1c1916"
+   },
+   "socks": {
+    "item": "socks_wool",
+    "color": "#6a6a62"
+   }
+  },
+  "ages": [
+   18,
+   45
+  ]
+ },
+ "army_medic": {
+  "label": "Army medic",
+  "for": "any",
+  "tags": [
+   "military",
+   "medic"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#565a3c",
+    "pattern": "camo_woodland"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#565a3c",
+    "pattern": "camo_woodland"
+   },
+   "armor": "armor_vest",
+   "head": {
+    "item": "cap_patrol",
+    "color": "#5a5a41"
+   },
+   "back": {
+    "item": "backpack",
+    "color": "#50523b"
+   },
+   "gloves": "gloves_medical",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#5c4a34"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#3f4030"
+   },
+   "belt": {
+    "item": "belt_canvas",
+    "color": "#4b4c38"
+   }
+  }
+ },
+ "mercenary": {
+  "label": "Hired gun",
+  "for": "any",
+  "tags": [
+   "military",
+   "mercenary",
+   "action"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#3a3c36"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#575140"
+   },
+   "armor": "armor_vest_black",
+   "belt": "belt_duty",
+   "gloves": "gloves_fingerless",
+   "eyewear": "sunglasses_sport",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#3a2c20"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#35352e"
+   }
+  }
+ },
+ "rebel_fighter": {
+  "label": "Rebel fighter",
+  "for": "any",
+  "tags": [
+   "military",
+   "insurgent",
+   "guerrilla"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#6a6852"
+   },
+   "outer": {
+    "item": "field_jacket",
+    "color": "#57553d"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#4e4a3a"
+   },
+   "mask": {
+    "item": "bandana_mask",
+    "color": "#6b2a22"
+   },
+   "gloves": "gloves_fingerless",
+   "belt": "belt_canvas",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#3b2c20"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#3c3a30"
+   }
+  }
+ },
+ "jet_pilot": {
+  "label": "Fighter pilot",
+  "for": "any",
+  "tags": [
+   "military",
+   "pilot",
+   "jet",
+   "fighter",
+   "air force"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "jumpsuit",
+    "color": "#575a41"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#2d2a22"
+   },
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#17171a"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#2b2c25"
+   },
+   "head": "helmet_pilot"
+  }
+ },
+ "bush_pilot": {
+  "label": "Pilot of a small plane",
+  "for": "any",
+  "tags": [
+   "pilot",
+   "adventure",
+   "vintage"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#b9a88a",
+    "tuck": true
+   },
+   "outer": {
+    "item": "bomber_jacket",
+    "color": "#4a3524",
+    "fabric": "leather_worn"
+   },
+   "bottom": {
+    "item": "chinos",
+    "color": "#6d6049"
+   },
+   "eyewear": "goggles_forehead",
+   "belt": "belt_leather",
+   "shoes": "boots_hiking",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#5a4c3a"
+   }
+  }
+ },
+ "sailor": {
+  "label": "Sailor",
+  "for": "any",
+  "tags": [
+   "sea",
+   "navy"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#ecebe6",
+    "pattern": "breton",
+    "pattern_color": "#232c46"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#22304a"
+   },
+   "head": {
+    "item": "beanie",
+    "color": "#22304a"
+   },
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#1b1b1d"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#2a2c36"
+   }
+  }
+ },
+ "fisherman_oilskin": {
+  "label": "Fisherman in oilskins",
+  "for": "any",
+  "tags": [
+   "sea",
+   "worker",
+   "rain"
+  ],
+  "wear": {
+   "mid": {
+    "item": "sweater_fisherman",
+    "color": "#39424c"
+   },
+   "outer": {
+    "item": "windbreaker",
+    "color": "#c8941f",
+    "color2": "#b98619"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#8a6a22"
+   },
+   "head": {
+    "item": "beanie",
+    "color": "#2f4a55"
+   },
+   "shoes": {
+    "item": "boots_rain",
+    "color": "#24302a"
+   },
+   "socks": "socks_wool"
+  }
+ },
+ "mafia_boss": {
+  "label": "Mafia boss",
+  "for": "male",
+  "tags": [
+   "crime",
+   "formal"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "suit_double_breasted",
+    "color": "#1c1d22"
+   },
+   "head": {
+    "item": "hat_fedora",
+    "color": "#1b1b1f"
+   },
+   "ring": "ring_signet",
+   "watch": "watch_steel",
+   "shoes": {
+    "item": "shoes_oxford",
+    "color": "#141214"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#151517"
+   }
+  }
+ },
+ "gangster_twenties": {
+  "label": "Gangster of the twenties",
+  "for": "male",
+  "tags": [
+   "crime",
+   "twenties",
+   "history"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "suit_double_breasted",
+    "color": "#33343a",
+    "pattern": "pinstripe",
+    "pattern_color": "#8b8c90"
+   },
+   "head": {
+    "item": "hat_fedora",
+    "color": "#33343a"
+   },
+   "shoes": {
+    "item": "shoes_brogue",
+    "color": "#20140e"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1f1d1d"
+   }
+  }
+ },
+ "cartel_boss": {
+  "label": "Boss in a light jacket",
+  "for": "male",
+  "tags": [
+   "crime",
+   "summer"
+  ],
+  "wear": {
+   "top": "shirt_black_casual",
+   "outer": {
+    "item": "blazer_open",
+    "color": "#d8cfbd"
+   },
+   "bottom": {
+    "item": "chinos",
+    "color": "#2a2a2c"
+   },
+   "eyewear": "sunglasses_aviator",
+   "necklace": "necklace_curb",
+   "ring": "ring_signet",
+   "watch": "watch_steel",
+   "shoes": {
+    "item": "shoes_loafer",
+    "color": "#1c1412"
+   }
+  }
+ },
+ "street_gang_him": {
+  "label": "Street gang",
+  "for": "male",
+  "tags": [
+   "crime",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_ribbed",
+    "color": "#e3e0d9"
+   },
+   "mid": {
+    "item": "flannel_shirt",
+    "color": "#3f4f66"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#2a2b2f"
+   },
+   "head": "durag",
+   "necklace": "necklace_curb",
+   "shoes": {
+    "item": "sneakers_high",
+    "color": "#e8e6e0"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#eceae5"
+   }
+  }
+ },
+ "street_gang_her": {
+  "label": "Street gang",
+  "for": "female",
+  "tags": [
+   "crime",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "crop_top",
+    "color": "#1c1c1f"
+   },
+   "outer": {
+    "item": "bomber_jacket",
+    "color": "#5a1d22"
+   },
+   "bottom": {
+    "item": "joggers",
+    "color": "#25262a"
+   },
+   "earrings": "earrings_hoops_large",
+   "necklace": "necklace_gold",
+   "shoes": "sneakers_chunky",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#eceae5"
+   }
+  }
+ },
+ "street_thug": {
+  "label": "Street tough",
+  "for": "male",
+  "tags": [
+   "crime",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#24262a"
+   },
+   "outer": "leather_jacket",
+   "bottom": "jeans_grimy",
+   "belt": "belt_studded",
+   "ring": "rings_silver",
+   "shoes": "boots_biker",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1f1f22"
+   }
+  }
+ },
+ "robber": {
+  "label": "Robber with a mask",
+  "for": "any",
+  "tags": [
+   "crime",
+   "thief",
+   "bank"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#17181b"
+   },
+   "outer": {
+    "item": "windbreaker",
+    "color": "#1d1f23",
+    "color2": "#17191c"
+   },
+   "bottom": {
+    "item": "jeans",
+    "color": "#20232a"
+   },
+   "mask": "balaclava",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#141417"
+   },
+   "back": {
+    "item": "backpack",
+    "color": "#26282c"
+   },
+   "shoes": {
+    "item": "sneakers_running",
+    "color": "#202226"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1a1a1d"
+   }
+  }
+ },
+ "cat_burglar": {
+  "label": "Burglar in black",
+  "for": "any",
+  "tags": [
+   "crime",
+   "thief",
+   "stealth"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#15161a"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#15161a"
+   },
+   "mask": {
+    "item": "mask_domino",
+    "color": "#111113"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#111113"
+   },
+   "belt": "belt_leather_black",
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#131315"
+   }
+  }
+ },
+ "hacker": {
+  "label": "Hacker",
+  "for": "any",
+  "tags": [
+   "tech",
+   "modern"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#3f4a45"
+   },
+   "mid": {
+    "item": "hoodie_zip",
+    "color": "#23252a"
+   },
+   "bottom": {
+    "item": "jeans",
+    "color": "#2c313b"
+   },
+   "eyewear": "glasses_classic",
+   "head": "headphones",
+   "shoes": "sneakers_canvas_worn",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#d8d6cf"
+   }
+  }
+ },
+ "waitress": {
+  "label": "Waitress",
+  "for": "female",
+  "tags": [
+   "job",
+   "restaurant"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f3f1ea",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_business",
+    "color": "#1b1c20"
+   },
+   "outer": "apron_frilled",
+   "shoes": {
+    "item": "shoes_flats",
+    "color": "#1a1a1c"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#2a2526"
+   }
+  }
+ },
+ "bartender": {
+  "label": "Bartender",
+  "for": "any",
+  "tags": [
+   "job",
+   "bar"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#e9e5da",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#1c1b1d"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#1c1d21"
+   },
+   "neckwear": "bow_tie_silk",
+   "shoes": {
+    "item": "shoes_derby",
+    "color": "#17171a"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#17171a"
+   }
+  }
+ },
+ "butcher": {
+  "label": "Butcher",
+  "for": "any",
+  "tags": [
+   "job",
+   "worker",
+   "shop"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#e8e4da",
+    "tuck": true
+   },
+   "outer": {
+    "item": "apron_leather",
+    "color": "#d5cfc0",
+    "fabric": "canvas"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#2b2e36"
+   },
+   "head": {
+    "item": "cap_flat",
+    "color": "#3a3b40"
+   },
+   "shoes": {
+    "item": "boots_rain",
+    "color": "#dcd9d0"
+   },
+   "socks": "socks_wool"
+  }
+ },
+ "baker": {
+  "label": "Baker",
+  "for": "any",
+  "tags": [
+   "job",
+   "worker",
+   "shop"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#efece4"
+   },
+   "outer": {
+    "item": "apron_leather",
+    "color": "#dcd3bf",
+    "fabric": "canvas"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#5b5d62"
+   },
+   "head": {
+    "item": "cap_newsboy",
+    "color": "#e8e3d6"
+   },
+   "shoes": "clogs",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#dedbd3"
+   }
+  }
+ },
+ "shopkeeper": {
+  "label": "Shopkeeper",
+  "for": "any",
+  "tags": [
+   "job",
+   "shop"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#dfe4e6",
+    "pattern": "tattersall",
+    "pattern_color": "#7c8a94",
+    "tuck": true
+   },
+   "outer": {
+    "item": "apron_leather",
+    "color": "#3d5742",
+    "fabric": "canvas"
+   },
+   "bottom": {
+    "item": "chinos",
+    "color": "#7a6a50"
+   },
+   "eyewear": "glasses_halfrim",
+   "shoes": "shoes_loafer",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#5a4b3a"
+   }
+  }
+ },
+ "plumber": {
+  "label": "Plumber",
+  "for": "any",
+  "tags": [
+   "job",
+   "worker"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "overalls_denim",
+    "color": "#44536b"
+   },
+   "belt": "belt_tools",
+   "head": {
+    "item": "cap_trucker",
+    "color": "#6f7681"
+   },
+   "gloves": "gloves_work",
+   "shoes": "boots_hiking",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#6b6456"
+   }
+  }
+ },
+ "postal_worker": {
+  "label": "Postal worker",
+  "for": "any",
+  "tags": [
+   "job",
+   "courier",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#aebfd0"
+   },
+   "outer": {
+    "item": "windbreaker",
+    "color": "#2b3a55",
+    "color2": "#24314a"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#2a3448"
+   },
+   "head": {
+    "item": "cap_patrol",
+    "color": "#2b3a55"
+   },
+   "back": "bag_messenger",
+   "shoes": {
+    "item": "boots_hiking",
+    "color": "#2a2321"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#22262f"
+   }
+  }
+ },
+ "taxi_driver": {
+  "label": "Taxi driver",
+  "for": "any",
+  "tags": [
+   "job",
+   "driver"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#cfd3cd",
+    "pattern": "windowpane",
+    "pattern_color": "#7e8a86",
+    "tuck": true
+   },
+   "mid": {
+    "item": "cardigan",
+    "color": "#59604e"
+   },
+   "bottom": {
+    "item": "chinos",
+    "color": "#57503f"
+   },
+   "head": {
+    "item": "cap_flat",
+    "color": "#57503f"
+   },
+   "watch": "watch_leather",
+   "shoes": "shoes_loafer",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#3d3a31"
+   }
+  }
+ },
+ "trucker": {
+  "label": "Truck driver",
+  "for": "any",
+  "tags": [
+   "job",
+   "driver",
+   "country"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#6a2f2b"
+   },
+   "mid": {
+    "item": "flannel_shirt",
+    "color": "#5a6b50"
+   },
+   "bottom": "jeans_washed",
+   "belt": "belt_western",
+   "head": "cap_trucker",
+   "shoes": "boots_hiking",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#6b6456"
+   }
+  }
+ },
+ "park_ranger": {
+  "label": "Park ranger",
+  "for": "any",
+  "tags": [
+   "job",
+   "uniform",
+   "outdoor"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#97916f",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "chinos",
+    "color": "#4d513a"
+   },
+   "belt": "belt_leather",
+   "head": {
+    "item": "fishing_hat",
+    "color": "#6b5636"
+   },
+   "shoes": "boots_hiking",
+   "socks": {
+    "item": "socks_wool",
+    "color": "#5c573f"
+   }
+  }
+ },
+ "hunter_modern": {
+  "label": "Hunter",
+  "for": "any",
+  "tags": [
+   "outdoor",
+   "hunting"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#5a5842"
+   },
+   "outer": {
+    "item": "field_jacket",
+    "color": "#55583c",
+    "pattern": "camo_woodland"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#4b4a35"
+   },
+   "head": {
+    "item": "cap_baseball_washed",
+    "color": "#55563c"
+   },
+   "belt": "belt_leather",
+   "shoes": "boots_hiking",
+   "socks": "socks_wool"
+  }
+ },
+ "lifeguard_him": {
+  "label": "Lifeguard",
+  "for": "male",
+  "tags": [
+   "job",
+   "beach",
+   "rescue"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_top",
+    "color": "#b3241d"
+   },
+   "bottom": {
+    "item": "swim_shorts_blue",
+    "color": "#b3241d"
+   },
+   "head": {
+    "item": "cap_baseball",
+    "color": "#b3241d"
+   },
+   "eyewear": "sunglasses_sport",
+   "shoes": "flip_flops"
+  }
+ },
+ "lifeguard_her": {
+  "label": "Lifeguard",
+  "for": "female",
+  "tags": [
+   "job",
+   "beach",
+   "rescue"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "swimsuit",
+    "color": "#b3241d"
+   },
+   "head": {
+    "item": "visor_sport",
+    "color": "#f0eee8"
+   },
+   "eyewear": "sunglasses_sport",
+   "shoes": "flip_flops"
+  }
+ },
+ "judge": {
+  "label": "Judge in a black robe",
+  "for": "any",
+  "tags": [
+   "job",
+   "law",
+   "court"
+  ],
+  "wear": {
+   "shoes": "shoes_oxford",
+   "eyewear": "glasses_halfrim",
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f2f1ec",
+    "tuck": true
+   },
+   "neckwear": {
+    "item": "tie_silk",
+    "color": "#17171a"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#1b1b1f"
+   },
+   "outer": "gown_judge",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#17171a"
+   }
+  }
+ },
+ "priest": {
+  "label": "Priest",
+  "for": "any",
+  "tags": [
+   "job",
+   "church",
+   "religious"
+  ],
+  "wear": {
+   "one_piece": "cassock",
+   "necklace": "necklace_pendant",
+   "shoes": {
+    "item": "shoes_derby",
+    "color": "#151517"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#17171a"
+   }
+  }
+ },
+ "clergy": {
+  "label": "High priest",
+  "for": "any",
+  "tags": [
+   "religious",
+   "medieval",
+   "fantasy"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#ded7c4",
+    "color2": "#a8873c"
+   },
+   "necklace": "necklace_gold",
+   "shoes": "sandals"
+  }
+ },
+ "nun": {
+  "label": "Nun",
+  "for": "female",
+  "tags": [
+   "religious",
+   "church"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_hooded",
+    "color": "#1b1b1f",
+    "color2": "#1b1b1f"
+   },
+   "head": "veil_black",
+   "necklace": "necklace_pendant",
+   "shoes": {
+    "item": "shoes_flats",
+    "color": "#151517"
+   }
+  }
+ },
+ "scientist": {
+  "label": "Scientist",
+  "for": "any",
+  "tags": [
+   "job",
+   "science",
+   "lab"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#d5dde4",
+    "tuck": true
+   },
+   "outer": "lab_coat_open",
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#3a3f4a"
+   },
+   "eyewear": "glasses_rectangle",
+   "shoes": {
+    "item": "shoes_derby",
+    "color": "#1e1a19"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#2d3037"
+   }
+  }
+ },
+ "doctor": {
+  "label": "Doctor",
+  "for": "any",
+  "tags": [
+   "job",
+   "hospital",
+   "medic"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#c3d2df",
+    "tuck": true
+   },
+   "outer": "lab_coat_open",
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#2f3643"
+   },
+   "neckwear": "stethoscope",
+   "watch": "watch_steel",
+   "shoes": {
+    "item": "shoes_loafer",
+    "color": "#20191a"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#24272f"
+   }
+  }
+ },
+ "mad_scientist": {
+  "label": "Mad scientist",
+  "for": "any",
+  "tags": [
+   "science",
+   "villain",
+   "horror"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#b7b096",
+    "tuck": true
+   },
+   "outer": {
+    "item": "lab_coat",
+    "color": "#d6d3c6"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#3b3a35"
+   },
+   "gloves": {
+    "item": "gloves_work",
+    "color": "#1c1c1e"
+   },
+   "eyewear": "goggles_safety",
+   "shoes": {
+    "item": "boots_rain",
+    "color": "#1f1f20"
+   }
+  }
+ },
+ "professor_him": {
+  "label": "Professor in tweed",
+  "for": "male",
+  "tags": [
+   "job",
+   "school",
+   "academic"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#dcd8c9",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#6a5a3f",
+    "fabric": "tweed"
+   },
+   "outer": {
+    "item": "blazer",
+    "color": "#6b5b45",
+    "fabric": "tweed"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#574b3a",
+    "fabric": "corduroy"
+   },
+   "neckwear": {
+    "item": "bow_tie_silk",
+    "color": "#5a2a2c"
+   },
+   "eyewear": "glasses_round",
+   "shoes": "shoes_brogue",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#4a3f33"
+   }
+  }
+ },
+ "professor_her": {
+  "label": "Professor in tweed",
+  "for": "female",
+  "tags": [
+   "job",
+   "school",
+   "academic"
+  ],
+  "wear": {
+   "top": {
+    "item": "blouse_silk",
+    "color": "#e2dccb",
+    "tuck": true
+   },
+   "outer": {
+    "item": "jacket_women",
+    "color": "#6b5b45",
+    "fabric": "tweed"
+   },
+   "bottom": {
+    "item": "skirt_gored",
+    "color": "#4e4538"
+   },
+   "eyewear": "glasses_halfrim",
+   "necklace": "necklace_beads",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#4a4038"
+   },
+   "shoes": {
+    "item": "shoes_tbar",
+    "color": "#2b1d17"
+   }
+  }
+ },
+ "reporter": {
+  "label": "Reporter",
+  "for": "any",
+  "tags": [
+   "job",
+   "press"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#cdd6dc",
+    "tuck": true
+   },
+   "outer": {
+    "item": "trench_coat",
+    "color": "#a08c69"
+   },
+   "bottom": {
+    "item": "chinos",
+    "color": "#41434a"
+   },
+   "back": "bag_messenger",
+   "watch": "watch_leather",
+   "shoes": "shoes_derby",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#33343a"
+   }
+  }
+ },
+ "photographer": {
+  "label": "Photographer",
+  "for": "any",
+  "tags": [
+   "job",
+   "press",
+   "artist"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#35383c"
+   },
+   "outer": {
+    "item": "field_jacket",
+    "color": "#5d5f4a"
+   },
+   "bottom": "jeans_washed",
+   "back": "bag_messenger",
+   "watch": "watch_leather",
+   "shoes": "sneakers_leather_worn",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#cfcdc6"
+   }
+  }
+ },
+ "painter": {
+  "label": "Painter in the studio",
+  "for": "any",
+  "tags": [
+   "job",
+   "artist"
+  ],
+  "wear": {
+   "top": "shirt_denim_blue",
+   "outer": {
+    "item": "apron_leather",
+    "color": "#cbbfa3",
+    "fabric": "canvas"
+   },
+   "bottom": "jeans_washed",
+   "head": "hat_beret",
+   "shoes": "sneakers_canvas_worn",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#d8d5cc"
+   }
+  }
+ },
+ "maid": {
+  "label": "Housemaid",
+  "for": "female",
+  "tags": [
+   "job",
+   "service",
+   "house"
+  ],
+  "wear": {
+   "outer": "apron_frilled",
+   "head": "mob_cap",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#1c1c1f"
+   },
+   "shoes": {
+    "item": "shoes_flats",
+    "color": "#151517",
+    "color2": "#1d1d1f",
+    "color3": "#1d1d1f"
+   },
+   "top": {
+    "item": "dress_shirt",
+    "color": "#1a1b1f",
+    "color3": "#1a1b1f",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#1a1b1f",
+    "fabric": "coat_wool"
+   }
+  }
+ },
+ "butler": {
+  "label": "Butler",
+  "for": "male",
+  "tags": [
+   "job",
+   "service",
+   "house",
+   "formal"
+  ],
+  "wear": {
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#eceae4"
+   },
+   "shoes": {
+    "item": "shoes_oxford",
+    "color": "#111113"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#111113"
+   },
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f5f3ee",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#3a3b41"
+   },
+   "outer": {
+    "item": "coat_tails",
+    "color": "#17181c",
+    "color2": "#22232a"
+   },
+   "bottom": {
+    "item": "trousers_tuxedo",
+    "color": "#17181c"
+   },
+   "neckwear": {
+    "item": "bow_tie_silk",
+    "color": "#17181c"
+   }
+  }
+ },
+ "janitor": {
+  "label": "Janitor in coveralls",
+  "for": "any",
+  "tags": [
+   "job",
+   "worker"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "jumpsuit",
+    "color": "#56687a"
+   },
+   "gloves": "gloves_work",
+   "shoes": "sneakers_canvas_worn",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#d8d6cf"
+   }
+  }
+ },
+ "mechanic_coverall": {
+  "label": "Mechanic in coveralls",
+  "for": "any",
+  "tags": [
+   "job",
+   "garage",
+   "worker"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "jumpsuit",
+    "color": "#2f4a6b"
+   },
+   "gloves": "gloves_work",
+   "shoes": {
+    "item": "boots_hiking",
+    "color": "#2b2420"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#2b2f36"
+   }
+  }
+ },
+ "cleaner": {
+  "label": "Cleaner",
+  "for": "any",
+  "tags": [
+   "job",
+   "worker"
+  ],
+  "wear": {
+   "top": {
+    "item": "scrubs_top",
+    "color": "#587a94"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#2f3a46"
+   },
+   "gloves": {
+    "item": "gloves_medical",
+    "color": "#c9a22f"
+   },
+   "shoes": "clogs",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#d8d6cf"
+   }
+  }
+ },
+ "miner": {
+  "label": "Miner",
+  "for": "any",
+  "tags": [
+   "job",
+   "worker"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "overalls_denim",
+    "color": "#4b4a45"
+   },
+   "head": {
+    "item": "helmet_hardhat",
+    "color": "#b98a24"
+   },
+   "gloves": "gloves_work",
+   "belt": "belt_tools",
+   "shoes": "boots_hiking",
+   "socks": "socks_wool"
+  }
+ },
+ "lumberjack": {
+  "label": "Lumberjack",
+  "for": "any",
+  "tags": [
+   "job",
+   "outdoor",
+   "worker"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#c9c3b4"
+   },
+   "mid": {
+    "item": "flannel_shirt",
+    "color": "#8f2a24",
+    "pattern": "buffalo_check"
+   },
+   "bottom": {
+    "item": "jeans",
+    "color": "#44546b"
+   },
+   "belt": "belt_leather",
+   "head": {
+    "item": "beanie",
+    "color": "#33413a"
+   },
+   "gloves": "gloves_work",
+   "shoes": "boots_hiking",
+   "socks": "socks_wool"
+  }
+ },
+ "steward_her": {
+  "label": "Flight attendant",
+  "for": "female",
+  "tags": [
+   "job",
+   "travel",
+   "uniform"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "suit_skirt",
+    "color": "#1e2c4d"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#3a3034"
+   },
+   "shoes": {
+    "item": "heels_pump",
+    "color": "#1c1c22"
+   },
+   "earrings": "earrings_pearl"
+  }
+ },
+ "steward_him": {
+  "label": "Flight attendant",
+  "for": "male",
+  "tags": [
+   "job",
+   "travel",
+   "uniform"
+  ],
+  "wear": {
+   "one_piece": "suit_navy",
+   "shoes": "shoes_oxford",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1a1d28"
+   },
+   "watch": "watch_steel"
+  }
+ },
+ "boxer": {
+  "label": "Boxer",
+  "for": "any",
+  "tags": [
+   "sport",
+   "fight",
+   "boxing",
+   "ring"
+  ],
+  "wear": {
+   "bottom": {
+    "item": "swim_shorts_blue",
+    "color": "#9c1d24"
+   },
+   "gloves": {
+    "item": "gloves_boxing",
+    "color": "#9c1d24"
+   },
+   "shoes": {
+    "item": "sneakers_high",
+    "color": "#18181b"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#ecebe6"
+   }
+  }
+ },
+ "wrestler": {
+  "label": "Wrestler",
+  "for": "any",
+  "tags": [
+   "sport",
+   "fight"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_muscle",
+    "color": "#7a1f27"
+   },
+   "bottom": {
+    "item": "bike_shorts",
+    "color": "#1c1d22"
+   },
+   "shoes": {
+    "item": "sneakers_high",
+    "color": "#1a1a1d"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1f1f22"
+   }
+  }
+ },
+ "quarterback": {
+  "label": "Football player",
+  "for": "any",
+  "tags": [
+   "sport",
+   "team",
+   "football"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_oversized",
+    "color": "#1e3a68"
+   },
+   "bottom": "football_pants",
+   "gloves": "gloves_fingerless",
+   "shoes": {
+    "item": "sneakers_running",
+    "color": "#1b1c20"
+   },
+   "socks": "socks_football",
+   "head": {
+    "item": "helmet_football",
+    "color": "#1e3a68",
+    "color2": "#f0ede6"
+   }
+  }
+ },
+ "cheerleader": {
+  "label": "Cheerleader",
+  "for": "female",
+  "tags": [
+   "sport",
+   "dance",
+   "school"
+  ],
+  "wear": {
+   "top": {
+    "item": "crop_top",
+    "color": "#a3202a"
+   },
+   "bottom": {
+    "item": "skirt_pleated",
+    "color": "#a3202a"
+   },
+   "shoes": "sneakers_low",
+   "socks": {
+    "item": "socks_ankle",
+    "color": "#f0efea"
+   }
+  }
+ },
+ "skater": {
+  "label": "Skateboarder",
+  "for": "any",
+  "tags": [
+   "street",
+   "sport",
+   "casual"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_oversized",
+    "color": "#cfc8b6"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#4a4739"
+   },
+   "head": {
+    "item": "beanie",
+    "color": "#7a2f2a"
+   },
+   "shoes": "sneakers_skate",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#eceae4"
+   }
+  }
+ },
+ "gym_her": {
+  "label": "Gym",
+  "for": "female",
+  "tags": [
+   "sport",
+   "fitness"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_cropped_sport",
+    "color": "#3a3d45"
+   },
+   "bottom": "leggings_trimmed",
+   "shoes": "sneakers_running",
+   "socks": "socks_ankle"
+  }
+ },
+ "aerobics": {
+  "label": "Aerobics of the eighties",
+  "for": "female",
+  "tags": [
+   "sport",
+   "eighties",
+   "retro"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "leotard",
+    "color": "#b02a78"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#4b3f8a"
+   },
+   "socks": "leg_warmers",
+   "head": "sweatband",
+   "shoes": "sneakers_low"
+  }
+ },
+ "tracksuit_him": {
+  "label": "Tracksuit",
+  "for": "male",
+  "tags": [
+   "sport",
+   "eighties",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#e9e7e1"
+   },
+   "outer": {
+    "item": "track_jacket",
+    "color": "#25406e"
+   },
+   "bottom": {
+    "item": "joggers",
+    "color": "#25406e"
+   },
+   "necklace": "necklace_curb",
+   "shoes": "sneakers_retro_blue",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#efeeea"
+   }
+  }
+ },
+ "karate": {
+  "label": "Karate or judo suit",
+  "for": "any",
+  "tags": [
+   "sport",
+   "martial",
+   "fight",
+   "karate",
+   "judo",
+   "dojo"
+  ],
+  "wear": {
+   "top": {
+    "item": "gi_jacket",
+    "color": "#f0eee7",
+    "color2": "#17171a"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#f0eee7"
+   }
+  }
+ },
+ "rock_star": {
+  "label": "Rock star",
+  "for": "any",
+  "tags": [
+   "music",
+   "stage",
+   "rock"
+  ],
+  "wear": {
+   "top": "tshirt_rock",
+   "outer": "leather_jacket",
+   "bottom": "leggings_leather",
+   "belt": "belt_studded",
+   "necklace": "necklace_curb",
+   "ring": "rings_silver",
+   "eyewear": "sunglasses_round",
+   "shoes": {
+    "item": "boots_chelsea",
+    "color": "#141416"
+   }
+  }
+ },
+ "clown": {
+  "label": "Clown",
+  "for": "any",
+  "tags": [
+   "stage",
+   "circus",
+   "party"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#d9b62c",
+    "pattern": "retro_stripes",
+    "pattern_color": "#2d64ad",
+    "pattern_color2": "#b7282b"
+   },
+   "one_piece": {
+    "item": "overalls_denim",
+    "color": "#b7282b"
+   },
+   "neckwear": {
+    "item": "bow_tie_silk",
+    "color": "#2d64ad"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#f0eee8"
+   },
+   "head": {
+    "item": "hat_bowler",
+    "color": "#2d6b46"
+   },
+   "shoes": {
+    "item": "boots_rain",
+    "color": "#d9b62c"
+   },
+   "socks": "socks_football"
+  }
+ },
+ "jester": {
+  "label": "Court jester",
+  "for": "any",
+  "tags": [
+   "stage",
+   "medieval",
+   "history"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#8c1f2a",
+    "pattern": "half_half",
+    "pattern_color": "#c79a2f"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#8c1f2a",
+    "pattern": "half_half",
+    "pattern_color": "#c79a2f"
+   },
+   "belt": "belt_leather",
+   "necklace": "necklace_beads",
+   "shoes": "boots_medieval",
+   "head": "hat_jester"
+  }
+ },
+ "mime": {
+  "label": "Mime",
+  "for": "any",
+  "tags": [
+   "stage",
+   "circus"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#f0efea",
+    "pattern": "breton",
+    "pattern_color": "#17171a"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#17171a"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#f0eee8"
+   },
+   "head": {
+    "item": "hat_beret",
+    "color": "#17171a"
+   },
+   "shoes": {
+    "item": "shoes_flats",
+    "color": "#17171a"
+   }
+  }
+ },
+ "magician": {
+  "label": "Stage magician",
+  "for": "male",
+  "tags": [
+   "stage",
+   "magic",
+   "formal"
+  ],
+  "wear": {
+   "head": "hat_top",
+   "back": {
+    "item": "cape_red",
+    "color": "#1a1a1f",
+    "color2": "#7a1722"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#f0eee8"
+   },
+   "shoes": {
+    "item": "shoes_oxford",
+    "color": "#111113"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#111113"
+   },
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f5f3ee",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#7a1722"
+   },
+   "outer": {
+    "item": "coat_tails",
+    "color": "#17181c",
+    "color2": "#22232a"
+   },
+   "bottom": {
+    "item": "trousers_tuxedo",
+    "color": "#17181c"
+   },
+   "neckwear": {
+    "item": "bow_tie_silk",
+    "color": "#17181c"
+   }
+  }
+ },
+ "santa": {
+  "label": "Father Christmas",
+  "for": "any",
+  "tags": [
+   "christmas",
+   "winter"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#e9e6de"
+   },
+   "outer": {
+    "item": "overcoat",
+    "color": "#9c1a1f",
+    "fabric": "fleece"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#9c1a1f",
+    "fabric": "fleece"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#17171a",
+    "layer": 55
+   },
+   "head": "hat_santa",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#17171a"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#17171a"
+   }
+  }
+ },
+ "king": {
+  "label": "King",
+  "for": "male",
+  "tags": [
+   "medieval",
+   "royal",
+   "court",
+   "fantasy"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#e6dcc4",
+    "color2": "#b8963f",
+    "tuck": true
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#4f1420"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#2b2320",
+    "color3": "#c9a24a",
+    "color2": "#2b2320"
+   },
+   "belt": "belt_sword_noble",
+   "back": {
+    "item": "cape_fur",
+    "color": "#5e1420",
+    "color2": "#2b1518"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#3a241a"
+   },
+   "head": "crown_gold",
+   "shoes": {
+    "item": "boots_knee",
+    "color": "#2c1c14"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#2a221f"
+   }
+  }
+ },
+ "queen": {
+  "label": "Queen",
+  "for": "female",
+  "tags": [
+   "medieval",
+   "royal",
+   "court",
+   "fantasy"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_medieval",
+    "color": "#5a1626",
+    "color2": "#cbb27a",
+    "fabric": "velvet"
+   },
+   "back": {
+    "item": "cape_fur",
+    "color": "#2b2233",
+    "color2": "#4f1420"
+   },
+   "head": "crown_gold",
+   "necklace": "necklace_gold",
+   "earrings": "earrings_pearl_drop",
+   "ring": "ring_solitaire",
+   "shoes": {
+    "item": "shoes_flats",
+    "color": "#3a1a1c"
+   }
+  }
+ },
+ "prince": {
+  "label": "Prince",
+  "for": "male",
+  "tags": [
+   "medieval",
+   "royal",
+   "court",
+   "fantasy"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#ebe4d3",
+    "color2": "#8a7440",
+    "tuck": true
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#26395a",
+    "color2": "#b9bcc4"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#b9ad94",
+    "color3": "#c9a24a",
+    "color2": "#b9ad94"
+   },
+   "belt": "belt_sword_noble",
+   "back": {
+    "item": "cape_travel",
+    "color": "#26395a"
+   },
+   "ring": "ring_signet",
+   "shoes": "boots_riding",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#cfc6b2"
+   }
+  }
+ },
+ "princess": {
+  "label": "Princess",
+  "for": "female",
+  "tags": [
+   "medieval",
+   "royal",
+   "court",
+   "fantasy"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_ball",
+    "color": "#8fa3bd",
+    "color2": "#e6dfcf"
+   },
+   "head": "tiara",
+   "necklace": "necklace_pendant",
+   "earrings": "earrings_pearl_drop",
+   "shoes": {
+    "item": "shoes_flats",
+    "color": "#c9c2b0"
+   },
+   "gloves": {
+    "item": "gloves_long",
+    "color": "#f1ede6"
+   }
+  }
+ },
+ "tavern_keeper": {
+  "label": "Tavern keeper",
+  "for": "male",
+  "tags": [
+   "medieval",
+   "job",
+   "inn"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#c9bc9d",
+    "color2": "#5a4128",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#4a3020"
+   },
+   "outer": {
+    "item": "apron_leather",
+    "color": "#a99a78",
+    "fabric": "linen"
+   },
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#4a3d2e"
+   },
+   "shoes": "boots_medieval"
+  }
+ },
+ "tavern_maid": {
+  "label": "Tavern maid",
+  "for": "female",
+  "tags": [
+   "medieval",
+   "job",
+   "inn"
+  ],
+  "wear": {
+   "underwear_top": {
+    "item": "bandeau",
+    "color": "#d3c8ab"
+   },
+   "top": {
+    "item": "blouse_laceup",
+    "color": "#ded4bb",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#5a392b"
+   },
+   "belt": {
+    "item": "corset_belt",
+    "color": "#4a2f20"
+   },
+   "shoes": "boots_medieval"
+  }
+ },
+ "merchant_him": {
+  "label": "Merchant",
+  "for": "male",
+  "tags": [
+   "medieval",
+   "trade",
+   "traveller"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#d8cba9",
+    "color2": "#6b4a24",
+    "tuck": true
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#6a3f1e",
+    "color2": "#3a2a1c"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#453a30"
+   },
+   "belt": "belt_leather",
+   "back": {
+    "item": "cape_travel",
+    "color": "#3d4a3c"
+   },
+   "ring": "ring_signet",
+   "head": {
+    "item": "hat_beret",
+    "color": "#4b2a24"
+   },
+   "shoes": "boots_medieval",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#5c4c3d"
+   }
+  }
+ },
+ "merchant_her": {
+  "label": "Merchant",
+  "for": "female",
+  "tags": [
+   "medieval",
+   "trade",
+   "traveller"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_medieval",
+    "color": "#6b4526",
+    "color2": "#cdbb94"
+   },
+   "belt": "belt_leather",
+   "head": {
+    "item": "headscarf",
+    "color": "#b59a63"
+   },
+   "necklace": "necklace_coin",
+   "back": {
+    "item": "cape_travel",
+    "color": "#3d4a3c"
+   },
+   "shoes": "boots_medieval"
+  }
+ },
+ "smith_her": {
+  "label": "Woman at the forge",
+  "for": "female",
+  "tags": [
+   "medieval",
+   "job",
+   "smith",
+   "craft"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_henley_grey",
+    "color": "#7c7361"
+   },
+   "outer": "apron_leather",
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#463a2f"
+   },
+   "gloves": "gloves_work",
+   "shoes": "boots_medieval"
+  }
+ },
+ "priestess": {
+  "label": "Priestess",
+  "for": "female",
+  "tags": [
+   "medieval",
+   "religious",
+   "fantasy",
+   "cleric",
+   "temple"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_hooded",
+    "color": "#e6dfcd",
+    "color2": "#b08a3c"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#8d6b34"
+   },
+   "bracelet": "bracelet_spiral",
+   "necklace": "necklace_gold",
+   "shoes": {
+    "item": "sandals_strappy",
+    "color": "#8a6a3c"
+   }
+  }
+ },
+ "necromancer": {
+  "label": "Necromancer",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "magic",
+   "villain"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_hooded",
+    "color": "#1c1b20",
+    "color2": "#3f4f33"
+   },
+   "head": {
+    "item": "hood_monk",
+    "color": "#1c1b20"
+   },
+   "necklace": "necklace_goth",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#17171a"
+   },
+   "belt": "belt_leather_black",
+   "shoes": {
+    "item": "boots_medieval",
+    "color": "#1d1a18"
+   }
+  }
+ },
+ "mage": {
+  "label": "Mage",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "magic"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#2c3a5c",
+    "color2": "#94793a"
+   },
+   "back": {
+    "item": "cape_travel",
+    "color": "#232c44"
+   },
+   "necklace": "necklace_pendant",
+   "shoes": "boots_medieval",
+   "held": "staff_magic"
+  }
+ },
+ "sorceress": {
+  "label": "Sorceress",
+  "for": "female",
+  "tags": [
+   "fantasy",
+   "magic"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_medieval",
+    "color": "#35264d",
+    "color2": "#17131f"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#2a1d17"
+   },
+   "back": {
+    "item": "cape_travel",
+    "color": "#1f1a2c"
+   },
+   "necklace": "necklace_goth",
+   "bracelet": "bracelet_spiral",
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#1c1718"
+   }
+  }
+ },
+ "druid": {
+  "label": "Druid",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "magic",
+   "forest"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#5b5e42",
+    "color2": "#33301f"
+   },
+   "head": "antlers_deer",
+   "back": {
+    "item": "cape_travel",
+    "color": "#3d4531"
+   },
+   "necklace": "necklace_beads",
+   "shoes": "sandals",
+   "held": "staff_wood"
+  }
+ },
+ "shaman": {
+  "label": "Shaman",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "magic",
+   "tribal"
+  ],
+  "wear": {
+   "top": {
+    "item": "tunic_sash",
+    "color": "#5a4a36",
+    "color2": "#3a2c1f",
+    "color3": "#241c15",
+    "fabric": "suede"
+   },
+   "bottom": {
+    "item": "trousers_harem",
+    "color": "#43382b"
+   },
+   "back": {
+    "item": "cape_fur",
+    "color": "#3b3026"
+   },
+   "head": "horns_gazelle",
+   "necklace": "necklace_beads",
+   "bracelet": "arm_bandage",
+   "shoes": {
+    "item": "boots_fur",
+    "color": "#5f4c37"
+   }
+  }
+ },
+ "rogue": {
+  "label": "Rogue with a hood",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "medieval",
+   "thief"
+  ],
+  "wear": {
+   "top": {
+    "item": "compression_shirt",
+    "color": "#37332c",
+    "color2": "#37332c",
+    "color3": "#37332c",
+    "fabric": "linen"
+   },
+   "mid": {
+    "item": "vest_leather",
+    "color": "#2c2119"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#2c2722",
+    "fabric": "suede"
+   },
+   "head": {
+    "item": "hood_monk",
+    "color": "#2a2823"
+   },
+   "back": {
+    "item": "cape_travel",
+    "color": "#2a2823"
+   },
+   "belt": "belt_sword",
+   "gloves": "gloves_fingerless",
+   "shoes": "boots_medieval"
+  }
+ },
+ "assassin": {
+  "label": "Assassin with a hood",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "medieval",
+   "stealth"
+  ],
+  "wear": {
+   "top": {
+    "item": "compression_shirt",
+    "color": "#26262a",
+    "color2": "#26262a",
+    "color3": "#26262a",
+    "fabric": "linen"
+   },
+   "mid": {
+    "item": "vest_leather",
+    "color": "#1c1a1b"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#1f1e20",
+    "fabric": "leather_worn"
+   },
+   "head": {
+    "item": "hood_monk",
+    "color": "#1d1d20"
+   },
+   "mask": {
+    "item": "bandana_mask",
+    "color": "#1a1a1c"
+   },
+   "back": {
+    "item": "cape_travel",
+    "color": "#1d1d20"
+   },
+   "belt": "belt_sword",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#171517"
+   },
+   "shoes": {
+    "item": "boots_medieval",
+    "color": "#201b18"
+   }
+  }
+ },
+ "barbarian_him": {
+  "label": "Barbarian",
+  "for": "male",
+  "tags": [
+   "fantasy",
+   "warrior",
+   "north"
+  ],
+  "wear": {
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#3f3327"
+   },
+   "back": {
+    "item": "cape_fur",
+    "color": "#3a2f25"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#4a2f1c"
+   },
+   "gloves": "gloves_gauntlet",
+   "necklace": "necklace_beads",
+   "shoes": {
+    "item": "boots_fur",
+    "color": "#5f4a33"
+   }
+  }
+ },
+ "barbarian_her": {
+  "label": "Barbarian",
+  "for": "female",
+  "tags": [
+   "fantasy",
+   "warrior",
+   "north"
+  ],
+  "wear": {
+   "top": {
+    "item": "tunic_sash",
+    "color": "#4a3a2a",
+    "color2": "#2f241a",
+    "color3": "#1f1812",
+    "fabric": "suede"
+   },
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#3f3327"
+   },
+   "back": {
+    "item": "cape_fur",
+    "color": "#3a2f25"
+   },
+   "gloves": "gloves_gauntlet",
+   "necklace": "necklace_beads",
+   "shoes": {
+    "item": "boots_fur",
+    "color": "#5f4a33"
+   }
+  }
+ },
+ "shieldmaiden": {
+  "label": "Shieldmaiden",
+  "for": "female",
+  "tags": [
+   "medieval",
+   "viking",
+   "warrior",
+   "history"
+  ],
+  "wear": {
+   "one_piece": "tunic_viking",
+   "bottom": "trousers_viking",
+   "belt": "belt_sword",
+   "back": {
+    "item": "cape_fur",
+    "color": "#3a3a34"
+   },
+   "gloves": "gloves_gauntlet",
+   "shoes": "boots_viking"
+  }
+ },
+ "samurai": {
+  "label": "Samurai in armour",
+  "for": "any",
+  "tags": [
+   "history",
+   "japanese",
+   "warrior",
+   "armour"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#2a2b33",
+    "color2": "#1b1b20"
+   },
+   "bottom": {
+    "item": "trousers_harem",
+    "color": "#22232a"
+   },
+   "armor": "armour_samurai",
+   "head": "kabuto",
+   "belt": "belt_katana",
+   "shoes": "sandals",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#e6e1d4"
+   }
+  }
+ },
+ "ninja": {
+  "label": "Ninja",
+  "for": "any",
+  "tags": [
+   "history",
+   "japanese",
+   "stealth"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#17181c"
+   },
+   "bottom": {
+    "item": "trousers_harem",
+    "color": "#17181c"
+   },
+   "mask": "balaclava",
+   "belt": {
+    "item": "belt_waist",
+    "color": "#1f1d1f"
+   },
+   "gloves": "gloves_fingerless",
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#151517"
+   }
+  }
+ },
+ "legionary": {
+  "label": "Roman legionary",
+  "for": "any",
+  "tags": [
+   "history",
+   "roman",
+   "soldier"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#7d241e",
+    "fabric": "linen"
+   },
+   "bottom": {
+    "item": "skirt_pleated",
+    "color": "#5a2f1d",
+    "fabric": "leather_worn"
+   },
+   "armor": "armor_cuirass",
+   "head": "helmet_galea",
+   "back": "cape_red",
+   "shoes": "sandals_gladiator",
+   "belt": "belt_leather"
+  }
+ },
+ "spartan": {
+  "label": "Spartan warrior",
+  "for": "any",
+  "tags": [
+   "history",
+   "greek",
+   "soldier"
+  ],
+  "wear": {
+   "bottom": {
+    "item": "skirt_pleated",
+    "color": "#6b2a1e",
+    "fabric": "leather_worn"
+   },
+   "armor": {
+    "item": "armor_cuirass",
+    "color": "#8a6a34"
+   },
+   "head": "helmet_corinthian",
+   "back": "cape_red",
+   "gloves": "gloves_gauntlet",
+   "shoes": "sandals_gladiator"
+  }
+ },
+ "gladiator": {
+  "label": "Gladiator",
+  "for": "any",
+  "tags": [
+   "history",
+   "roman",
+   "fight"
+  ],
+  "wear": {
+   "bottom": {
+    "item": "skirt_pleated",
+    "color": "#54331f",
+    "fabric": "leather_worn"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#4a2f1c"
+   },
+   "gloves": "gloves_gauntlet",
+   "head": "helmet_corinthian",
+   "shoes": "sandals_gladiator"
+  }
+ },
+ "goddess": {
+  "label": "White gown and gold",
+  "for": "female",
+  "tags": [
+   "history",
+   "greek",
+   "roman",
+   "egyptian",
+   "fantasy"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "chiton_long",
+    "color": "#ebe5d6",
+    "color2": "#b08d3c"
+   },
+   "head": "tiara",
+   "bracelet": "bracelet_spiral",
+   "earrings": "earrings_hoops",
+   "shoes": "sandals_gladiator"
+  }
+ },
+ "toga_him": {
+  "label": "Citizen of old Rome",
+  "for": "male",
+  "tags": [
+   "history",
+   "roman",
+   "greek"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "toga",
+    "color": "#e6dfcd",
+    "color3": "#6a2238"
+   },
+   "shoes": "sandals_gladiator",
+   "ring": "ring_signet"
+  }
+ },
+ "desert_nomad": {
+  "label": "Desert nomad",
+  "for": "any",
+  "tags": [
+   "desert",
+   "traveller",
+   "history"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#b39c73",
+    "color2": "#8a744e"
+   },
+   "head": {
+    "item": "hat_turban",
+    "color": "#8c7a56"
+   },
+   "mask": {
+    "item": "bandana_mask",
+    "color": "#a08c64"
+   },
+   "back": {
+    "item": "cape_travel",
+    "color": "#8a744e"
+   },
+   "belt": "belt_leather",
+   "shoes": "sandals"
+  }
+ },
+ "sheikh": {
+  "label": "White robe and headscarf",
+  "for": "male",
+  "tags": [
+   "arab",
+   "desert",
+   "modest"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "thobe",
+    "color": "#f1eee6"
+   },
+   "head": {
+    "item": "keffiyeh"
+   },
+   "watch": {
+    "item": "watch_steel"
+   },
+   "shoes": {
+    "item": "sandals"
+   }
+  }
+ },
+ "abaya": {
+  "label": "Abaya and hijab",
+  "for": "female",
+  "tags": [
+   "arab",
+   "modest"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#1a1a1e",
+    "color2": "#97793a"
+   },
+   "head": {
+    "item": "hijab",
+    "color": "#1a1a1e"
+   },
+   "shoes": {
+    "item": "shoes_flats",
+    "color": "#17171a"
+   }
+  }
+ },
+ "highlander": {
+  "label": "Highlander in a kilt",
+  "for": "male",
+  "tags": [
+   "scottish",
+   "history"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#dfd6c1",
+    "color2": "#5a4128",
+    "tuck": true
+   },
+   "bottom": "kilt",
+   "back": {
+    "item": "cape_travel",
+    "color": "#3f4a3a"
+   },
+   "socks": "socks_kilt",
+   "shoes": "boots_medieval"
+  }
+ },
+ "plains_him": {
+  "label": "Suede and fringes",
+  "for": "male",
+  "tags": [
+   "history",
+   "western",
+   "tribal"
+  ],
+  "wear": {
+   "top": {
+    "item": "tunic_sash",
+    "color": "#7a5a38",
+    "color2": "#5a3a22",
+    "color3": "#3a2517",
+    "fabric": "suede"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#6b4e31",
+    "fabric": "suede"
+   },
+   "necklace": "necklace_beads",
+   "bracelet": "bracelet_leather",
+   "shoes": {
+    "item": "boots_medieval",
+    "color": "#5e4128"
+   }
+  }
+ },
+ "plains_her": {
+  "label": "Suede dress with fringes",
+  "for": "female",
+  "tags": [
+   "history",
+   "western",
+   "tribal"
+  ],
+  "wear": {
+   "one_piece": "dress_fringe_suede",
+   "necklace": "necklace_beads",
+   "bracelet": "bracelet_leather",
+   "shoes": {
+    "item": "boots_medieval",
+    "color": "#5e4128"
+   }
+  }
+ },
+ "sheriff": {
+  "label": "Sheriff",
+  "for": "any",
+  "tags": [
+   "western",
+   "law"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#d9cfba",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#2e221a"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#2f2b29"
+   },
+   "belt": "belt_gun",
+   "head": {
+    "item": "hat_cowboy",
+    "color": "#c4b18e"
+   },
+   "shoes": "boots_cowboy",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#3b3630"
+   }
+  }
+ },
+ "outlaw": {
+  "label": "Outlaw with a bandana",
+  "for": "any",
+  "tags": [
+   "western",
+   "crime"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_denim_blue",
+    "color": "#6d6a60",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#2b2019"
+   },
+   "bottom": "jeans_grimy",
+   "belt": "belt_gun",
+   "mask": {
+    "item": "bandana_mask",
+    "color": "#6b211d"
+   },
+   "head": "hat_cowboy_black",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#4a3223"
+   },
+   "shoes": "boots_cowboy"
+  }
+ },
+ "cowgirl": {
+  "label": "Cowgirl",
+  "for": "female",
+  "tags": [
+   "western",
+   "country"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_denim_blue",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#5a3a24"
+   },
+   "bottom": {
+    "item": "jeans",
+    "color": "#4f6480"
+   },
+   "belt": "belt_western",
+   "head": {
+    "item": "hat_cowboy",
+    "color": "#8a6a45"
+   },
+   "shoes": "boots_cowboy",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#c9c2b2"
+   }
+  }
+ },
+ "saloon": {
+  "label": "Saloon singer",
+  "for": "female",
+  "tags": [
+   "western",
+   "stage"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_corset_puff",
+    "color": "#6b1626"
+   },
+   "gloves": {
+    "item": "gloves_long",
+    "color": "#17171a"
+   },
+   "necklace": "choker_lace",
+   "earrings": "earrings_drop",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#1a1a1d"
+   },
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#17171a"
+   }
+  }
+ },
+ "prospector": {
+  "label": "Gold digger",
+  "for": "male",
+  "tags": [
+   "western",
+   "worker"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "overalls_denim",
+    "color": "#55607a"
+   },
+   "head": {
+    "item": "hat_cowboy",
+    "color": "#5f4d36"
+   },
+   "belt": "belt_leather",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#5c4029"
+   },
+   "shoes": {
+    "item": "boots_hiking",
+    "color": "#4a3524"
+   },
+   "socks": "socks_wool"
+  }
+ },
+ "victorian_him": {
+  "label": "Gentleman of the 19th century",
+  "for": "male",
+  "tags": [
+   "victorian",
+   "history",
+   "formal"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#efece4",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#3f2a30",
+    "fabric": "floral_jacquard"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#1f2026",
+    "color2": "#17181c",
+    "color3": "#2a2a2e"
+   },
+   "bottom": {
+    "item": "trousers_pinstripe",
+    "color": "#3a3a40"
+   },
+   "neckwear": {
+    "item": "bow_tie_silk",
+    "color": "#26262b"
+   },
+   "head": {
+    "item": "hat_top",
+    "color": "#17171a",
+    "color2": "#17171a"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#1c1b1d"
+   },
+   "shoes": "shoes_oxford"
+  }
+ },
+ "victorian_her": {
+  "label": "Lady of the 19th century",
+  "for": "female",
+  "tags": [
+   "victorian",
+   "history"
+  ],
+  "wear": {
+   "top": {
+    "item": "blouse_dark_ruffle",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#2f2733"
+   },
+   "belt": {
+    "item": "corset_belt",
+    "color": "#241a18"
+   },
+   "gloves": {
+    "item": "gloves_long",
+    "color": "#1b1a1d"
+   },
+   "necklace": "necklace_pendant",
+   "earrings": "earrings_drop",
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#1a1718"
+   }
+  }
+ },
+ "forties_him": {
+  "label": "Overcoat and trilby of the forties",
+  "for": "male",
+  "tags": [
+   "history",
+   "forties",
+   "noir"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "suit_slim",
+    "color": "#4a453d"
+   },
+   "head": {
+    "item": "hat_trilby",
+    "color": "#4a453d"
+   },
+   "shoes": "shoes_brogue",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#332c26"
+   }
+  }
+ },
+ "forties_her": {
+  "label": "Dress of the forties",
+  "for": "female",
+  "tags": [
+   "history",
+   "forties"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_shirt_long",
+    "color": "#6d2f33"
+   },
+   "head": {
+    "item": "hat_cloche",
+    "color": "#3a2527"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#2b1f1e"
+   },
+   "shoes": {
+    "item": "shoes_tbar",
+    "color": "#2a1b19"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#6b5348"
+   }
+  }
+ },
+ "fifties_him": {
+  "label": "Rebel of the fifties",
+  "for": "male",
+  "tags": [
+   "history",
+   "fifties",
+   "rock"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_white",
+    "color": "#ebe9e3"
+   },
+   "outer": "leather_jacket",
+   "bottom": {
+    "item": "jeans",
+    "color": "#2f3b52"
+   },
+   "belt": "belt_leather_black",
+   "shoes": "boots_biker",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#e6e4de"
+   }
+  }
+ },
+ "fifties_her": {
+  "label": "Full skirt of the fifties",
+  "for": "female",
+  "tags": [
+   "history",
+   "fifties"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_camisole",
+    "color": "#8f2f35",
+    "pattern": "polka_dots",
+    "pattern_color": "#eee9de"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#1d1b1c"
+   },
+   "head": {
+    "item": "headband",
+    "color": "#8f2f35"
+   },
+   "necklace": "necklace_pearl",
+   "earrings": "earrings_pearl",
+   "shoes": {
+    "item": "heels_kitten",
+    "color": "#1d1b1c"
+   }
+  }
+ },
+ "seventies_him": {
+  "label": "Seventies",
+  "for": "male",
+  "tags": [
+   "history",
+   "seventies",
+   "disco"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#a5642e",
+    "pattern": "retro_stripes",
+    "pattern_color": "#e6d2a2",
+    "pattern_color2": "#5a3420"
+   },
+   "bottom": {
+    "item": "flares_patched",
+    "color": "#5d6f8a"
+   },
+   "belt": "belt_western",
+   "eyewear": "sunglasses_aviator",
+   "necklace": "necklace_gold",
+   "shoes": {
+    "item": "boots_chelsea",
+    "color": "#4a2c1c"
+   }
+  }
+ },
+ "eighties_her": {
+  "label": "Eighties street",
+  "for": "female",
+  "tags": [
+   "history",
+   "eighties"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_oversized",
+    "color": "#c94a7a"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#24252b"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#e2c13a"
+   },
+   "earrings": "earrings_hoops_large",
+   "socks": "leg_warmers",
+   "shoes": "sneakers_high"
+  }
+ },
+ "space_marine": {
+  "label": "Space marine",
+  "for": "any",
+  "tags": [
+   "sci-fi",
+   "space",
+   "soldier",
+   "armour"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#1c1f24"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#1c1f24"
+   },
+   "armor": {
+    "item": "armor_scifi_heavy",
+    "color": "#56616c"
+   },
+   "gloves": {
+    "item": "gloves_tactical",
+    "color": "#1c1f24"
+   },
+   "shoes": "boots_tactical_scifi"
+  }
+ },
+ "star_captain": {
+  "label": "Captain of a starship",
+  "for": "any",
+  "tags": [
+   "sci-fi",
+   "space",
+   "officer"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#15171b"
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#24384f"
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#15171b"
+   },
+   "shoes": {
+    "item": "boots_scifi",
+    "color": "#1b1c20"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#15171b"
+   }
+  }
+ },
+ "star_crew": {
+  "label": "Crew of a starship",
+  "for": "any",
+  "tags": [
+   "sci-fi",
+   "space",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#6b2622"
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#1a1c21"
+   },
+   "shoes": {
+    "item": "boots_scifi",
+    "color": "#1d1e22"
+   }
+  }
+ },
+ "star_engineer": {
+  "label": "Engineer of a space station",
+  "for": "any",
+  "tags": [
+   "sci-fi",
+   "space",
+   "worker"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "jumpsuit",
+    "color": "#a8562a"
+   },
+   "belt": "belt_tools",
+   "head": "headset",
+   "gloves": "gloves_work",
+   "shoes": "boots_tactical_scifi"
+  }
+ },
+ "astronaut": {
+  "label": "Astronaut",
+  "for": "any",
+  "tags": [
+   "space",
+   "astronaut"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "scifi_fighter",
+    "color": "#dcdbd6",
+    "color2": "#b9bcc0",
+    "color3": "#8b9096"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#dcdad3"
+   },
+   "shoes": {
+    "item": "boots_scifi",
+    "color": "#d2d0c8"
+   },
+   "head": "helmet_space",
+   "back": "backpack_space"
+  }
+ },
+ "smuggler": {
+  "label": "Smuggler between the stars",
+  "for": "any",
+  "tags": [
+   "sci-fi",
+   "space",
+   "outlaw"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#857b64"
+   },
+   "outer": {
+    "item": "bomber_jacket",
+    "color": "#4a3828",
+    "fabric": "leather_worn"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#35363a"
+   },
+   "belt": "belt_gun",
+   "gloves": "gloves_fingerless",
+   "shoes": "boots_tactical_scifi"
+  }
+ },
+ "bounty_hunter": {
+  "label": "Bounty hunter",
+  "for": "any",
+  "tags": [
+   "sci-fi",
+   "space",
+   "mercenary"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#3a342c"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#2f2c28"
+   },
+   "armor": {
+    "item": "armor_scifi_heavy",
+    "color": "#6a6350"
+   },
+   "belt": "belt_gun",
+   "back": {
+    "item": "cape_travel",
+    "color": "#4a4134"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#2a231c"
+   },
+   "shoes": "boots_tactical_scifi"
+  }
+ },
+ "raider_wasteland": {
+  "label": "Raider of the wasteland",
+  "for": "any",
+  "tags": [
+   "post-apocalyptic",
+   "outlaw"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_wrinkled",
+    "color": "#4d483d"
+   },
+   "bottom": "jeans_grimy",
+   "armor": "armor_leather",
+   "eyewear": "goggles_flying",
+   "mask": {
+    "item": "bandana_mask",
+    "color": "#4a3a2a"
+   },
+   "gloves": "gloves_fingerless",
+   "belt": "belt_studded",
+   "shoes": "boots_biker"
+  }
+ },
+ "apocalypse_him": {
+  "label": "Survivor",
+  "for": "male",
+  "tags": [
+   "post-apocalyptic",
+   "survivor",
+   "zombie"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#6b675a"
+   },
+   "mid": {
+    "item": "flannel_shirt",
+    "color": "#5b4434"
+   },
+   "bottom": "jeans_grimy",
+   "back": "backpack_hiking",
+   "bracelet": "arm_bandage",
+   "belt": "belt_canvas",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#4a3726"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#4b463b"
+   }
+  }
+ },
+ "apocalypse_her": {
+  "label": "Survivor",
+  "for": "female",
+  "tags": [
+   "post-apocalyptic",
+   "survivor",
+   "zombie"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_tight",
+    "color": "#6d6a60"
+   },
+   "outer": {
+    "item": "field_jacket",
+    "color": "#57563f"
+   },
+   "bottom": "jeans_grimy",
+   "back": "backpack",
+   "bracelet": "arm_bandage",
+   "belt": "belt_canvas",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#4a3726"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#4b463b"
+   }
+  }
+ },
+ "super_villain": {
+  "label": "Super villain",
+  "for": "any",
+  "tags": [
+   "superhero",
+   "villain",
+   "comic"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "hero_suit_dark",
+    "color": "#26212c",
+    "color2": "#0f0e13",
+    "color3": "#7a1f28"
+   },
+   "back": {
+    "item": "cape_red",
+    "color": "#1b171f",
+    "color2": "#5a1520"
+   },
+   "gloves": {
+    "item": "gloves_hero",
+    "color": "#15131a"
+   },
+   "shoes": {
+    "item": "boots_knee",
+    "color": "#15131a"
+   }
+  }
+ },
+ "polar": {
+  "label": "Polar explorer",
+  "for": "any",
+  "tags": [
+   "explorer",
+   "winter",
+   "snow"
+  ],
+  "wear": {
+   "mid": {
+    "item": "sweater_fisherman",
+    "color": "#b9b2a2"
+   },
+   "outer": {
+    "item": "parka",
+    "color": "#a5531f"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#2f343b"
+   },
+   "head": "hat_sherpa",
+   "gloves": "gloves_knit",
+   "back": "backpack_hiking",
+   "shoes": "boots_winter",
+   "socks": "socks_wool"
+  }
+ },
+ "explorer": {
+  "label": "Explorer",
+  "for": "any",
+  "tags": [
+   "explorer",
+   "jungle",
+   "safari",
+   "adventure"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#a5966f",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "chinos",
+    "color": "#75684a"
+   },
+   "belt": "belt_leather",
+   "head": "helmet_pith",
+   "back": "bag_messenger",
+   "shoes": "boots_riding",
+   "socks": "socks_wool"
+  }
+ },
+ "archaeologist": {
+  "label": "Archaeologist",
+  "for": "any",
+  "tags": [
+   "explorer",
+   "desert",
+   "adventure",
+   "science"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#b8ab8d",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#6a4a2c"
+   },
+   "bottom": {
+    "item": "chinos",
+    "color": "#6f634b"
+   },
+   "belt": "belt_leather",
+   "head": {
+    "item": "hat_fedora",
+    "color": "#6b563a"
+   },
+   "back": "bag_messenger",
+   "shoes": "boots_hiking",
+   "socks": "socks_wool"
+  }
+ },
+ "homeless": {
+  "label": "Living on the street",
+  "for": "any",
+  "tags": [
+   "street",
+   "poor"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#5c584d"
+   },
+   "mid": {
+    "item": "sweater_worn",
+    "color": "#665d4e"
+   },
+   "outer": {
+    "item": "overcoat",
+    "color": "#575247"
+   },
+   "bottom": "jeans_grimy",
+   "head": {
+    "item": "beanie",
+    "color": "#3a3d40"
+   },
+   "gloves": "gloves_fingerless",
+   "shoes": "sneakers_leather_worn",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#6b665a"
+   }
+  }
+ },
+ "tourist_him": {
+  "label": "Tourist",
+  "for": "male",
+  "tags": [
+   "travel",
+   "summer"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#2f7a83",
+    "pattern": "hibiscus",
+    "pattern_color": "#e8d9b5"
+   },
+   "bottom": {
+    "item": "cargo_shorts",
+    "color": "#b7a47d"
+   },
+   "head": {
+    "item": "fishing_hat",
+    "color": "#c9b68e"
+   },
+   "eyewear": "sunglasses_square",
+   "watch": "watch_smart",
+   "back": {
+    "item": "backpack",
+    "color": "#4a5a52"
+   },
+   "shoes": "sandals_blue"
+  }
+ },
+ "tourist_her": {
+  "label": "Tourist",
+  "for": "female",
+  "tags": [
+   "travel",
+   "summer"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_top",
+    "color": "#e9e4d8"
+   },
+   "bottom": "denim_shorts",
+   "head": "hat_straw_wide",
+   "eyewear": "sunglasses_cateye",
+   "back": {
+    "item": "backpack",
+    "color": "#8a5a42"
+   },
+   "shoes": "sandals"
+  }
+ },
+ "goth_him": {
+  "label": "Goth in a long coat",
+  "for": "male",
+  "tags": [
+   "goth",
+   "alternative"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#17171a"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#141316",
+    "color2": "#1b181d",
+    "color3": "#8f9196"
+   },
+   "bottom": "trousers_chain",
+   "necklace": "necklace_goth",
+   "ring": "rings_silver",
+   "belt": "belt_studded",
+   "shoes": "boots_platform"
+  }
+ },
+ "emo": {
+  "label": "Emo",
+  "for": "any",
+  "tags": [
+   "alternative",
+   "music",
+   "youth"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_tight",
+    "color": "#1a1a1d"
+   },
+   "mid": {
+    "item": "hoodie_zip",
+    "color": "#2a2a30"
+   },
+   "bottom": {
+    "item": "jeans_tight",
+    "color": "#1c1c22"
+   },
+   "belt": "belt_studded",
+   "bracelet": "bracelet_leather",
+   "shoes": {
+    "item": "sneakers_high",
+    "color": "#1b1b1e"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#8c1f2e"
+   }
+  }
+ },
+ "airline_pilot": {
+  "label": "Airline pilot",
+  "for": "any",
+  "tags": [
+   "job",
+   "pilot",
+   "uniform",
+   "travel"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f2f2ef",
+    "tuck": true
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#1a2130"
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#1a2130"
+   },
+   "neckwear": {
+    "item": "tie_silk",
+    "color": "#17181c"
+   },
+   "head": {
+    "item": "cap_uniform",
+    "color": "#1a2130"
+   },
+   "watch": "watch_steel",
+   "shoes": "shoes_oxford",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#17181c"
+   }
+  }
+ },
+ "hippie_him": {
+  "label": "Hippie",
+  "for": "male",
+  "tags": [
+   "sixties",
+   "seventies",
+   "retro"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#d9c9a3",
+    "color2": "#8a4b2a",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#7a5230",
+    "fabric": "suede"
+   },
+   "bottom": "flares_patched",
+   "head": {
+    "item": "headband",
+    "color": "#a5482e"
+   },
+   "necklace": "necklace_beads",
+   "eyewear": "sunglasses_round",
+   "shoes": "sandals"
+  }
+ },
+ "sixties_him": {
+  "label": "Sharp suit of the sixties",
+  "for": "male",
+  "tags": [
+   "sixties",
+   "retro",
+   "formal"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "suit_slim",
+    "color": "#3d4148"
+   },
+   "eyewear": "glasses_browline",
+   "shoes": "boots_chelsea",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1f2126"
+   }
+  }
+ },
+ "nineties_her": {
+  "label": "Nineties",
+  "for": "female",
+  "tags": [
+   "nineties",
+   "retro",
+   "casual"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_tight",
+    "color": "#dfdad0"
+   },
+   "mid": {
+    "item": "flannel_shirt",
+    "color": "#6b2f35"
+   },
+   "bottom": "jeans_washed",
+   "necklace": "choker_lace",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#1b1a1c"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#dedad2"
+   }
+  }
+ },
+ "ringmaster": {
+  "label": "Ringmaster of a circus",
+  "for": "any",
+  "tags": [
+   "stage",
+   "circus"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f0ede4",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#e9e2d0"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#a81f22",
+    "color2": "#17151a",
+    "color3": "#c79a3c"
+   },
+   "bottom": {
+    "item": "riding_breeches",
+    "color": "#1b1b1f"
+   },
+   "neckwear": {
+    "item": "bow_tie_silk",
+    "color": "#15151a"
+   },
+   "head": "hat_top",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#f0eee8"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#17171a"
+   }
+  }
+ },
+ "fortune_teller": {
+  "label": "Fortune teller",
+  "for": "female",
+  "tags": [
+   "stage",
+   "magic",
+   "mystic"
+  ],
+  "wear": {
+   "underwear_top": {
+    "item": "bandeau",
+    "color": "#4a1a2e"
+   },
+   "top": {
+    "item": "blouse_laceup",
+    "color": "#6b2340",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#2c2f55"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#a07d37"
+   },
+   "head": {
+    "item": "headscarf",
+    "color": "#7a2c4e"
+   },
+   "earrings": "earrings_hoops_large",
+   "necklace": "necklace_coin",
+   "bracelet": "bracelet_bangles",
+   "ring": "rings_silver",
+   "shoes": "sandals_strappy"
+  }
+ },
+ "acrobat_him": {
+  "label": "Acrobat",
+  "for": "male",
+  "tags": [
+   "stage",
+   "circus",
+   "sport"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_tight",
+    "color": "#8c1f2e"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#1d2140"
+   },
+   "bracelet": "wristbands",
+   "shoes": {
+    "item": "flats_suede",
+    "color": "#1d2140"
+   }
+  }
+ },
+ "acrobat_her": {
+  "label": "Acrobat",
+  "for": "female",
+  "tags": [
+   "stage",
+   "circus",
+   "sport"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "leotard",
+    "color": "#8c1f2e"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#b98a6a"
+   },
+   "bracelet": "wristbands",
+   "shoes": {
+    "item": "flats_suede",
+    "color": "#8c1f2e"
+   }
+  }
+ },
+ "figure_skater": {
+  "label": "Figure skater",
+  "for": "female",
+  "tags": [
+   "sport",
+   "stage",
+   "winter"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "leotard",
+    "color": "#2d5a86",
+    "fabric": "velvet"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#b88f74"
+   },
+   "shoes": "skates_figure",
+   "bottom": {
+    "item": "skirt_skater",
+    "color": "#2d5a86",
+    "fabric": "georgette",
+    "layer": 34
+   }
+  }
+ },
+ "monster_hunter": {
+  "label": "Hunter of monsters",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "horror",
+   "victorian",
+   "hunter"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#b9b09c",
+    "color2": "#2b2320",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#2b211a"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#3a2a1e",
+    "color2": "#1f1814",
+    "color3": "#8a8478",
+    "fabric": "leather_worn"
+   },
+   "bottom": {
+    "item": "riding_breeches",
+    "color": "#27221f"
+   },
+   "belt": "belt_leather",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#241a14"
+   },
+   "shoes": {
+    "item": "boots_knee",
+    "color": "#231913"
+   },
+   "head": "hat_wide"
+  }
+ },
+ "executioner": {
+  "label": "Executioner",
+  "for": "any",
+  "tags": [
+   "medieval",
+   "villain"
+  ],
+  "wear": {
+   "top": {
+    "item": "compression_shirt",
+    "color": "#1b1a1b",
+    "color2": "#1b1a1b",
+    "color3": "#1b1a1b",
+    "fabric": "linen"
+   },
+   "mid": {
+    "item": "vest_leather",
+    "color": "#1f1815"
+   },
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#1d1b1b"
+   },
+   "head": {
+    "item": "hood_monk",
+    "color": "#131314"
+   },
+   "gloves": "gloves_gauntlet",
+   "belt": {
+    "item": "belt_waist",
+    "color": "#2a1d15"
+   },
+   "shoes": {
+    "item": "boots_medieval",
+    "color": "#1c1614"
+   }
+  }
+ },
+ "cultist": {
+  "label": "Cultist in a hood",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "horror",
+   "religious",
+   "villain"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_hooded",
+    "color": "#3a1216",
+    "color2": "#17120f"
+   },
+   "head": {
+    "item": "hood_monk",
+    "color": "#3a1216"
+   },
+   "necklace": "necklace_goth",
+   "shoes": {
+    "item": "boots_medieval",
+    "color": "#1b1614"
+   }
+  }
+ },
+ "alchemist": {
+  "label": "Alchemist",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "medieval",
+   "science",
+   "craft"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#cfc3a5",
+    "color2": "#4a3a28",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#4a3a2a"
+   },
+   "outer": "apron_leather",
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#3a322b"
+   },
+   "gloves": {
+    "item": "gloves_work",
+    "color": "#4a3424"
+   },
+   "eyewear": "glasses_round",
+   "shoes": "boots_medieval"
+  }
+ },
+ "black_knight": {
+  "label": "Knight in black armour",
+  "for": "any",
+  "tags": [
+   "medieval",
+   "fantasy",
+   "warrior",
+   "armour",
+   "villain"
+  ],
+  "wear": {
+   "top": {
+    "item": "compression_shirt",
+    "color": "#161618"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#161618"
+   },
+   "armor": {
+    "item": "armor_plate",
+    "color": "#22232a"
+   },
+   "head": {
+    "item": "helmet_great",
+    "color": "#22232a"
+   },
+   "back": {
+    "item": "cape_fur",
+    "color": "#17161a",
+    "color2": "#2a0f14"
+   },
+   "gloves": {
+    "item": "gloves_gauntlet",
+    "color": "#1d1d22"
+   },
+   "shoes": {
+    "item": "boots_knee",
+    "color": "#17141a"
+   }
+  }
+ },
+ "crusader": {
+  "label": "Knight with a white mantle",
+  "for": "any",
+  "tags": [
+   "medieval",
+   "warrior",
+   "armour",
+   "history"
+  ],
+  "wear": {
+   "top": {
+    "item": "compression_shirt",
+    "color": "#6b6455"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#57503f"
+   },
+   "armor": {
+    "item": "armor_mail",
+    "color": "#5c6066"
+   },
+   "outer": {
+    "item": "tabard",
+    "color": "#e6e0d2",
+    "print": "cross",
+    "print_color": "#9e1b20"
+   },
+   "head": "helmet_great",
+   "back": {
+    "item": "cape_travel",
+    "color": "#e2dccd"
+   },
+   "belt": "belt_sword",
+   "gloves": "gloves_gauntlet",
+   "shoes": "boots_medieval"
+  }
+ },
+ "herald": {
+  "label": "Herald in a quartered tabard",
+  "for": "any",
+  "tags": [
+   "medieval",
+   "court",
+   "herald",
+   "history",
+   "royal"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#e4dcc8",
+    "color2": "#8d8168"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#3a2f2b"
+   },
+   "outer": {
+    "item": "tabard",
+    "color": "#8e1f26",
+    "color2": "#c79a34",
+    "pattern": "quartered",
+    "print": "arms_lion",
+    "print_color": "#ece2c6"
+   },
+   "shoes": "boots_medieval"
+  }
+ },
+ "squire": {
+  "label": "Squire",
+  "for": "any",
+  "tags": [
+   "medieval",
+   "fantasy",
+   "servant"
+  ],
+  "wear": {
+   "top": {
+    "item": "compression_shirt",
+    "color": "#7a6a4c",
+    "color2": "#7a6a4c",
+    "color3": "#7a6a4c",
+    "fabric": "linen"
+   },
+   "mid": {
+    "item": "vest_leather",
+    "color": "#4a3322"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#4b4034",
+    "fabric": "coat_wool"
+   },
+   "belt": "belt_leather",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#5a4028"
+   },
+   "shoes": "boots_medieval"
+  }
+ },
+ "bard": {
+  "label": "Bard",
+  "for": "any",
+  "tags": [
+   "medieval",
+   "fantasy",
+   "music",
+   "stage"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#e2d6b8",
+    "color2": "#7a2c2a",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#7a2c2a",
+    "fabric": "velvet"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#3b3a4a"
+   },
+   "back": {
+    "item": "cape_travel",
+    "color": "#2f4a4e"
+   },
+   "belt": "belt_leather",
+   "ring": "ring_signet",
+   "shoes": "boots_medieval",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#4a4238"
+   }
+  }
+ },
+ "duelist": {
+  "label": "Duelist with a short cloak",
+  "for": "any",
+  "tags": [
+   "history",
+   "fantasy",
+   "swashbuckler",
+   "renaissance"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#ece4d2",
+    "color2": "#2a2a30",
+    "tuck": true
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#2f2430",
+    "color2": "#6f6b76"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#2a2b34",
+    "color2": "#2a2b34"
+   },
+   "belt": "belt_sword_noble",
+   "back": {
+    "item": "cape_travel",
+    "color": "#26395a"
+   },
+   "gloves": "gloves_gauntlet",
+   "shoes": "boots_knee",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#26262c"
+   }
+  }
+ },
+ "town_beggar": {
+  "label": "Beggar",
+  "for": "any",
+  "tags": [
+   "medieval",
+   "poor"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "tunic_viking",
+    "color": "#6a5c46"
+   },
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#564a3a"
+   },
+   "head": {
+    "item": "hood_monk",
+    "color": "#57493a"
+   },
+   "bracelet": "arm_bandage",
+   "shoes": "sandals"
+  }
+ },
+ "gravedigger": {
+  "label": "Gravedigger",
+  "for": "any",
+  "tags": [
+   "medieval",
+   "horror",
+   "worker"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_henley_grey",
+    "color": "#7a7567",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#2f2c29"
+   },
+   "outer": {
+    "item": "overcoat",
+    "color": "#3a352e"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#35312b"
+   },
+   "head": {
+    "item": "cap_flat",
+    "color": "#35312b"
+   },
+   "gloves": "gloves_work",
+   "shoes": {
+    "item": "boots_rain",
+    "color": "#211e1b"
+   }
+  }
+ },
+ "fire_mage": {
+  "label": "Mage of fire",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "magic"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#6e1a14",
+    "color2": "#c9812a"
+   },
+   "back": {
+    "item": "cape_travel",
+    "color": "#3a1512"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#2a1a14"
+   },
+   "shoes": "boots_medieval"
+  }
+ },
+ "ice_mage": {
+  "label": "Mage of ice",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "magic",
+   "winter"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#9fb8c9",
+    "color2": "#e8eef2"
+   },
+   "back": {
+    "item": "cape_fur",
+    "color": "#d5dde2",
+    "color2": "#7d95a6"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#6d808e"
+   },
+   "shoes": {
+    "item": "boots_fur",
+    "color": "#c7ccce"
+   }
+  }
+ },
+ "healer": {
+  "label": "Healer",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "medieval",
+   "medic"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#d6cdb4",
+    "color2": "#6f7a55"
+   },
+   "outer": {
+    "item": "apron_leather",
+    "color": "#a4926c",
+    "fabric": "linen"
+   },
+   "back": "bag_canvas",
+   "bracelet": "bracelet_leather",
+   "shoes": "sandals"
+  }
+ },
+ "amazon": {
+  "label": "Warrior in leather",
+  "for": "female",
+  "tags": [
+   "fantasy",
+   "history",
+   "greek",
+   "warrior"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_tight",
+    "color": "#6b4a2f",
+    "fabric": "linen"
+   },
+   "bottom": {
+    "item": "skirt_pleated",
+    "color": "#5b3a24",
+    "fabric": "leather_worn"
+   },
+   "armor": "armor_leather",
+   "gloves": "gloves_gauntlet",
+   "bracelet": "bracelet_spiral",
+   "shoes": "sandals_gladiator"
+  }
+ },
+ "egyptian_him": {
+  "label": "Man of ancient Egypt",
+  "for": "male",
+  "tags": [
+   "history",
+   "egyptian"
+  ],
+  "wear": {
+   "bottom": {
+    "item": "skirt_pleated",
+    "color": "#ece4d0",
+    "fabric": "linen"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#b08a35"
+   },
+   "necklace": "necklace_gold",
+   "bracelet": "bracelet_cuff_gold",
+   "shoes": "sandals_gladiator"
+  }
+ },
+ "egyptian_her": {
+  "label": "Woman of ancient Egypt",
+  "for": "female",
+  "tags": [
+   "history",
+   "egyptian"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_fluted",
+    "color": "#ece4d0",
+    "fabric": "linen"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#7d6a3c"
+   },
+   "necklace": "necklace_beads",
+   "bracelet": "bracelet_spiral",
+   "earrings": "earrings_hoops",
+   "shoes": "sandals_gladiator"
+  }
+ },
+ "pharaoh": {
+  "label": "Pharaoh",
+  "for": "male",
+  "tags": [
+   "history",
+   "egyptian",
+   "royal"
+  ],
+  "wear": {
+   "belt": {
+    "item": "belt_waist",
+    "color": "#b08a35"
+   },
+   "head": "hat_nemes",
+   "necklace": "necklace_gold",
+   "bracelet": "bracelet_cuff_gold",
+   "shoes": "sandals_gladiator",
+   "bottom": {
+    "item": "skirt_pleated",
+    "color": "#ece3cc",
+    "fabric": "linen"
+   }
+  }
+ },
+ "pharaoh_her": {
+  "label": "Queen of the Nile",
+  "for": "female",
+  "tags": [
+   "history",
+   "egyptian",
+   "royal"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_fluted",
+    "color": "#ece3cc",
+    "fabric": "linen"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#b08a35"
+   },
+   "head": "tiara",
+   "necklace": "necklace_gold",
+   "bracelet": "bracelet_cuff_gold",
+   "earrings": "earrings_hoops_large",
+   "shoes": "sandals_gladiator"
+  }
+ },
+ "steppe_rider": {
+  "label": "Rider of the steppe",
+  "for": "any",
+  "tags": [
+   "history",
+   "mongolian",
+   "warrior",
+   "nomad"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#5a3524",
+    "color2": "#b08a45"
+   },
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#3a2e26"
+   },
+   "belt": "belt_sword",
+   "armor": "armor_leather",
+   "head": "hat_sherpa",
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#4a3222"
+   }
+  }
+ },
+ "chieftain": {
+  "label": "Chieftain in woven cloth",
+  "for": "any",
+  "tags": [
+   "history",
+   "african",
+   "royal"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#b8862f",
+    "color2": "#1f3d2b",
+    "pattern": "aztec",
+    "pattern_color": "#7a1f1a",
+    "pattern_color2": "#1c1a18"
+   },
+   "necklace": "necklace_beads",
+   "bracelet": "bracelet_cuff_gold",
+   "shoes": "sandals"
+  }
+ },
+ "android_worker": {
+  "label": "Android in service",
+  "for": "any",
+  "tags": [
+   "sci-fi",
+   "robot"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#c9ccce"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#3a3f46"
+   },
+   "shoes": {
+    "item": "boots_scifi",
+    "color": "#d5d7d8"
+   }
+  }
+ },
+ "colonist": {
+  "label": "Settler on another world",
+  "for": "any",
+  "tags": [
+   "sci-fi",
+   "space",
+   "worker"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#8a7f6b"
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#4d4a40",
+    "fabric": "canvas"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#5a5444"
+   },
+   "belt": "belt_canvas",
+   "gloves": "gloves_work",
+   "eyewear": "goggles_safety",
+   "shoes": "boots_tactical_scifi"
+  }
+ },
+ "corpo_him": {
+  "label": "Executive of the future",
+  "for": "male",
+  "tags": [
+   "cyberpunk",
+   "business",
+   "formal"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#121317"
+   },
+   "outer": {
+    "item": "blazer",
+    "color": "#1a1c23"
+   },
+   "bottom": {
+    "item": "trousers_tuxedo",
+    "color": "#15161a"
+   },
+   "watch": "watch_smart",
+   "ring": "ring_band",
+   "shoes": "shoes_oxford"
+  }
+ },
+ "corpo_her": {
+  "label": "Executive of the future",
+  "for": "female",
+  "tags": [
+   "cyberpunk",
+   "business",
+   "formal"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#121317"
+   },
+   "outer": {
+    "item": "jacket_women",
+    "color": "#1d1f28"
+   },
+   "bottom": {
+    "item": "skirt_pencil_slit",
+    "color": "#15161a"
+   },
+   "earrings": "earrings_punk",
+   "watch": "watch_smart",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#17171a"
+   },
+   "shoes": {
+    "item": "heels_pump",
+    "color": "#15151a"
+   }
+  }
+ },
+ "netrunner_him": {
+  "label": "Hacker of the future",
+  "for": "male",
+  "tags": [
+   "cyberpunk",
+   "tech"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#15161b"
+   },
+   "outer": {
+    "item": "windbreaker",
+    "color": "#262a36",
+    "color2": "#1c1f29"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#1b1c21"
+   },
+   "eyewear": "glasses_angular",
+   "head": "headset",
+   "gloves": "gloves_fingerless",
+   "shoes": "boots_tactical_scifi"
+  }
+ },
+ "netrunner_her": {
+  "label": "Hacker of the future",
+  "for": "female",
+  "tags": [
+   "cyberpunk",
+   "tech"
+  ],
+  "wear": {
+   "top": {
+    "item": "top_highneck",
+    "color": "#15161b"
+   },
+   "outer": {
+    "item": "bomber_jacket",
+    "color": "#3a2a5a"
+   },
+   "bottom": "leggings_leather",
+   "eyewear": "glasses_angular",
+   "head": "headset",
+   "gloves": "gloves_fingerless",
+   "shoes": "boots_platform"
+  }
+ },
+ "streamer": {
+  "label": "Streamer",
+  "for": "any",
+  "tags": [
+   "tech",
+   "modern",
+   "casual"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_oversized",
+    "color": "#2a2b35"
+   },
+   "bottom": {
+    "item": "joggers",
+    "color": "#1f2026"
+   },
+   "head": "headset_gaming",
+   "watch": "watch_smart",
+   "shoes": "sneakers_slipon",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#e9e7e0"
+   }
+  }
+ },
+ "barista": {
+  "label": "Barista",
+  "for": "any",
+  "tags": [
+   "job",
+   "shop"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#e8e4da"
+   },
+   "outer": {
+    "item": "apron_leather",
+    "color": "#2f3a34",
+    "fabric": "canvas"
+   },
+   "bottom": {
+    "item": "jeans",
+    "color": "#2d3340"
+   },
+   "head": {
+    "item": "beanie",
+    "color": "#3a3532"
+   },
+   "watch": "watch_leather",
+   "shoes": "sneakers_canvas_worn",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#d9d6cd"
+   }
+  }
+ },
+ "hairdresser": {
+  "label": "Hairdresser",
+  "for": "any",
+  "tags": [
+   "job",
+   "shop",
+   "beauty"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#18191c"
+   },
+   "outer": {
+    "item": "apron_leather",
+    "color": "#23242a",
+    "fabric": "canvas"
+   },
+   "bottom": {
+    "item": "jeans_tight",
+    "color": "#1b1c21"
+   },
+   "watch": "watch_steel",
+   "shoes": "sneakers_low",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1b1b1e"
+   }
+  }
+ },
+ "carpenter": {
+  "label": "Carpenter",
+  "for": "any",
+  "tags": [
+   "job",
+   "worker",
+   "craft"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#b9ac90"
+   },
+   "mid": {
+    "item": "flannel_shirt",
+    "color": "#4d6272"
+   },
+   "bottom": "jeans_washed",
+   "belt": "belt_tools",
+   "eyewear": "goggles_safety",
+   "gloves": "gloves_work",
+   "shoes": "boots_hiking",
+   "socks": "socks_wool"
+  }
+ },
+ "electrician": {
+  "label": "Electrician",
+  "for": "any",
+  "tags": [
+   "job",
+   "worker"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#34465c"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#2b2f36"
+   },
+   "belt": "belt_tools",
+   "head": "helmet_hardhat_white",
+   "gloves": "gloves_work",
+   "shoes": {
+    "item": "boots_hiking",
+    "color": "#2b2420"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#2b2f36"
+   }
+  }
+ },
+ "welder": {
+  "label": "Welder",
+  "for": "any",
+  "tags": [
+   "job",
+   "worker"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#4b4e52"
+   },
+   "outer": "apron_leather",
+   "bottom": {
+    "item": "jeans",
+    "color": "#3a4252"
+   },
+   "gloves": "gloves_work",
+   "eyewear": "goggles_safety",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#3a2a1c"
+   },
+   "socks": "socks_wool"
+  }
+ },
+ "road_worker": {
+  "label": "Road worker",
+  "for": "any",
+  "tags": [
+   "job",
+   "worker",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#5a646c"
+   },
+   "outer": "vest_hivis",
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#2f3a4c"
+   },
+   "head": "helmet_hardhat",
+   "gloves": "gloves_work",
+   "shoes": "boots_hiking",
+   "socks": "socks_wool"
+  }
+ },
+ "beekeeper": {
+  "label": "Beekeeper",
+  "for": "any",
+  "tags": [
+   "job",
+   "farm",
+   "outdoor"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "overalls_denim",
+    "color": "#dcd5c0"
+   },
+   "head": "hat_straw_wide",
+   "gloves": "gloves_work",
+   "shoes": "boots_rain"
+  }
+ },
+ "veterinarian": {
+  "label": "Vet",
+  "for": "any",
+  "tags": [
+   "job",
+   "medic",
+   "animal"
+  ],
+  "wear": {
+   "top": {
+    "item": "scrubs_top",
+    "color": "#3f6f66"
+   },
+   "outer": "lab_coat_open",
+   "bottom": {
+    "item": "scrubs_trousers",
+    "color": "#3f6f66"
+   },
+   "neckwear": "stethoscope",
+   "shoes": "clogs",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#e4e1d9"
+   }
+  }
+ },
+ "dj": {
+  "label": "DJ",
+  "for": "any",
+  "tags": [
+   "music",
+   "stage",
+   "club"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_oversized",
+    "color": "#17171b"
+   },
+   "mid": {
+    "item": "hoodie_zip",
+    "color": "#2f3038"
+   },
+   "bottom": "jeans_grey",
+   "head": "headphones",
+   "necklace": "necklace_curb",
+   "shoes": {
+    "item": "sneakers_high",
+    "color": "#efece6"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#efece6"
+   }
+  }
+ },
+ "rapper": {
+  "label": "Rapper",
+  "for": "male",
+  "tags": [
+   "music",
+   "stage",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_oversized",
+    "color": "#ece9e2"
+   },
+   "outer": {
+    "item": "puffer_jacket",
+    "color": "#17181c"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#2a2b30"
+   },
+   "head": {
+    "item": "cap_baseball",
+    "color": "#17181c"
+   },
+   "necklace": "necklace_curb",
+   "watch": "watch_steel",
+   "ring": "rings_silver",
+   "shoes": {
+    "item": "sneakers_high",
+    "color": "#efece6"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#efece6"
+   }
+  }
+ },
+ "rapper_her": {
+  "label": "Rapper",
+  "for": "female",
+  "tags": [
+   "music",
+   "stage",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "crop_top",
+    "color": "#ece9e2"
+   },
+   "outer": {
+    "item": "puffer_jacket",
+    "color": "#7a1f2a"
+   },
+   "bottom": {
+    "item": "joggers",
+    "color": "#17181c"
+   },
+   "earrings": "earrings_hoops_large",
+   "necklace": "necklace_curb",
+   "ring": "rings_silver",
+   "shoes": "sneakers_chunky",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#efece6"
+   }
+  }
+ },
+ "pop_star": {
+  "label": "Pop star",
+  "for": "female",
+  "tags": [
+   "music",
+   "stage",
+   "party"
+  ],
+  "wear": {
+   "one_piece": "dress_studded_grey",
+   "earrings": "earrings_drop",
+   "bracelet": "bracelet_bangles",
+   "shoes": {
+    "item": "boots_knee",
+    "color": "#1b1a1e"
+   }
+  }
+ },
+ "musician_street": {
+  "label": "Street musician",
+  "for": "any",
+  "tags": [
+   "music",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_henley_grey",
+    "color": "#7a7264"
+   },
+   "outer": {
+    "item": "field_jacket",
+    "color": "#5d5140"
+   },
+   "bottom": "jeans_washed",
+   "head": {
+    "item": "hat_trilby",
+    "color": "#4b3a2c"
+   },
+   "bracelet": "bracelet_leather",
+   "shoes": "boots_hiking",
+   "socks": "socks_wool"
+  }
+ },
+ "hiphop_dancer": {
+  "label": "Hip-hop dancer",
+  "for": "any",
+  "tags": [
+   "dance",
+   "street"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt_oversized",
+    "color": "#b8342a"
+   },
+   "bottom": {
+    "item": "joggers",
+    "color": "#1d1e23"
+   },
+   "head": "beanie_slouch",
+   "bracelet": "wristbands",
+   "shoes": {
+    "item": "sneakers_high",
+    "color": "#ece9e2"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#ece9e2"
+   }
+  }
+ },
+ "golfer": {
+  "label": "Golfer",
+  "for": "any",
+  "tags": [
+   "sport"
+  ],
+  "wear": {
+   "top": {
+    "item": "polo_shirt",
+    "color": "#dfe6e2",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "chinos",
+    "color": "#b7a583"
+   },
+   "head": {
+    "item": "cap_baseball",
+    "color": "#f0eee8"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#f0eee8"
+   },
+   "belt": "belt_leather",
+   "shoes": "shoes_brogue",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#ece9e2"
+   }
+  }
+ },
+ "baseball_player": {
+  "label": "Baseball player",
+  "for": "any",
+  "tags": [
+   "sport",
+   "team"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_henley_grey",
+    "color": "#e9e6de"
+   },
+   "bottom": {
+    "item": "football_pants",
+    "color": "#e9e6de"
+   },
+   "belt": "belt_leather_black",
+   "head": {
+    "item": "cap_baseball",
+    "color": "#1d3158"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#6a4224"
+   },
+   "shoes": {
+    "item": "sneakers_running",
+    "color": "#1c1d22"
+   },
+   "socks": "socks_football"
+  }
+ },
+ "snow_sniper": {
+  "label": "Sniper in the snow",
+  "for": "any",
+  "tags": [
+   "military",
+   "winter"
+  ],
+  "wear": {
+   "mid": {
+    "item": "sweater_turtle",
+    "color": "#5a5d58"
+   },
+   "outer": {
+    "item": "windbreaker",
+    "color": "#dfe1de",
+    "color2": "#d3d6d2"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#d5d7d3"
+   },
+   "head": {
+    "item": "hood_monk",
+    "color": "#dfe1de"
+   },
+   "mask": {
+    "item": "bandana_mask",
+    "color": "#e4e5e2"
+   },
+   "gloves": "gloves_tactical",
+   "shoes": "boots_winter",
+   "socks": "socks_wool"
+  }
+ },
+ "sniper": {
+  "label": "Sniper in camouflage",
+  "for": "any",
+  "tags": [
+   "military",
+   "soldier",
+   "tactical"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#4d5038"
+   },
+   "outer": {
+    "item": "field_jacket",
+    "color": "#4a4c34",
+    "pattern": "camo_woodland"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#44462f",
+    "pattern": "camo_woodland"
+   },
+   "head": {
+    "item": "hood_monk",
+    "color": "#45472f"
+   },
+   "mask": {
+    "item": "bandana_mask",
+    "color": "#3f4129"
+   },
+   "gloves": "gloves_tactical",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#4a3a28"
+   },
+   "socks": "socks_wool"
+  }
+ },
+ "spec_ops_night": {
+  "label": "Night operation",
+  "for": "any",
+  "tags": [
+   "military",
+   "police",
+   "tactical",
+   "stealth"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#17181b"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#1a1b1f"
+   },
+   "armor": "armor_vest_black",
+   "mask": "balaclava",
+   "head": "headset",
+   "gloves": "gloves_tactical",
+   "belt": "belt_duty",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#151517"
+   }
+  }
+ },
+ "general": {
+  "label": "General in dress uniform",
+  "for": "any",
+  "tags": [
+   "military",
+   "officer",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#e9e6da",
+    "tuck": true
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#2f3a34"
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#2f3a34"
+   },
+   "neckwear": {
+    "item": "tie_silk",
+    "color": "#17181c"
+   },
+   "necklace": "medal_ribbon",
+   "head": {
+    "item": "cap_uniform",
+    "color": "#2f3a34"
+   },
+   "shoes": "shoes_oxford",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1b1c1f"
+   }
+  }
+ },
+ "dictator": {
+  "label": "Ruler in uniform",
+  "for": "any",
+  "tags": [
+   "military",
+   "villain",
+   "officer"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#17171a"
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#26272c"
+   },
+   "bottom": {
+    "item": "riding_breeches",
+    "color": "#26272c"
+   },
+   "necklace": "medal_ribbon",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#131315"
+   },
+   "belt": "belt_leather_black",
+   "head": {
+    "item": "cap_uniform",
+    "color": "#1b1c20"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#131315"
+   }
+  }
+ },
+ "blazer_turtleneck": {
+  "label": "Turtleneck and blazer",
+  "for": "male",
+  "tags": [
+   "city",
+   "business",
+   "creative"
+  ],
+  "wear": {
+   "mid": {
+    "item": "sweater_turtle",
+    "color": "#1b1c20"
+   },
+   "outer": {
+    "item": "blazer",
+    "color": "#5a5348"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#26272b"
+   },
+   "eyewear": "glasses_round",
+   "watch": "watch_steel",
+   "shoes": "boots_chelsea",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1b1c20"
+   }
+  }
+ },
+ "basketball_her": {
+  "label": "Basketball",
+  "for": "female",
+  "tags": [
+   "sport",
+   "team"
+  ],
+  "wear": {
+   "top": {
+    "item": "jersey_basketball",
+    "color": "#1f4a86",
+    "print": "number",
+    "print_text": "9",
+    "print_color": "#f2f1ec"
+   },
+   "bottom": {
+    "item": "swim_shorts_blue",
+    "color": "#1f4a86"
+   },
+   "bracelet": "wristbands_sport",
+   "shoes": "basketball_sneakers",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#efeeea"
+   }
+  }
+ },
+ "footballer_her": {
+  "label": "Football",
+  "for": "female",
+  "tags": [
+   "sport",
+   "team",
+   "soccer"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#a3242c",
+    "print": "number",
+    "print_text": "11",
+    "print_color": "#ecebe6"
+   },
+   "bottom": {
+    "item": "swim_shorts_blue",
+    "color": "#ecebe6"
+   },
+   "socks": "socks_football",
+   "shoes": {
+    "item": "sneakers_running",
+    "color": "#1b1c20"
+   }
+  }
+ },
+ "tennis_him": {
+  "label": "Tennis",
+  "for": "male",
+  "tags": [
+   "sport",
+   "summer"
+  ],
+  "wear": {
+   "top": {
+    "item": "polo_shirt",
+    "color": "#efeeea"
+   },
+   "bottom": {
+    "item": "swim_shorts_blue",
+    "color": "#efeeea"
+   },
+   "head": "sweatband",
+   "bracelet": "wristbands_sport",
+   "held": "tennis_racket",
+   "shoes": "shoes_tennis",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#efeeea"
+   }
+  }
+ },
+ "swimmer_him": {
+  "label": "Swimmer",
+  "for": "male",
+  "tags": [
+   "sport",
+   "pool",
+   "swim"
+  ],
+  "wear": {
+   "bottom": {
+    "item": "swim_shorts_blue",
+    "color": "#1a2540"
+   },
+   "head": "swim_cap",
+   "eyewear": "goggles_swim"
+  }
+ },
+ "surfer_her": {
+  "label": "Surfer in a wetsuit",
+  "for": "female",
+  "tags": [
+   "sport",
+   "beach",
+   "swim"
+  ],
+  "wear": {
+   "one_piece": "wetsuit"
+  }
+ },
+ "fighter_her": {
+  "label": "Mixed fighting",
+  "for": "female",
+  "tags": [
+   "sport",
+   "fight"
+  ],
+  "wear": {
+   "top": {
+    "item": "rash_guard",
+    "color": "#22252c"
+   },
+   "bottom": {
+    "item": "bike_shorts",
+    "color": "#17181b"
+   },
+   "gloves": {
+    "item": "gloves_mma",
+    "color": "#17181b"
+   }
+  }
+ },
+ "rider_him": {
+  "label": "Horse rider",
+  "for": "male",
+  "tags": [
+   "sport",
+   "riding",
+   "outdoor"
+  ],
+  "wear": {
+   "top": {
+    "item": "polo_shirt",
+    "color": "#2b3a55",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "riding_breeches",
+    "color": "#d5cbb5"
+   },
+   "belt": "belt_leather",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#2a201a"
+   },
+   "head": "helmet_riding",
+   "shoes": "boots_riding"
+  }
+ },
+ "magician_her": {
+  "label": "Stage magician",
+  "for": "female",
+  "tags": [
+   "stage",
+   "magic",
+   "formal"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f2f1ec",
+    "tuck": true
+   },
+   "outer": {
+    "item": "jacket_dinner",
+    "color": "#17171b"
+   },
+   "bottom": {
+    "item": "trousers_tuxedo",
+    "color": "#17171b"
+   },
+   "neckwear": "bow_tie_silk",
+   "back": {
+    "item": "cape_red",
+    "color": "#1a1a1f",
+    "color2": "#7a1722"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#f0eee8"
+   },
+   "head": "hat_top",
+   "shoes": {
+    "item": "heels_pump",
+    "color": "#15151a"
+   }
+  }
+ },
+ "pop_star_him": {
+  "label": "Pop star",
+  "for": "male",
+  "tags": [
+   "music",
+   "stage",
+   "party"
+  ],
+  "wear": {
+   "top": "shirt_black_casual",
+   "outer": {
+    "item": "bomber_jacket",
+    "color": "#b9b4c4",
+    "fabric": "satin"
+   },
+   "bottom": {
+    "item": "trousers_tuxedo",
+    "color": "#17171b"
+   },
+   "earrings": "earrings_studs",
+   "necklace": "necklace_curb",
+   "ring": "rings_silver",
+   "shoes": "boots_chelsea",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#17171b"
+   }
+  }
+ },
+ "punk_her": {
+  "label": "Punk",
+  "for": "female",
+  "tags": [
+   "punk",
+   "music",
+   "street"
+  ],
+  "wear": {
+   "top": "tshirt_rock",
+   "outer": "leather_jacket",
+   "bottom": "skirt_plaid_red",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#17171a"
+   },
+   "belt": "belt_studded",
+   "necklace": "choker_lace",
+   "bracelet": "bracelet_leather",
+   "piercing": "piercing_nose_ring",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#17171a"
+   }
+  }
+ },
+ "grunge_her_dark": {
+  "label": "Dark flannel",
+  "for": "female",
+  "tags": [
+   "street",
+   "horror"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_wrinkled",
+    "color": "#3a3936"
+   },
+   "mid": {
+    "item": "flannel_shirt",
+    "color": "#3a2f35"
+   },
+   "bottom": "jeans_grimy",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#1b1a1c"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#33312f"
+   }
+  }
+ },
+ "kimono_her": {
+  "label": "Kimono",
+  "for": "female",
+  "tags": [
+   "japanese",
+   "history",
+   "formal"
+  ],
+  "wear": {
+   "one_piece": "kimono",
+   "shoes": "sandals"
+  }
+ },
+ "ronin": {
+  "label": "Wandering swordsman",
+  "for": "any",
+  "tags": [
+   "japanese",
+   "history",
+   "warrior"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "yukata",
+    "color": "#2b2e36",
+    "color2": "#5a4632"
+   },
+   "belt": "belt_katana",
+   "head": {
+    "item": "hat_straw_wide",
+    "color": "#8a744c"
+   },
+   "shoes": "sandals"
+  }
+ },
+ "kimono_him": {
+  "label": "Yukata",
+  "for": "male",
+  "tags": [
+   "japanese",
+   "history",
+   "summer"
+  ],
+  "wear": {
+   "one_piece": "yukata",
+   "shoes": "sandals"
+  }
+ },
+ "hipster": {
+  "label": "Hipster",
+  "for": "male",
+  "tags": [
+   "city",
+   "casual"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#d8d4c8"
+   },
+   "mid": {
+    "item": "flannel_shirt",
+    "color": "#7a3a2a"
+   },
+   "bottom": {
+    "item": "jeans_tight",
+    "color": "#2c3240"
+   },
+   "head": {
+    "item": "beanie",
+    "color": "#4b4f4a"
+   },
+   "eyewear": "glasses_classic",
+   "watch": "watch_leather",
+   "shoes": "boots_hiking",
+   "socks": "socks_wool"
+  }
+ },
+ "warlord_furs": {
+  "label": "Warlord in furs and iron",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "warrior",
+   "north",
+   "wild",
+   "orc"
+  ],
+  "wear": {
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#33281e"
+   },
+   "armor": {
+    "item": "armor_cuirass",
+    "color": "#57534d",
+    "color2": "#6d5638",
+    "color3": "#2a1c12"
+   },
+   "belt": "belt_sword",
+   "gloves": {
+    "item": "gloves_gauntlet",
+    "color": "#33241a"
+   },
+   "back": {
+    "item": "cape_fur",
+    "color": "#2a221b",
+    "color2": "#3a2c20",
+    "color3": "#54432f"
+   },
+   "necklace": "necklace_beads",
+   "shoes": {
+    "item": "boots_fur",
+    "color": "#4a3a2a"
+   }
+  }
+ },
+ "academy_her": {
+  "label": "Academy uniform",
+  "for": "female",
+  "tags": [
+   "university",
+   "academy",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f1f0ec",
+    "tuck": true
+   },
+   "outer": {
+    "item": "jacket_women",
+    "color": "#1f2a4a"
+   },
+   "bottom": {
+    "item": "skirt_midi",
+    "color": "#3a4152"
+   },
+   "neckwear": {
+    "item": "tie_silk",
+    "color": "#6a1f2a"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#1c1d24"
+   },
+   "shoes": "shoes_loafer"
+  }
+ },
+ "academy_him": {
+  "label": "Academy uniform",
+  "for": "male",
+  "tags": [
+   "university",
+   "academy",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f1f0ec",
+    "tuck": true
+   },
+   "outer": {
+    "item": "blazer",
+    "color": "#1f2a4a"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#4a4e57"
+   },
+   "neckwear": {
+    "item": "tie_silk",
+    "color": "#6a1f2a"
+   },
+   "shoes": "shoes_loafer",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1f2433"
+   }
+  }
+ },
+ "space_princess": {
+  "label": "Princess of a star empire",
+  "for": "female",
+  "tags": [
+   "sci-fi",
+   "space",
+   "royal"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_fluted",
+    "color": "#dfe5ec",
+    "fabric": "satin"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#b4bac3"
+   },
+   "head": "tiara",
+   "earrings": {
+    "item": "earrings_drop",
+    "color": "#c9ced6",
+    "color2": "#9fd0e6"
+   },
+   "bracelet": {
+    "item": "bracelet_spiral",
+    "color": "#c9ced6"
+   },
+   "shoes": {
+    "item": "heels_pump",
+    "color": "#cfd5dc"
+   }
+  }
+ },
+ "space_prince": {
+  "label": "Prince of a star empire",
+  "for": "male",
+  "tags": [
+   "sci-fi",
+   "space",
+   "royal"
+  ],
+  "wear": {
+   "top": {
+    "item": "turtleneck_tight",
+    "color": "#e4e2da"
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#e4e2da",
+    "color2": "#c2a45a"
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#20252f"
+   },
+   "back": {
+    "item": "cape_travel",
+    "color": "#27314a"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#e4e2da"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#17181c"
+   }
+  }
+ },
+ "plague_doctor": {
+  "label": "Plague doctor",
+  "for": "any",
+  "tags": [
+   "history",
+   "medieval",
+   "horror",
+   "medic"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#1d1c1d"
+   },
+   "outer": {
+    "item": "long_coat",
+    "color": "#17161a",
+    "fabric": "leather_worn"
+   },
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#1b1a1c"
+   },
+   "head": "hat_wide",
+   "mask": "mask_plague",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#17171a"
+   },
+   "belt": "belt_leather_black",
+   "back": {
+    "item": "bag_messenger",
+    "color": "#2c1f17"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#15110f"
+   }
+  }
+ },
+ "grave_guard": {
+  "label": "Guard from the grave",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "horror",
+   "undead",
+   "warrior"
+  ],
+  "wear": {
+   "top": {
+    "item": "compression_shirt",
+    "color": "#3d382f",
+    "color2": "#3d382f",
+    "color3": "#3d382f",
+    "fabric": "linen"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#2e2a24",
+    "fabric": "canvas"
+   },
+   "armor": {
+    "item": "armor_mail",
+    "color": "#5c4f42",
+    "color2": "#6a5a3c"
+   },
+   "head": {
+    "item": "helmet_nasal",
+    "color": "#5b5048"
+   },
+   "belt": "belt_sword",
+   "back": {
+    "item": "cape_travel",
+    "color": "#3a332b"
+   },
+   "shoes": {
+    "item": "boots_medieval",
+    "color": "#2e2419"
+   }
+  }
+ },
+ "skeleton_king": {
+  "label": "King of the dead",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "horror",
+   "undead",
+   "royal"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#4e4738",
+    "color2": "#6d5a2f"
+   },
+   "armor": {
+    "item": "armor_cuirass",
+    "color": "#6a6455",
+    "color2": "#7d6431",
+    "color3": "#241a12"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#2a2723"
+   },
+   "back": {
+    "item": "cape_fur",
+    "color": "#2c1c24",
+    "color2": "#1f1a19",
+    "color3": "#3a332c"
+   },
+   "head": {
+    "item": "crown_gold",
+    "color": "#a08a50"
+   },
+   "belt": "belt_sword_noble"
+  }
+ },
+ "demon_lord": {
+  "label": "Lord of the underworld",
+  "for": "male",
+  "tags": [
+   "fantasy",
+   "villain",
+   "royal",
+   "dark"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#17171a",
+    "color2": "#5a1216"
+   },
+   "armor": {
+    "item": "armor_cuirass",
+    "color": "#1f1e23",
+    "color2": "#7a4a24",
+    "color3": "#1a1210"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#161517",
+    "color3": "#2a2a2e",
+    "color2": "#161517"
+   },
+   "back": {
+    "item": "cape_red",
+    "color": "#141215",
+    "color2": "#6a1218"
+   },
+   "belt": "belt_sword_noble",
+   "gloves": {
+    "item": "gloves_gauntlet",
+    "color": "#1b1719"
+   },
+   "shoes": {
+    "item": "boots_knee",
+    "color": "#15110f"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#17161a"
+   }
+  }
+ },
+ "demon_queen": {
+  "label": "Queen of the underworld",
+  "for": "female",
+  "tags": [
+   "fantasy",
+   "villain",
+   "royal",
+   "dark"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_medieval",
+    "color": "#1a1216",
+    "color2": "#5a1216",
+    "fabric": "velvet"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#7a5a2a"
+   },
+   "back": {
+    "item": "cape_red",
+    "color": "#141215",
+    "color2": "#6a1218"
+   },
+   "necklace": "necklace_coin",
+   "earrings": {
+    "item": "earrings_drop",
+    "color": "#b98a3a",
+    "color2": "#a01820"
+   },
+   "ring": "ring_signet",
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#131110"
+   }
+  }
+ },
+ "vampire_queen": {
+  "label": "Queen of the night",
+  "for": "female",
+  "tags": [
+   "fantasy",
+   "villain",
+   "royal",
+   "dark",
+   "vampire"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_medieval",
+    "color": "#2a0a10",
+    "color2": "#141214",
+    "fabric": "velvet"
+   },
+   "back": {
+    "item": "cape_red",
+    "color": "#121114",
+    "color2": "#5a1016"
+   },
+   "head": {
+    "item": "tiara",
+    "color": "#2a2a2e"
+   },
+   "necklace": "necklace_goth",
+   "earrings": {
+    "item": "earrings_drop",
+    "color": "#b9bcc2",
+    "color2": "#8a1018"
+   },
+   "gloves": {
+    "item": "gloves_long",
+    "color": "#121114"
+   },
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#131110"
+   }
+  }
+ },
+ "elf_queen": {
+  "label": "Queen of the elves",
+  "for": "female",
+  "tags": [
+   "fantasy",
+   "royal",
+   "forest",
+   "elf"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "gown_fluted",
+    "color": "#cfd6c8",
+    "fabric": "satin"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#a08a4a"
+   },
+   "back": {
+    "item": "cape_travel",
+    "color": "#6d7f6a",
+    "color2": "#c9c2ae"
+   },
+   "head": {
+    "item": "tiara",
+    "color": "#d8c07a"
+   },
+   "earrings": {
+    "item": "earrings_drop",
+    "color": "#d8c07a",
+    "color2": "#9fd0c2"
+   },
+   "bracelet": {
+    "item": "bracelet_spiral",
+    "color": "#d8c07a"
+   },
+   "shoes": {
+    "item": "sandals_strappy",
+    "color": "#a08a5a"
+   }
+  }
+ },
+ "elf_prince": {
+  "label": "Prince of the elves",
+  "for": "male",
+  "tags": [
+   "fantasy",
+   "royal",
+   "forest",
+   "elf"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#dcd8c8",
+    "color2": "#8f8a74",
+    "tuck": true
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#2f4a3a",
+    "color2": "#c9c4b0"
+   },
+   "bottom": {
+    "item": "leggings",
+    "color": "#4a4638",
+    "fabric": "suede"
+   },
+   "belt": "belt_sword_noble",
+   "back": {
+    "item": "cape_travel",
+    "color": "#5a675f",
+    "color2": "#c9c2ae"
+   },
+   "head": {
+    "item": "tiara",
+    "color": "#d8c07a"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#4a3b2c"
+   }
+  }
+ },
+ "pirate_captain": {
+  "label": "Captain of a pirate ship",
+  "for": "any",
+  "tags": [
+   "pirate",
+   "sea",
+   "captain",
+   "history"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#e8e0cc",
+    "color2": "#b8963f",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#3a2620"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#6a1b1d",
+    "color2": "#231a17",
+    "color3": "#b8923f"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#2b2622",
+    "color3": "#a5813f",
+    "color2": "#2b2622"
+   },
+   "belt": "belt_sword",
+   "head": "hat_tricorn",
+   "earrings": "earrings_hoops_small",
+   "shoes": {
+    "item": "boots_knee",
+    "color": "#231913"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#5c5044"
+   }
+  }
+ },
+ "highwayman": {
+  "label": "Highwayman",
+  "for": "any",
+  "tags": [
+   "history",
+   "crime",
+   "robber"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#d8cfb8",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#4a1f22"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#2b2320",
+    "color2": "#4a3a2c",
+    "color3": "#8f7a4a"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#2a2724",
+    "color2": "#2a2724"
+   },
+   "mask": {
+    "item": "bandana_mask",
+    "color": "#1a191b"
+   },
+   "head": {
+    "item": "hat_tricorn",
+    "color": "#1b1a1b",
+    "color2": "#3a3638",
+    "color3": "#1b1a1b"
+   },
+   "belt": "belt_sword",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#1c1816"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#171412"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#d9d2c2"
+   }
+  }
+ },
+ "witch_hunter": {
+  "label": "Hunter of witches",
+  "for": "any",
+  "tags": [
+   "fantasy",
+   "horror",
+   "history",
+   "hunter"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#c9c0a8",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#2a211b"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#2a211b",
+    "color2": "#1c1613",
+    "color3": "#77705f",
+    "fabric": "leather_worn"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#1f1b19",
+    "color2": "#1f1b19"
+   },
+   "belt": "belt_leather",
+   "head": "hat_wide",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#1d1512"
+   },
+   "shoes": {
+    "item": "boots_knee",
+    "color": "#1a1411"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#24201d"
+   }
+  }
+ },
+ "puritan": {
+  "label": "Preacher in black",
+  "for": "any",
+  "tags": [
+   "history",
+   "religious",
+   "western",
+   "church"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#e9e4d6",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#17171a"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#1d1c1f",
+    "color2": "#1d1c1f",
+    "color3": "#4a4844"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#17171a"
+   },
+   "head": "hat_wide",
+   "shoes": {
+    "item": "shoes_derby",
+    "color": "#151413"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#151517"
+   }
+  }
+ },
+ "sultan": {
+  "label": "Sultan",
+  "for": "male",
+  "tags": [
+   "history",
+   "arab",
+   "royal",
+   "desert",
+   "fantasy"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#efe6cf",
+    "color2": "#c29a45"
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#5a1f49",
+    "color2": "#c9a24a"
+   },
+   "bottom": {
+    "item": "trousers_viking",
+    "color": "#e6dcc3"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#b08a35"
+   },
+   "head": "hat_turban_jewel",
+   "back": {
+    "item": "cape_travel",
+    "color": "#5a1f49"
+   },
+   "necklace": "necklace_gold",
+   "ring": "ring_signet",
+   "shoes": {
+    "item": "boots_medieval",
+    "color": "#5a3a1c"
+   }
+  }
+ },
+ "bazaar_merchant": {
+  "label": "Merchant of the bazaar",
+  "for": "any",
+  "tags": [
+   "history",
+   "arab",
+   "desert",
+   "trade"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#a5793f",
+    "color2": "#5e3a1c"
+   },
+   "head": "hat_turban",
+   "belt": {
+    "item": "belt_waist",
+    "color": "#5e3a1c"
+   },
+   "necklace": "necklace_beads",
+   "shoes": "sandals"
+  }
+ },
+ "patient": {
+  "label": "Patient",
+  "for": "any",
+  "tags": [
+   "hospital",
+   "medic",
+   "sick"
+  ],
+  "wear": {
+   "one_piece": "hospital_gown",
+   "shoes": {
+    "item": "slippers",
+    "color": "#7f9cb0"
+   }
+  }
+ },
+ "pyjamas": {
+  "label": "Pyjamas",
+  "for": "any",
+  "tags": [
+   "home",
+   "sleep",
+   "night"
+  ],
+  "wear": {
+   "top": {
+    "item": "pyjama_top",
+    "color": "#c9d6e6"
+   },
+   "bottom": {
+    "item": "pyjama_trousers",
+    "color": "#c9d6e6"
+   },
+   "shoes": {
+    "item": "slippers",
+    "color": "#33445f"
+   }
+  }
+ },
+ "kurta": {
+  "label": "Kurta",
+  "for": "any",
+  "tags": [
+   "india",
+   "wedding",
+   "traditional"
+  ],
+  "wear": {
+   "top": "kurta",
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#efe9dc"
+   },
+   "shoes": "sandals"
+  }
+ },
+ "sumo": {
+  "label": "Sumo wrestler",
+  "for": "male",
+  "tags": [
+   "sport",
+   "japanese"
+  ],
+  "wear": {
+   "underwear_bottom": {
+    "item": "trunks",
+    "color": "#1d2236"
+   }
+  }
+ },
+ "paris_artist": {
+  "label": "Painter with a beret",
+  "for": "any",
+  "tags": [
+   "artist",
+   "retro",
+   "french"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#efece4",
+    "pattern": "breton",
+    "pattern_color": "#232c46"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#33353b"
+   },
+   "head": {
+    "item": "hat_beret",
+    "color": "#1d1e22"
+   },
+   "shoes": "shoes_loafer_classic",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1f2024"
+   }
+  }
+ },
+ "musketeer": {
+  "label": "Musketeer",
+  "for": "any",
+  "tags": [
+   "history",
+   "renaissance",
+   "guard"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#efe9da",
+    "tuck": true
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#23407a",
+    "color2": "#c9a24a"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#2a2724",
+    "color3": "#b08d3f",
+    "color2": "#2a2724"
+   },
+   "head": {
+    "item": "hat_wide",
+    "color": "#2a211b"
+   },
+   "belt": "belt_sword_noble",
+   "back": {
+    "item": "cape_travel",
+    "color": "#23407a"
+   },
+   "gloves": "gloves_gauntlet",
+   "shoes": {
+    "item": "boots_knee",
+    "color": "#2a1d14"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#d9d2c2"
+   }
+  }
+ },
+ "redcoat": {
+  "label": "Redcoat soldier of the 1770s",
+  "for": "any",
+  "tags": [
+   "history",
+   "military",
+   "colonial"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#efe9da",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#e4dfd0"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#9c1f22",
+    "color2": "#e4dfd0",
+    "color3": "#c9c4b4"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#e4dfd0",
+    "color3": "#c9a24a",
+    "color2": "#e4dfd0"
+   },
+   "head": {
+    "item": "hat_tricorn",
+    "color": "#1b1a1b",
+    "color2": "#3a3638",
+    "color3": "#1b1a1b"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#171412"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#e9e4d8"
+   }
+  }
+ },
+ "continental_soldier": {
+  "label": "Continental soldier of the 1770s",
+  "for": "any",
+  "tags": [
+   "history",
+   "military",
+   "colonial"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#efe9da",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#e4dfd0"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#23345a",
+    "color2": "#d9cba6",
+    "color3": "#b08a3e"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#e4dfd0",
+    "color3": "#b9b9bd",
+    "color2": "#e4dfd0"
+   },
+   "head": {
+    "item": "hat_tricorn",
+    "color": "#1b1a1b",
+    "color2": "#3a3638",
+    "color3": "#1b1a1b"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#171412"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#e9e4d8"
+   }
+  }
+ },
+ "colonial_militia": {
+  "label": "Colonial militia",
+  "for": "any",
+  "tags": [
+   "history",
+   "colonial",
+   "work"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#d8cfb8",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#5c4630"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#6a5b45",
+    "color2": "#6a5b45"
+   },
+   "head": {
+    "item": "hat_tricorn",
+    "color": "#2a211b",
+    "color2": "#3a3638",
+    "color3": "#2a211b"
+   },
+   "belt": "belt_leather",
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#2a1d14"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#b9ab92"
+   }
+  }
+ },
+ "conquistador": {
+  "label": "Conquistador",
+  "for": "any",
+  "tags": [
+   "history",
+   "military",
+   "renaissance"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#efe9da"
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#6d1f22",
+    "color2": "#c9a24a"
+   },
+   "armor": "armor_cuirass",
+   "bottom": {
+    "item": "breeches",
+    "color": "#3a1f1e",
+    "color2": "#3a1f1e"
+   },
+   "belt": "belt_sword_noble",
+   "gloves": "gloves_gauntlet",
+   "shoes": {
+    "item": "boots_knee",
+    "color": "#2a1d14"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#4a2a26"
+   }
+  }
+ },
+ "landsknecht": {
+  "label": "Landsknecht",
+  "for": "any",
+  "tags": [
+   "history",
+   "military",
+   "renaissance"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#e6dcc4",
+    "tuck": true
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#a5352a",
+    "color2": "#d9a72e"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#8a6a1f"
+   },
+   "head": {
+    "item": "hat_wide",
+    "color": "#7a1f1a"
+   },
+   "belt": "belt_sword_noble",
+   "shoes": "boots_medieval",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#8a2a22"
+   }
+  }
+ },
+ "union_soldier": {
+  "label": "Blue uniform of the 1860s",
+  "for": "any",
+  "tags": [
+   "history",
+   "military",
+   "western"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#d9d2c0"
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#232d46"
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#64788f"
+   },
+   "head": {
+    "item": "cap_patrol",
+    "color": "#232d46"
+   },
+   "belt": "belt_leather_black",
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#171412"
+   }
+  }
+ },
+ "confederate_soldier": {
+  "label": "Grey uniform of the 1860s",
+  "for": "any",
+  "tags": [
+   "history",
+   "military",
+   "western"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#d9d2c0"
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#7d7f7c"
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#6f6a58"
+   },
+   "head": {
+    "item": "cap_patrol",
+    "color": "#7d7f7c"
+   },
+   "belt": "belt_leather",
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#2a1d14"
+   }
+  }
+ },
+ "napoleonic_soldier": {
+  "label": "Soldier of the Napoleonic wars",
+  "for": "any",
+  "tags": [
+   "history",
+   "military"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#efece2"
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#22335c"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#e4dfd0",
+    "color3": "#c9a24a",
+    "color2": "#e4dfd0"
+   },
+   "belt": "belt_sword",
+   "shoes": {
+    "item": "boots_knee",
+    "color": "#151415"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#e9e4d8"
+   },
+   "head": "hat_shako"
+  }
+ },
+ "janissary": {
+  "label": "Janissary",
+  "for": "any",
+  "tags": [
+   "history",
+   "military",
+   "eastern"
+  ],
+  "wear": {
+   "top": {
+    "item": "kurta",
+    "color": "#8d2a24"
+   },
+   "bottom": {
+    "item": "trousers_harem",
+    "color": "#2f4a63",
+    "color2": "#26394b",
+    "color3": "#8d2a24"
+   },
+   "head": {
+    "item": "hat_turban",
+    "color": "#eee8d8"
+   },
+   "belt": "belt_sword",
+   "shoes": {
+    "item": "boots_medieval",
+    "color": "#6e2a1c"
+   }
+  }
+ },
+ "chimney_sweep": {
+  "label": "Chimney sweep",
+  "for": "any",
+  "tags": [
+   "history",
+   "work",
+   "dirty"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#77716a"
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#2a2826"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#2b2927"
+   },
+   "head": {
+    "item": "cap_flat",
+    "color": "#22201f"
+   },
+   "shoes": {
+    "item": "shoes_derby",
+    "color": "#1d1a18"
+   },
+   "socks": {
+    "item": "socks_wool",
+    "color": "#3a3733"
+   }
+  }
+ },
+ "scribe": {
+  "label": "Scribe",
+  "for": "any",
+  "tags": [
+   "history",
+   "clerk",
+   "scholar"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#4a3b2a",
+    "color2": "#2b2119"
+   },
+   "belt": "belt_leather",
+   "shoes": "boots_medieval"
+  }
+ },
+ "belly_dancer": {
+  "label": "Belly dancer",
+  "for": "female",
+  "tags": [
+   "performer",
+   "eastern",
+   "dance"
+  ],
+  "wear": {
+   "top": {
+    "item": "crop_top",
+    "color": "#7d1d3a",
+    "color2": "#c9a24a"
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#7d1d3a"
+   },
+   "necklace": "necklace_gold"
+  }
+ },
+ "flamenco_dancer": {
+  "label": "Flamenco dancer",
+  "for": "female",
+  "tags": [
+   "performer",
+   "spanish",
+   "dance"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_tiered_halter",
+    "color": "#a5161f"
+   },
+   "head": {
+    "item": "hair_flower",
+    "color": "#b3121d"
+   },
+   "shoes": {
+    "item": "heels_block",
+    "color": "#151417"
+   }
+  }
+ },
+ "hazmat_suit": {
+  "label": "Protective suit with respirator",
+  "for": "any",
+  "tags": [
+   "job",
+   "danger",
+   "science"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "jumpsuit",
+    "color": "#d8b62c"
+   },
+   "mask": "mask_respirator",
+   "eyewear": "goggles_safety",
+   "gloves": {
+    "item": "gloves_work",
+    "color": "#2a2c2e"
+   },
+   "shoes": {
+    "item": "boots_rain",
+    "color": "#1f2326"
+   },
+   "head": {
+    "item": "hood_monk",
+    "color": "#d8b62c"
+   }
+  }
+ },
+ "widow_black": {
+  "label": "Widow in black",
+  "for": "female",
+  "tags": [
+   "mourning",
+   "formal",
+   "history"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_shift",
+    "color": "#17171b"
+   },
+   "head": "veil_black",
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#17171b"
+   },
+   "shoes": {
+    "item": "heels_pump",
+    "color": "#141416"
+   }
+  }
+ },
+ "stage_crew": {
+  "label": "Stage crew in black",
+  "for": "any",
+  "tags": [
+   "job",
+   "music",
+   "theatre"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#17181a"
+   },
+   "bottom": {
+    "item": "cargo_pants",
+    "color": "#1c1d20"
+   },
+   "belt": "belt_tools",
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#151517"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#17171a"
+   }
+  }
+ },
+ "scarecrow": {
+  "label": "Scarecrow with a sack over the head",
+  "for": "any",
+  "tags": [
+   "horror",
+   "halloween",
+   "scarecrow",
+   "farm"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#7d7052"
+   },
+   "mid": {
+    "item": "flannel_shirt",
+    "color": "#7a3f26"
+   },
+   "bottom": "jeans_patched",
+   "mask": "mask_sack",
+   "gloves": {
+    "item": "gloves_work",
+    "color": "#8a7146",
+    "color2": "#5f4d2e"
+   },
+   "shoes": {
+    "item": "boots_hiking",
+    "color": "#4a3524"
+   },
+   "socks": {
+    "item": "socks_wool",
+    "color": "#6a5a42"
+   }
+  }
+ },
+ "masked_killer": {
+  "label": "Masked killer in a boiler suit",
+  "for": "any",
+  "tags": [
+   "horror",
+   "halloween",
+   "slasher",
+   "killer"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "jumpsuit",
+    "color": "#33413f"
+   },
+   "mask": {
+    "item": "mask_sack",
+    "color": "#8f7c5c"
+   },
+   "gloves": {
+    "item": "gloves_work",
+    "color": "#2b2622",
+    "color2": "#231f1c"
+   },
+   "shoes": {
+    "item": "boots_combat",
+    "color": "#1c1917"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#2b2b2b"
+   }
+  }
+ },
+ "speakeasy": {
+  "label": "Shirt sleeves and braces, 1920s",
+  "for": "any",
+  "tags": [
+   "twenties",
+   "thirties",
+   "history",
+   "bar",
+   "gangster",
+   "braces",
+   "suspenders"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#ece5d3",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#3b352e"
+   },
+   "belt": {
+    "item": "braces",
+    "color": "#5e1d20"
+   },
+   "neckwear": {
+    "item": "bow_tie_silk",
+    "color": "#1d1a1c"
+   },
+   "head": {
+    "item": "cap_newsboy",
+    "color": "#4a4036"
+   },
+   "shoes": "shoes_brogue",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#3a332c"
+   }
+  }
+ },
+ "fur_trapper": {
+  "label": "Trapper of the far north",
+  "for": "any",
+  "tags": [
+   "winter",
+   "snow",
+   "hunter",
+   "arctic",
+   "trapper",
+   "outdoor"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#b9ac8e"
+   },
+   "outer": {
+    "item": "parka",
+    "color": "#54432f"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#4a4238"
+   },
+   "head": {
+    "item": "hat_ushanka",
+    "color": "#4b3a2a",
+    "color2": "#6b5038"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#4a3221"
+   },
+   "shoes": "boots_winter",
+   "socks": "socks_wool",
+   "mid": {
+    "item": "sweater_fisherman",
+    "color": "#7d6c52"
+   }
+  }
+ },
+ "gentleman_monocle": {
+  "label": "Aristocrat with a monocle",
+  "for": "male",
+  "tags": [
+   "victorian",
+   "history",
+   "gentleman",
+   "aristocrat",
+   "monocle",
+   "rich"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f0ece2",
+    "tuck": true
+   },
+   "mid": {
+    "item": "waistcoat",
+    "color": "#6b5a34",
+    "fabric": "floral_jacquard"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#2a2b33",
+    "color2": "#23242b",
+    "color3": "#4a4740"
+   },
+   "bottom": {
+    "item": "trousers_pinstripe",
+    "color": "#45454c"
+   },
+   "neckwear": {
+    "item": "tie_silk",
+    "color": "#4a1f2b",
+    "color2": "#4a1f2b"
+   },
+   "head": {
+    "item": "hat_top",
+    "color": "#17171a",
+    "color2": "#17171a"
+   },
+   "eyewear": "glasses_monocle",
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#d8d2c4"
+   },
+   "shoes": "shoes_oxford",
+   "socks": {
+    "item": "socks_crew",
+    "color": "#1b1b1e"
+   }
+  }
+ },
+ "ballerina": {
+  "label": "Ballerina",
+  "for": "female",
+  "tags": [
+   "ballet",
+   "dance",
+   "stage",
+   "ballerina",
+   "performance"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "leotard",
+    "color": "#e9c9cf",
+    "fabric": "satin"
+   },
+   "bottom": {
+    "item": "tutu",
+    "color": "#f3e6e9",
+    "color2": "#e9c9cf"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#e8cfc6"
+   },
+   "shoes": {
+    "item": "shoes_flats",
+    "color": "#e9c5c9",
+    "color2": "#e3bfc3",
+    "color3": "#d9b2b6",
+    "fabric": "satin"
+   },
+   "head": "tiara"
+  }
+ },
+ "graduate": {
+  "label": "Graduate in cap and gown",
+  "for": "any",
+  "tags": [
+   "graduation",
+   "student",
+   "university",
+   "college",
+   "academic",
+   "ceremony"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f2f1ec",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#1f2126"
+   },
+   "outer": {
+    "item": "gown_judge",
+    "color": "#17171b"
+   },
+   "head": "hat_mortarboard",
+   "shoes": {
+    "item": "shoes_oxford",
+    "color": "#17171a"
+   },
+   "socks": {
+    "item": "socks_crew",
+    "color": "#17171a"
+   }
+  }
+ },
+ "volleyball_her": {
+  "label": "Volleyball",
+  "for": "female",
+  "tags": [
+   "sport",
+   "volleyball",
+   "team",
+   "indoor"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#21457e",
+    "print": "number",
+    "print_text": "7",
+    "print_color": "#f2f1ec"
+   },
+   "bottom": {
+    "item": "bike_shorts",
+    "color": "#17181c"
+   },
+   "socks": {
+    "item": "socks_knee",
+    "color": "#efeeea"
+   },
+   "shoes": "sneakers_running",
+   "bracelet": "wristbands_sport"
+  }
+ },
+ "volleyball_him": {
+  "label": "Volleyball",
+  "for": "male",
+  "tags": [
+   "sport",
+   "volleyball",
+   "team",
+   "indoor"
+  ],
+  "wear": {
+   "top": {
+    "item": "tshirt",
+    "color": "#c9a227",
+    "print": "number",
+    "print_text": "5",
+    "print_color": "#1c2f57"
+   },
+   "bottom": {
+    "item": "swim_shorts_blue",
+    "color": "#1c2f57"
+   },
+   "socks": {
+    "item": "socks_knee",
+    "color": "#efeeea"
+   },
+   "shoes": "sneakers_running"
+  }
+ }
+}

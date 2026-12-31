@@ -1,0 +1,35 @@
+{
+ "id": "gloves_fingerless",
+ "label": "Fingerless gloves",
+ "slot": "gloves",
+ "ref": "template",
+ "metres": 0.37835,
+ "thickness": 0.001,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather_grain",
+   "color": "#1e1c1b",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#1e1c1b"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "gloves",
+  "fingerless",
+  "cycling",
+  "biker"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

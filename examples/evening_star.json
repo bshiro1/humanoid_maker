@@ -1,0 +1,20 @@
+{
+ "name": "Evening Star",
+ "about": "Evening make-up, updo, red gown. Tier 1 or 2.",
+ "params": {
+  "age": 31,
+  "sex": "female",
+  "height": 174,
+  "build": "slim",
+  "hair": "auburn chignon",
+  "makeup": "smoky eyes, red lips",
+  "clothes": [
+   "red evening gown",
+   "high heels"
+  ],
+  "earrings": "gold",
+  "nails": "long red almond",
+  "cheekbones": "high",
+  "pose": "contrapposto"
+ }
+}

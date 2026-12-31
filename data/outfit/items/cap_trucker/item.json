@@ -1,0 +1,50 @@
+{
+ "metres": 0.57531,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "cap_trucker",
+ "label": "Trucker cap",
+ "slot": "head",
+ "tags": [
+  "casual",
+  "country",
+  "driver"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#b1392f",
+  "#b1392f",
+  "#e9e4d8"
+ ],
+ "regions": [
+  {
+   "name": "athletic_mesh",
+   "fabric": "athletic_mesh",
+   "dye": 1
+  },
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 2
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

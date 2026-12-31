@@ -1,0 +1,32 @@
+{
+ "id": "trousers_pinstripe",
+ "label": "Pinstripe trousers",
+ "slot": "bottom",
+ "cut": "male",
+ "tags": [
+  "business",
+  "formal"
+ ],
+ "ref": "template",
+ "metres": 1.31358,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#33354c"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Suit_Double_Breasted",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_male_double-breasted_suit.html",
+ "source": "mh-clothes-suits-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+}

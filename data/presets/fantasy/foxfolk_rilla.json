@@ -1,0 +1,24 @@
+{
+ "humanoid": 1,
+ "id": "foxfolk_rilla",
+ "name": "Rilla Quickpaw",
+ "label": "Foxfolk trader",
+ "tags": [
+  "fantasy",
+  "foxfolk",
+  "fox",
+  "beast",
+  "fur",
+  "merchant"
+ ],
+ "about": "Sells maps to places she has never been.",
+ "seed": 3,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "foxfolk"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "metres": 0.8573,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_tricorn",
+ "label": "Tricorn hat",
+ "slot": "head",
+ "tags": [
+  "tricorn",
+  "tricorne",
+  "pirate",
+  "captain",
+  "colonial",
+  "18th",
+  "century",
+  "highwayman",
+  "naval",
+  "revolution",
+  "baroque"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#1d1b1c",
+  "#b9954a",
+  "#e8e2d2"
+ ],
+ "regions": [
+  {
+   "name": "felt",
+   "fabric": "felt",
+   "dye": 1
+  },
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 2
+  },
+  {
+   "name": "rib_fine",
+   "fabric": "rib_fine",
+   "dye": 1
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

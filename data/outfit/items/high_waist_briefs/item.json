@@ -1,0 +1,43 @@
+{
+ "id": "high_waist_briefs",
+ "label": "High-waisted briefs",
+ "slot": "underwear_bottom",
+ "ref": "female",
+ "metres": 0.62048,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "color": "#b99f8d",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "jersey",
+   "color": "#ab917f",
+   "dye": 2
+  }
+ ],
+ "colors": [
+  "#b99f8d",
+  "#ab917f"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "female",
+ "tags": [
+  "underwear",
+  "high rise",
+  "retro",
+  "plain"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

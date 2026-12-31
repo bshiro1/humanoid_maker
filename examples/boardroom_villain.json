@@ -1,0 +1,23 @@
+{
+ "name": "Boardroom Villain",
+ "about": "Villain without a mask: sharp face, cold eyes. Tier 1 or 2.",
+ "params": {
+  "age": 52,
+  "sex": "male",
+  "build": "slim",
+  "hair": "slicked back grey",
+  "eyes": "ice blue",
+  "cheekbones": "high",
+  "cheeks.hollow": 0.5,
+  "lips": "thin",
+  "nose": "aquiline",
+  "brow_ridge.size": 0.3,
+  "clothes": {
+   "dress": "charcoal suit",
+   "shoes": "oxford shoes"
+  },
+  "tie": "black",
+  "mood": "contempt",
+  "pose": "hands_behind_back"
+ }
+}

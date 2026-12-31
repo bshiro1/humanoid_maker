@@ -1,0 +1,49 @@
+{
+ "id": "trousers_chain",
+ "label": "Trousers with wallet chain",
+ "slot": "bottom",
+ "cut": "male",
+ "tags": [
+  "punk",
+  "rock",
+  "metal"
+ ],
+ "ref": "template",
+ "metres": 1.49835,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#2d3138",
+  "#121212"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "denim_dark"
+  },
+  {
+   "name": "hardware",
+   "fabric": "silver",
+   "dye": 0
+  },
+  {
+   "name": "belt",
+   "fabric": "leather",
+   "dye": 0
+  },
+  {
+   "name": "buckle",
+   "fabric": "silver",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "mens_trouser_f_elv_chr",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_male_trouser_with_chain.html",
+ "source": "mh-clothes-pants-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

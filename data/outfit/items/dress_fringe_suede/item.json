@@ -1,0 +1,60 @@
+{
+ "id": "dress_fringe_suede",
+ "label": "Fringed suede dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "suede",
+   "color": "#8a4a2b"
+  },
+  {
+   "name": "fringe",
+   "dye": 1,
+   "fabric": "fringe_suede",
+   "color": "#8a4a2b"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "suede dress",
+  "fringe dress",
+  "fringed dress",
+  "western",
+  "cowgirl",
+  "festival",
+  "hippie",
+  "boho",
+  "bohemian",
+  "native",
+  "seventies",
+  "70s",
+  "country singer",
+  "rodeo",
+  "short dress",
+  "sleeveless",
+  "leather dress"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.53031,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0026,
+ "title": "Fringed suede dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 61328,
+  "2": 19999,
+  "3": 4499,
+  "4": 1299
+ }
+}

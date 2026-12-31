@@ -1,0 +1,37 @@
+{
+ "id": "wings_butterfly",
+ "label": "Butterfly wings",
+ "slot": "back",
+ "tags": [
+  "fairy",
+  "fantasy"
+ ],
+ "moves": "rigid",
+ "bone": "spine_3",
+ "see_through": true,
+ "push": false,
+ "ref": "template",
+ "metres": 3.085,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#4b8787",
+  "#5ea644",
+  "#613608"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "georgette"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Static Wings3 Butterfly1",
+ "url": "http://www.makehumancommunity.org/clothes/static_wings3_butterfly1.html",
+ "source": "mh-fantasy-parts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

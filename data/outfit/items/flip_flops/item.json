@@ -1,0 +1,40 @@
+{
+ "metres": 0.31578,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "flip_flops",
+ "slot": "shoes",
+ "heel": 0.0,
+ "gap": 0.001,
+ "label": "Flip-flops",
+ "tags": [
+  "everyday",
+  "summer",
+  "beach"
+ ],
+ "see_through": true,
+ "sole": 0.016,
+ "colors": [
+  "#e4e0d6",
+  "#2f4c6b",
+  "#243a52"
+ ],
+ "regions": [
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

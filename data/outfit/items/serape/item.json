@@ -1,0 +1,69 @@
+{
+ "id": "serape",
+ "label": "Serape, striped blanket poncho",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "chunky_knit",
+   "color": "#b3352d"
+  },
+  {
+   "name": "stripe",
+   "dye": 2,
+   "fabric": "chunky_knit",
+   "color": "#e8c04a"
+  },
+  {
+   "name": "accent",
+   "dye": 3,
+   "fabric": "chunky_knit",
+   "color": "#1f4f63"
+  },
+  {
+   "name": "fringe",
+   "dye": 0,
+   "fabric": "chunky_knit",
+   "color": "#e9dfc8"
+  }
+ ],
+ "gap": 0.009,
+ "least": 0.012,
+ "tags": [
+  "serape",
+  "sarape",
+  "zarape",
+  "mexican",
+  "blanket",
+  "striped poncho",
+  "poncho",
+  "fringed",
+  "mariachi",
+  "festival",
+  "western",
+  "saltillo"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 2.31626,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0036,
+ "title": "Serape, striped blanket poncho",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 47340,
+  "2": 20000,
+  "3": 4499,
+  "4": 1300
+ }
+}

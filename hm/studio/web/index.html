@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Humanoid Maker</title>
+<link rel="icon" href="/web/icon.svg">
+<link rel="stylesheet" href="/web/style.css">
+</head>
+<body>
+<header id="top"></header>
+<main>
+  <nav id="tabs" aria-label="Sections"></nav>
+  <section id="panel" aria-label="Controls"></section>
+  <section id="stage" aria-label="Character">
+    <canvas id="view" tabindex="0" aria-label="3D view of the character. Drag to turn, wheel to zoom, click a part to open its controls."></canvas>
+    <div id="hint"></div>
+    <div id="tools"></div>
+    <div id="shots"></div>
+    <div id="facts"></div>
+    <div id="work"><i></i><span></span></div>
+    <div id="cover"><div><div class="logo"></div><h1>Humanoid Maker</h1><p id="covertext">Waking up the character&hellip;</p><div class="bar"><i></i></div></div></div>
+  </section>
+  <aside id="side" aria-label="Gallery"></aside>
+</main>
+<div id="toasts" role="status" aria-live="polite"></div>
+<noscript>The studio needs JavaScript.</noscript>
+<script type="module" src="/web/app.js"></script>
+</body>
+</html>

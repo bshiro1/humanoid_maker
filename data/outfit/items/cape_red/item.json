@@ -1,0 +1,50 @@
+{
+ "metres": 1.34641,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "cape_red",
+ "label": "Dark red cape",
+ "slot": "back",
+ "tags": [
+  "knight",
+  "royal",
+  "medieval",
+  "fantasy"
+ ],
+ "moves": "cloth",
+ "gap": 0.004,
+ "thickness": 0.003,
+ "colors": [
+  "#5a1720",
+  "#1d1416",
+  "#cfa85a"
+ ],
+ "regions": [
+  {
+   "name": "coat_wool",
+   "fabric": "coat_wool",
+   "dye": 1
+  },
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 2
+  },
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

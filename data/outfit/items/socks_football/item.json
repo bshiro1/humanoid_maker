@@ -1,0 +1,57 @@
+{
+ "id": "socks_football",
+ "label": "Football socks",
+ "slot": "socks",
+ "ref": "template",
+ "metres": 0.71455,
+ "thickness": 0.0018,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "color": "#c3272b",
+   "dye": 1
+  },
+  {
+   "name": "cuff",
+   "fabric": "jersey",
+   "color": "#f2f1ee",
+   "dye": 2
+  },
+  {
+   "name": "sole",
+   "fabric": "jersey",
+   "color": "#c3272b",
+   "dye": 1
+  },
+  {
+   "name": "heel",
+   "fabric": "jersey",
+   "color": "#1d1e22",
+   "dye": 3
+  }
+ ],
+ "colors": [
+  "#c3272b",
+  "#f2f1ee",
+  "#1d1e22"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "socks",
+  "soccer",
+  "sport",
+  "stripes",
+  "long",
+  "team"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

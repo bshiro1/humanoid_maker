@@ -1,0 +1,31 @@
+{
+ "id": "tshirt_rock",
+ "label": "Sleeveless T-shirt, rolled edges",
+ "slot": "top",
+ "cut": "male",
+ "tags": [
+  "rock",
+  "punk"
+ ],
+ "ref": "template",
+ "metres": 1.20009,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#131312"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "mens_teeshirt1j",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_male_logo_tshirt1.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

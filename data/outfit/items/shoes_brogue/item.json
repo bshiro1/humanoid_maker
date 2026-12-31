@@ -1,0 +1,55 @@
+{
+ "metres": 0.46403,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "shoes_brogue",
+ "slot": "shoes",
+ "heel": 0.014,
+ "gap": 0.001,
+ "label": "Brogues",
+ "tags": [
+  "everyday",
+  "business",
+  "country",
+  "vintage"
+ ],
+ "sole": 0.0065,
+ "colors": [
+  "#744124",
+  "#c2a077",
+  "#3a2a1e"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  },
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

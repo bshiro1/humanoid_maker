@@ -1,0 +1,90 @@
+{
+ "metres": 1.15243,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "backpack",
+ "label": "Everyday backpack",
+ "slot": "back",
+ "tags": [
+  "school",
+  "student",
+  "casual",
+  "travel"
+ ],
+ "stiff": [
+  "pack_cordura",
+  "pack_suede",
+  "pack_webbing",
+  "pack_plastic",
+  "pack_athletic_mesh",
+  "pack_steel",
+  "pack_nylon"
+ ],
+ "moves": "cloth",
+ "gap": 0.002,
+ "thickness": 0.002,
+ "see_through": true,
+ "colors": [
+  "#3b4a5a",
+  "#22252a",
+  "#a5a7ac"
+ ],
+ "regions": [
+  {
+   "name": "pack_cordura",
+   "fabric": "cordura",
+   "dye": 1
+  },
+  {
+   "name": "pack_suede",
+   "fabric": "suede",
+   "dye": 2
+  },
+  {
+   "name": "pack_webbing",
+   "fabric": "webbing",
+   "dye": 2
+  },
+  {
+   "name": "pack_steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "pack_athletic_mesh",
+   "fabric": "athletic_mesh",
+   "dye": 2
+  },
+  {
+   "name": "pack_plastic",
+   "fabric": "plastic",
+   "dye": 2
+  },
+  {
+   "name": "cordura",
+   "fabric": "cordura",
+   "dye": 1
+  },
+  {
+   "name": "webbing",
+   "fabric": "webbing",
+   "dye": 2
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

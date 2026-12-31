@@ -1,0 +1,45 @@
+{
+ "id": "mittens",
+ "label": "Mittens",
+ "slot": "gloves",
+ "ref": "template",
+ "metres": 0.55823,
+ "thickness": 0.0028,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "sweater_knit",
+   "color": "#8c3b3b",
+   "dye": 1
+  },
+  {
+   "name": "cuff",
+   "fabric": "sweater_knit",
+   "color": "#e7e2d6",
+   "dye": 2
+  }
+ ],
+ "colors": [
+  "#8c3b3b",
+  "#e7e2d6"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "gloves",
+  "wool",
+  "winter",
+  "knit",
+  "warm",
+  "kids look"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work",
+ "hides": "fingers"
+}

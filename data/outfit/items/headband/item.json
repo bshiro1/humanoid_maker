@@ -1,0 +1,37 @@
+{
+ "id": "headband",
+ "label": "Headband",
+ "slot": "head",
+ "ref": "template",
+ "metres": 0.47706,
+ "thickness": 0.002,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_fine",
+   "color": "#7a8c8a",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#7a8c8a"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "sport",
+  "winter",
+  "ears",
+  "yoga",
+  "running"
+ ],
+ "hair": "tuck",
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

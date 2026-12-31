@@ -1,0 +1,35 @@
+{
+ "id": "flats_suede",
+ "label": "Suede ballet flats",
+ "slot": "shoes",
+ "cut": "female",
+ "tags": [
+  "everyday",
+  "summer"
+ ],
+ "ref": "template",
+ "metres": 0.47083,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "heel": 0.0,
+ "colors": [
+  "#2e2e2e",
+  "#ba815a"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "nubuck"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Ballet Flats",
+ "url": "http://www.makehumancommunity.org/clothes/ballet_flats.html",
+ "source": "mh-clothes-footwear-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

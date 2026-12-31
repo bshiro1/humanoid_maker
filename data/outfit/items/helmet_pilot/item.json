@@ -1,0 +1,79 @@
+{
+ "metres": 0.75326,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "helmet_pilot",
+ "label": "Helmet of a jet pilot",
+ "slot": "head",
+ "tags": [
+  "pilot",
+  "jet",
+  "fighter",
+  "aviator",
+  "helmet",
+  "flight",
+  "visor",
+  "air",
+  "force",
+  "navy",
+  "aircraft",
+  "helicopter",
+  "gunner"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#9a9d9b",
+  "#14171a"
+ ],
+ "regions": [
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 1
+  },
+  {
+   "name": "padded_leather",
+   "fabric": "padded_leather",
+   "dye": 0
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 0
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 2
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 0
+  },
+  {
+   "name": "black_metal",
+   "fabric": "black_metal",
+   "dye": 0
+  },
+  {
+   "name": "webbing",
+   "fabric": "webbing",
+   "dye": 0
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "dress_fringe_hippie",
+ "label": "Fringed hippie dress",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "boho",
+  "1970s",
+  "festival"
+ ],
+ "ref": "template",
+ "metres": 1.89737,
+ "maps": {
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#7f7f7f"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "suede",
+   "color": "#7f7f7f",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Fringe Hippy Dress1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_fringe_hippy_dress1.html",
+ "source": "mh-clothes-dresses-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

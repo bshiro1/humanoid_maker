@@ -1,0 +1,17 @@
+{
+ "name": "Gothic Countess",
+ "about": "Fantasy: fangs, red eyes, very pale. Tier 1 or 2.",
+ "params": {
+  "age": 34,
+  "sex": "female",
+  "skin": "porcelain",
+  "hair": "long straight black",
+  "eyes": "red",
+  "makeup": "goth",
+  "teeth.fangs": 0.8,
+  "nails": "long black stiletto",
+  "dress": "black medieval gown",
+  "necklace": "goth",
+  "mood": "smug"
+ }
+}

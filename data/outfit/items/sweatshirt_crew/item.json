@@ -1,0 +1,49 @@
+{
+ "id": "sweatshirt_crew",
+ "label": "Sweatshirt",
+ "slot": "mid",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "fleece",
+   "color": "#8c4a3f"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_knit",
+   "dye": 1,
+   "color": "#8c4a3f"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "sweater",
+  "crew neck",
+  "pullover",
+  "casual",
+  "jumper"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.31251,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.004,
+ "title": "Sweatshirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 52096,
+  "2": 20000,
+  "3": 4500,
+  "4": 1300
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "metres": 1.13807,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "alpha": "alpha.png",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "helmet_space",
+ "label": "Space helmet with clear visor",
+ "slot": "head",
+ "tags": [
+  "space",
+  "helmet",
+  "astronaut",
+  "cosmonaut",
+  "spaceman",
+  "spacesuit",
+  "spacewalk",
+  "nasa",
+  "moon",
+  "mars",
+  "science",
+  "fiction"
+ ],
+ "hair": "inside",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "see_through": true,
+ "push": false,
+ "colors": [
+  "#e8e7e3",
+  "#6d7379",
+  "#dfe9ee"
+ ],
+ "regions": [
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 1
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 3
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 1
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 2
+  },
+  {
+   "name": "nylon",
+   "fabric": "nylon",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

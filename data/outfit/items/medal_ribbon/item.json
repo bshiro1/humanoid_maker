@@ -1,0 +1,40 @@
+{
+ "id": "medal_ribbon",
+ "label": "Medal on a ribbon",
+ "slot": "necklace",
+ "tags": [
+  "winner",
+  "sport",
+  "champion"
+ ],
+ "gap": 0.003,
+ "ref": "template",
+ "metres": 0.23704,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#9d1e2a",
+  "#ddd7db",
+  "#000000"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "satin"
+  },
+  {
+   "name": "medal",
+   "fabric": "brass",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "MakeHuman Medal",
+ "url": "http://www.makehumancommunity.org/clothes/makehuman_medal.html",
+ "source": "mh-clothes-pd-triathlon-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

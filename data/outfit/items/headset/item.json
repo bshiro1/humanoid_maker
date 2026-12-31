@@ -1,0 +1,37 @@
+{
+ "id": "headset",
+ "label": "Light office headset",
+ "slot": "head",
+ "tags": [
+  "gamer",
+  "pilot",
+  "call",
+  "headphones"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "ref": "template",
+ "metres": 0.35367,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#9ca7a9",
+  "#3e3d3e"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "plastic"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "Wireless Headset",
+ "url": "http://www.makehumancommunity.org/clothes/wireless_headset.html",
+ "source": "mh-accessories-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "skirt_pencil_slit",
+ "label": "Pencil skirt with slit",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "evening",
+  "elegant"
+ ],
+ "ref": "template",
+ "metres": 1.07149,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#242928"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "satin"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "elvs_disco_pencilskirt1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_pencil_skirt.html",
+ "source": "mh-clothes-skirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

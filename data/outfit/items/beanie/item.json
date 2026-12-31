@@ -1,0 +1,42 @@
+{
+ "id": "beanie",
+ "label": "Beanie",
+ "slot": "head",
+ "ref": "template",
+ "metres": 0.42302,
+ "thickness": 0.0026,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_knit",
+   "color": "#3b4a4f",
+   "dye": 1
+  },
+  {
+   "name": "cuff",
+   "fabric": "rib_knit",
+   "color": "#3b4a4f",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#3b4a4f"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "hat",
+  "knit",
+  "winter",
+  "cap"
+ ],
+ "hair": "tuck",
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

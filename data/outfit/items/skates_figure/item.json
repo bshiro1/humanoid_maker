@@ -1,0 +1,69 @@
+{
+ "metres": 0.58143,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "skates_figure",
+ "slot": "shoes",
+ "heel": 0.03,
+ "gap": 0.001,
+ "label": "Figure skates",
+ "tags": [
+  "ice",
+  "skating",
+  "figure skater",
+  "ice skates",
+  "winter",
+  "sport",
+  "rink"
+ ],
+ "shaft": true,
+ "sole": 0.057999999999999996,
+ "colors": [
+  "#eae8e2",
+  "#e6e2d8",
+  "#c3c7cc"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "canvas",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  },
+  {
+   "name": "felt",
+   "fabric": "felt",
+   "dye": 1
+  },
+  {
+   "name": "poplin",
+   "fabric": "poplin",
+   "dye": 2
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

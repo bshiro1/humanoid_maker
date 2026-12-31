@@ -1,0 +1,39 @@
+{
+ "id": "riding_breeches",
+ "label": "Riding breeches",
+ "slot": "bottom",
+ "tags": [
+  "horse",
+  "equestrian",
+  "sport"
+ ],
+ "ref": "template",
+ "metres": 1.30751,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#34332d",
+  "#a39486"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  },
+  {
+   "name": "hardware",
+   "fabric": "silver",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "Riding Breeches",
+ "url": "http://www.makehumancommunity.org/clothes/riding_breeches.html",
+ "source": "mh-clothes-pd-riding-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

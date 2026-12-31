@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "tiefling_zephira",
+ "name": "Zephira Vale",
+ "label": "Tiefling bard",
+ "tags": [
+  "fantasy",
+  "tiefling",
+  "horns",
+  "music"
+ ],
+ "about": "Plays a violin that is only on loan.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "tiefling"
+ }
+}

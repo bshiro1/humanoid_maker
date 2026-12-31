@@ -1,0 +1,57 @@
+{
+ "id": "socks_wool",
+ "label": "Thick wool socks",
+ "slot": "socks",
+ "ref": "template",
+ "metres": 0.6175,
+ "thickness": 0.003,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_wide",
+   "color": "#8b8378",
+   "dye": 1
+  },
+  {
+   "name": "cuff",
+   "fabric": "rib_wide",
+   "color": "#8b8378",
+   "dye": 1
+  },
+  {
+   "name": "sole",
+   "fabric": "sweater_knit",
+   "color": "#8b8378",
+   "dye": 1
+  },
+  {
+   "name": "heel",
+   "fabric": "sweater_knit",
+   "color": "#6d3b34",
+   "dye": 2
+  }
+ ],
+ "colors": [
+  "#8b8378",
+  "#6d3b34"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "socks",
+  "winter",
+  "warm",
+  "ribbed",
+  "boots",
+  "hiking",
+  "slouchy"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

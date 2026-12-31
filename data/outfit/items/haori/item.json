@@ -1,0 +1,58 @@
+{
+ "id": "haori",
+ "label": "Haori",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#2c3a4f"
+  },
+  {
+   "name": "cord",
+   "dye": 2,
+   "fabric": "satin",
+   "color": "#e4dcc8"
+  }
+ ],
+ "gap": 0.006,
+ "tags": [
+  "haori",
+  "happi",
+  "hanten",
+  "kimono jacket",
+  "noragi",
+  "japanese jacket",
+  "japanese",
+  "samurai",
+  "ronin",
+  "edo",
+  "traditional",
+  "open jacket",
+  "anime",
+  "swordsman"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 2.11366,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0022,
+ "title": "Haori",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 53428,
+  "2": 19999,
+  "3": 4499,
+  "4": 1299
+ }
+}

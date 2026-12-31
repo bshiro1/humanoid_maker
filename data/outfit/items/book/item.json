@@ -1,0 +1,59 @@
+{
+ "metres": 0.5912,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "book",
+ "label": "Leather-bound book",
+ "slot": "held",
+ "tags": [
+  "book",
+  "tome",
+  "spellbook",
+  "notebook",
+  "bible",
+  "scholar",
+  "student",
+  "teacher",
+  "librarian",
+  "wizard",
+  "monk",
+  "priest",
+  "reader",
+  "novel",
+  "diary",
+  "journal"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "phone",
+ "carry": "hang",
+ "as": "book",
+ "colors": [
+  "#591f1a",
+  "#c4b99f"
+ ],
+ "regions": [
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  },
+  {
+   "name": "poplin",
+   "fabric": "poplin",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

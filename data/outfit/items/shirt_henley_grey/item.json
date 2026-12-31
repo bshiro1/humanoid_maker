@@ -1,0 +1,30 @@
+{
+ "id": "shirt_henley_grey",
+ "label": "Grey buttoned T-shirt",
+ "slot": "top",
+ "tags": [
+  "casual",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 1.23034,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#919191"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "Namuhekam",
+ "title": "Polo t-shirt",
+ "url": "http://www.makehumancommunity.org/clothes/namuhekam_male_polo_shirt.html",
+ "source": "mh-clothes-shirts-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

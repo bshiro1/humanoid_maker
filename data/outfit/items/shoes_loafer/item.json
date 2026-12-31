@@ -1,0 +1,50 @@
+{
+ "metres": 0.46126,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "shoes_loafer",
+ "slot": "shoes",
+ "heel": 0.014,
+ "gap": 0.001,
+ "label": "Penny loafers",
+ "tags": [
+  "everyday",
+  "business",
+  "school",
+  "smart"
+ ],
+ "sole": 0.0065,
+ "colors": [
+  "#492216",
+  "#c2a077",
+  "#3a2a1e"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

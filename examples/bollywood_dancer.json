@@ -1,0 +1,17 @@
+{
+ "name": "Bollywood Dancer",
+ "about": "Rich make-up, long dark hair. Tier 2.",
+ "params": {
+  "age": 27,
+  "sex": "female",
+  "ethnicity": "indian",
+  "hair": "long black wavy",
+  "makeup.look": "bollywood",
+  "makeup.accents": "bindi",
+  "dress": "emerald halter dress",
+  "earrings": "gold hoops",
+  "bracelet": "gold",
+  "pose": "dance",
+  "mood": "happy"
+ }
+}

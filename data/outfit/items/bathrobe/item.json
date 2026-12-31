@@ -1,0 +1,53 @@
+{
+ "id": "bathrobe",
+ "label": "Bathrobe",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "terry",
+   "color": "#efede6"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#d9d5ca"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "bathrobe",
+  "dressing gown",
+  "terry",
+  "towel",
+  "spa",
+  "hotel",
+  "morning",
+  "robe",
+  "wellness"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 2.00739,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0048,
+ "title": "Bathrobe",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 72008,
+  "2": 19999,
+  "3": 4393,
+  "4": 1228
+ }
+}

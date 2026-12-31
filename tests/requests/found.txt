@@ -1,0 +1,593 @@
+# Sentences that were once misread. text, or "text >> a wish about this person" | what must be true. key=value (a/b: one of them), key>n, key<n, wears=a/b, -wears=a/b, role=, warns (a word may stay unknown)
+twenty-five year old elf | identity.age=25 fantasy.race=elf
+a hundred and five year old woman | identity.age=95
+a woman with porcelain skin | skin.tone=porcelain
+a woman with a sad smile | expression.mood=sad expression.mouthSmileLeft>.2
+a nervous smile on a young man | expression.mouthSmileLeft>.1
+a thief with fingerless leather gloves | wears=gloves_fingerless
+a man with bruised ribs | bruise.body>.4
+a boy with scraped knees | bruise.body>.2
+{"hair": "long blond under a red beanie"} | hair.color=blond hat.color=#b3161f
+{"sideburns": true} | hair.sideburns>.5
+{"sideburns": false} | hair.sideburns<-.5
+an irish farmer's wife, 40 | skin.tone=auto skin.tone_shift>.3
+an african farmer | skin.tone=auto skin.tone_shift<.3
+an irish woman with tanned skin | skin.tone_shift>.4 skin.tone=auto
+an irish woman >> give her a tan | skin.tone_shift>.4
+a woman with tan skin | skin.tone=tan
+a woman in a tan coat | jacket.color=#b48a5f skin.tone_shift=0
+an african man >> make him sweaty | identity.african=1 marks.sweat>.4
+a bear with round ears | animal_ears.style=bear
+a warrior from Japan | outfit.look=samurai identity.asian=1
+a queen of Egypt | outfit.look=pharaoh_her
+a soldier from Rome | outfit.look=legionary
+a man from Japan | outfit.look=auto
+a man from spain | outfit.stains=0 identity.european=.75
+a man of 30 from mali | -wears=armor_mail identity.african=1
+a woman from sicily | skin.tone_shift=0 marks.dark_circles<.3
+a student in tokyo | identity.asian=1
+a street vendor in bangkok | identity.asian>.7
+a woman from the ivory coast | skin.tone=auto identity.african=1
+an american soldier in vietnam | identity.asian=0
+a man from Paris, France | identity.european=1
+a maid with a white cap | wears=mob_cap
+a man two metres tall | body.height=200
+a man with a comb-over | hair.style=combover_bald
+an 8 year old boy | identity.age=18
+a flapper in 1925 | -wears=dress_shift
+a centurion | outfit.look=legionary
+a carpenter with a tool belt | wears=belt_tools
+a dock worker | outfit.look=henley_and_boots/road_worker/fisherman_knit/trucker
+a businessman in a grey suit, no tie | -wears=tie_plain/tie_bow
+a man in an open jacket, no shirt under it | -wears=tee_plain/shirt_oxford/shirt_plain
+a judge with a white wig | hair.color=white
+a guard in a blue uniform |
+a pirate with a parrot tattoo on the arm | warns
+an Inuit hunter |
+a Sami reindeer herder | warns
+a Tamil teacher | identity.south_asian=1
+a union army soldier | outfit.look=union_soldier
+a father of three | role=father
+an old man who used to be a boxer | identity.age>60
+a robot repairman | fantasy.race=none
+a man with short dreadlocks | hair.style=short_locs/locs_short/dreads_short
+a tall and heavy man | body.bmi>29
+a little old man | body.height<170
+a farmer with muddy boots | outfit.mud>.3
+a woman of 45 who looks thirty | identity.age=30
+a woman >> less make-up |
+a boxer with a black eye on the right | bruise.eye_right>.3
+a man in a haori | warns
+a steel robot | fantasy.race=robot
+a woman in a red dress >> make the dress blue | dress.color=#2457a8
+a woman >> dress her in white |
+a man >> put him in black |
+a man in jeans and a red shirt >> make the shoes red |
+a woman in a dress with a floral pattern | dress.pattern=floral
+a queen in a black gown with gold trim |
+a shirtless man in jeans | -wears=tee_plain/shirt_oxford/shirt_plain/shirt_linen
+a boxer in shorts | wears=gloves_boxing/gloves_mma
+a soccer player |
+a football player with a helmet |
+a construction worker in a hi-vis jacket | warns
+a cook in an apron with flowers on it |
+an archer with a quiver on her back | wears=quiver
+a judo fighter in a gi with a black belt | wears=gi_jacket
+{"description": "a nurse called Eva Lind"} |
+a chinese princess | dress.item=hanfu
+a chinese princess in a red dress | dress.item=hanfu dress.color=#b3161f
+a chinese emperor | dress.item=robe_wizard
+an indian king | wears=sherwani hat.item=hat_turban_jewel
+an ottoman sultan | outfit.look=sultan
+a russian tsar | outfit.look=king identity.european>.9
+a maharaja | identity.south_asian=1 wears=sherwani
+an egyptian priest | outfit.look=egyptian_him
+a queen | outfit.look=queen
+a scottish king | outfit.look=king
+a chinese general | outfit.look=general
+an indian nurse | outfit.look=nurse
+Emperor Zhao | dress.item=robe_wizard
+an african warrior | wears=wrap_hide -wears=robe_wizard
+an aztec priest | wears=wrap_hide -wears=kilt/crown_gold
+a chinese princess | wears=hanfu
+a man wearing aviators | wears=sunglasses_aviator
+a mongolian khan | wears=boots_riding
+a woman wearing a long red summer dress with tiny white flowers | dress.color=#b3161f dress.pattern=floral dress.pattern_color=#f4f3f0
+a woman in a dark blue silk blouse with white dots | top.color=#14305c top.pattern=polka_dots top.pattern_color=#f4f3f0
+a man in a shirt with black and yellow stripes | top.pattern=stripes
+a jacket with flames on the sleeves | jacket.print=flame
+a kimono with cherry blossoms | dress.pattern=roses
+a woman in a dress with a tartan pattern | dress.pattern=tartan
+a woman in a dress with a blue and white checkerboard pattern | dress.pattern=checkerboard dress.color=#2457a8
+a red and black dress | dress.color2=#0b0b0c wears=dress_summer
+a woman with a scarf with a houndstooth pattern | wears=scarf_wool
+a warrior from Japan | identity.asian>.7
+a baker from lagos | identity.african>.7
+a muddy soldier | marks.mud>.4 outfit.mud>.4
+a farmer in muddy boots | outfit.mud>.3 marks.mud<.1
+a wet man in a suit | outfit.wet>.4 hair.wetness>.4 marks.wet>.4
+a woman soaked by the rain | outfit.wet>.6 hair.wetness>.6
+a dusty cowboy | outfit.dust>.4 outfit.look=cowhand
+a woman in a dusty pink dress | dress.color=#c99a9c outfit.dust<.1
+a snow covered explorer | outfit.snow>.5 outfit.look=polar
+a bloody viking | outfit.blood>.4 blood.splatter>.4
+a boxer with a bloody nose | blood.nose>.4 outfit.blood<.1
+a man with dirty blonde hair | hair.color=blond marks.dirt<.1
+a rusty robot | cyber.body=veteran cyber.wear>.2
+a robot covered in rust | cyber.body=veteran cyber.wear>.2
+a brand new robot | cyber.wear<-.5
+a robot with rust red paint | cyber.body=worker/scout
+a man with a red camera eye | eyes.artificial=camera eyes.special_side=left
+a muddy, bloody soldier >> clean her up | marks.mud=0 outfit.mud=0 outfit.blood=0 blood.splatter=0
+a muddy, bloody soldier >> wipe the blood off her face | blood.splatter=0 outfit.blood>.3 marks.mud>.3
+a muddy soldier >> remove the mud from her boots | outfit.mud=0 marks.mud>.3
+a woman soaked by the rain >> dry her off | hair.wetness=0 outfit.wet=0 marks.wet=0
+# how an AI writes: names before a colon, garments worn in some way, orders in half sentences (wave 5, hm/remarks.py)
+infected crew member: veins black, eyes milky white, skin blue from the cold, torn parka, barefoot | jacket.item=parka shoes.item=none warns
+52, Norwegian glaciologist, orange expedition parka with a fur-lined hood, snow goggles pushed up on her forehead, thick mittens | glasses.item=goggles_forehead wears=parka wears=mittens identity.age=52
+a pilot with goggles pushed up on the forehead | glasses.item=goggles_forehead role=jet_pilot
+a woman with a red flower in her hair, black dress | hat.item=hair_flower
+a woman of 22 with a blue ribbon in her ponytail, white blouse, grey skirt | hat.item=hair_ribbon wears=blouse_silk
+a hippie woman with flowers in her hair | wears=flower_crown
+a mechanic whose cap hides ginger hair buzzed on one side | hair.style=undercut wears=cap_baseball
+superhero, electric blue bodysuit with a yellow lightning bolt, yellow gloves and boots, short white hair | dress.item=catsuit dress.print=bolt gloves.color=#e3c02c shoes.color=#e3c02c -wears=tshirt
+fire heroine, hair like flames, glowing cracks in the skin, black suit w/ orange details | wears=hero_suit_classic -wears=suit_slim
+a slim man, black cape, grey suit, mask with white lenses | mask.item=mask_domino wears=suit_slim
+a guard leaning against a wall | pose.name=lean_wall
+a gardener leaning on his cane | held.item=cane
+a woman texting on her phone | pose.name=texting held.item=phone
+a woman talking on her phone | pose.name=phone_call held.item=phone
+a paranoid scientist | expression.mood=suspicious
+a farmer in a checked shirt | wears=flannel_shirt
+a woman in a blouse tucked in with a white belt | wears=blouse_silk wears=belt_leather
+an old man with long thin white hair around a bald crown | hair.loss=horseshoe hair.color=white
+a male lawyer, pinstripe suit, red tie | wears=suit_double_breasted dress.color3=#b3161f
+defense attorney, sharp navy suit, loose yellow tie, five o'clock shadow | role=lawyer wears=suit_navy/suit_black/suit_slim dress.color=#1a2747 dress.color3=#e3c02c
+supervillain: 60s, bald, tall thin, green labcoat, black rubber gloves | hair.style=bald identity.age>59 identity.age<70
+38F, pakistani, ER doctor, hijab, blue scrubs, white coat | identity.sex=0 identity.age=38 hat.item=hijab
+surgeon in full gown, cap, mask & gloves, only brown eyes visible | mask.item=mask_medical_flat jacket.item=lab_coat eyes.color=brown warns
+surgeon in full gown, cap, mask & gloves >> mask down | mask.item=none warns
+male British navy lieutenant 1720, blue coat with white facings, powdered wig, white stockings | jacket.item=coat_frock wears=hat_tricorn
+android bartender: porcelain white skin with visible seams, no hair, black bow tie and waistcoat | wears=dress_shirt wears=bow_tie_silk -wears=turtleneck_tight
+geisha with white face paint, red lips, elaborate updo with hair ornaments, purple kimono | face_paint.design=geisha wears=kimono
+court stenographer, 50s, beige twinset, pearls, perm | wears=cardigan wears=necklace_pearl
+teenage regular (18), cardigan tied over the shoulders, high ponytail with a ribbon | wears=cardigan hat.item=hair_ribbon hair.style=high_ponytail
+an aviator from the 1920s, leather jacket, flying goggles, white scarf | wears=goggles_flying/goggles_forehead -wears=sunglasses_aviator
+massive, stone skin, no shirt, torn purple shorts | top.item=none
+striker, 23, bleached short hair, yellow jersey number 9, white shorts | top.print=number top.print_text=9 role=footballer
+striker, 23, bleached short hair, yellow jersey number 9, white shorts >> jersey number 10 | top.print=number top.print_text=10
+returned prisoner of war, emaciated, shaved head, ragged uniform without insignia, rags around his feet instead of shoes | shoes.item=none hair.style=bald warns
+defendant in an orange jumpsuit, neck tattoo, buzz cut >> clean him up for the trial: cheap grey suit, hair combed | wears=suit_slim -wears=jumpsuit hair.style=side_part
+young researcher, oversized red down jacket, hood up >> take the jacket off, he is wearing a flannel shirt underneath | jacket.item=none hat.item=none wears=flannel_shirt
+the gaffer: 58, Scottish, club tracksuit and a flat cap >> put him in a long black coat with a scarf | jacket.item=long_coat wears=scarf_wool
+a merchant from Phoenicia, purple robe | identity.middle_eastern>.5
+a babylonian priest | identity.middle_eastern>.5
+{"occupation": "radio operator", "appearance": {"facial_hair": "three-week beard with ice in it"}} | beard.style=short
+{"position": "centre back", "nationality": "Senegal", "kit": "home kit blue and white stripes"} | role=footballer identity.african>.5
+{"clothing": "50s style dress", "colors": ["mint", "cream"], "body_type": "plus size"} | body.bmi>27
+a samurai >> with the helmet and the face mask | hat.item=kabuto mask.item=none/auto warns
+a man in a blue shirt >> turn him into a zombie | fantasy.race=zombie
+a man in a blue shirt >> let him sit | pose.name=sit
+a man in a blue shirt >> remove his left arm | wears=dress_shirt warns
+a man in a blue shirt >> export as fbx | warns
+a man in a blue shirt >> make him a child of 8 | identity.age=18 warns
+a man in a blue shirt >> transparent background | warns
+a french chef, stern, tall toque, waxed moustache | role=chef identity.european>.8 beard.style=handlebar hair.style=auto
+a woman in a blouse tucked in with a white belt | outfit.tuck=in wears=belt_leather
+a man in a white shirt and jeans >> tuck his shirt in | outfit.tuck=in
+a man in a white shirt and jeans >> untuck the shirt | outfit.tuck=out
+an ER doctor, 38F, pakistani, hijab, blue scrubs | identity.sex=0 identity.age=38
+geisha with white face paint, red lips | face_paint.design=geisha
+a woman in a victorian dress | -wears=dress_shift wears=skirt_full_long/dress_victorian
+a man in a grey hoodie, hood over his head | hat.item=hood_monk wears=hoodie
+a soldier in his usual clothes | role=soldier
+{"clothing": "50s style dress", "colors": ["mint", "cream"]} | outfit.look=fifties_swing_her
+{"clothes": "victorian dress"} | -wears=dress_shift
+court stenographer, 50s, pearls, perm | hair.style=curly_fro
+male British navy lieutenant 1720, blue coat, powdered wig | hair.style=low_ponytail hair.color=white
+a woman, five months pregnant, blue dress | belly.pregnant>.5 belly.pregnant<.6
+egyptian overseer, pot belly, linen kilt | belly.size>.6 body.bmi>27 belly.abs=0
+nubian archer | identity.african>.6
+returned prisoner of war, ragged uniform | jacket.item=field_jacket
+ronin, worn grey kimono, straw sandals, katana at the hip | wears=belt_katana warns
+a slim man, black cape, grey suit, mask with white lenses | mask.color=#17171a
+a priest in a black cassock | wears=cassock
+a construction worker in a hi vis vest | wears=vest_hivis
+a man in black sneakers with white soles, jeans and a grey hoodie | shoes.color3=#f4f3f0 jacket.item=none layer.color=#808285
+a woman in a navy coat with gold buttons | jacket.color=#1a2747 jacket.color3=#c59b3c
+{"clothes": {"shoes": "black sneakers with white soles", "jacket": "navy coat with gold buttons"}} | shoes.color3=#f4f3f0 jacket.color3=#c59b3c
+a man in brown boots with yellow laces | shoes.color2=#e3c02c -wears=vest_hivis
+a man in a jacket with yellow stitching | wears=field_jacket warns
+a woman in a black dress with white cuffs | dress.color=#0b0b0c bracelet.item=auto warns
+a woman in a white dress with gold cuffs | wears=bracelet_cuff_gold
+a woman in a straw hat with a blue ribbon | hat.color2=#2457a8 -wears=hair_ribbon
+a man in a black cape >> make the lining red | back.color2=#b3161f
+a woman in sneakers >> white soles please | shoes.color3=#f4f3f0
+# the 17th and 18th century, broken horns, "not X but Y" (wave 6)
+a baroque lady | outfit.look=lady_1700
+a man from 1760 | outfit.look=gentleman_1700/harbour_him_1700
+a georgian gentleman | outfit.look=gentleman_1700
+a georgian man | identity.middle_eastern>.3 outfit.look=auto
+a colonial officer | outfit.look=redcoat
+a colonial marine | outfit.look=space_marine
+a woman in a blue rococo ball gown | outfit.look=lady_1700 bottom.color=#2457a8
+18th century doctor | outfit.look=gentleman_1700/lady_1700
+a victorian firefighter | outfit.look=victorian_him/victorian_her/victorian_clerk/victorian_walk_her/victorian_day_her
+a royal herald | outfit.look=herald
+a satyr with a broken horn | horns.broken=right horns.style=goat hat.item=none
+a woman with curled black horns, the left one broken | horns.broken=left horns.style=curl
+a ram with broken horns | identity.sex=1 horns.broken=both horns.style=ram warns
+a demon >> break his left horn | horns.broken=left
+a demon with one broken horn >> give him whole horns | horns.broken=none
+an orc with big tusks, the left one snapped | fantasy.broken_tusk=left
+a man with a crown of horns | horns.style=crown hat.item=auto
+not a monk's habit but a plain black dress | dress.color=#0b0b0c -wears=monk_habit
+a clown with a white face | makeup.look=clown
+a woman in fishnet tights | tights.fabric=fishnet
+a man with a tattoo on his elbow | tattoo1.place=forearm_left/forearm_right
+a beer-bellied trucker | belly.size>.6
+{"role": "footballer", "clothes": {"captain_armband": "yellow", "shirt": "red"}} | bracelet.item=armband bracelet.color=#e3c02c
+a man in a black t-shirt with a wolf print | top.print=wolf
+a man in a military uniform | outfit.look=soldier
+a woman in a dark military uniform | outfit.look=army_officer jacket.color=#23262c
+an old general in military dress uniform with medals | outfit.look=general
+a man in a WW2 army uniform | outfit.look=ww2_infantry
+a man in a roman military uniform | outfit.look=legionary
+a navy officer in a white dress uniform | outfit.look=naval_officer jacket.color=#f4f3f0
+a pilot in a navy uniform | outfit.look=airline_pilot
+a police officer in a navy uniform | outfit.look=police_patrol
+a man in a muddy army uniform | outfit.look=soldier outfit.mud>.3
+a man in army fatigues | outfit.look=soldier
+a woman in a red spacesuit | outfit.look=astronaut dress.color=#b3161f
+a man in turnout gear | outfit.look=firefighter
+a man in a hazmat suit | outfit.look=hazmat_suit
+a man wearing an ushanka | wears=hat_ushanka
+a person wearing a straitjacket | warns
+a green knight armour | outfit.look=knight armor.color=#2f7a3b
+a woman with blond hair with pink tips | hair.color=blond hair.ombre>.4 hair.tip_color=#e08aa0
+a woman, 30, brown hair with caramel highlights | hair.color=brown hair.streaks>.3
+a man with bleached hair with dark roots | hair.root_length>.3 hair.root_natural=False
+a woman in a black jacket with gold highlights, black hair | hair.streaks=0 jacket.color=#0b0b0c
+white box braids with cyan tips, woman, 22 | hair.style=box_braids hair.color=white hair.ombre>.4
+Rock idol Ren, 23, red and black split-dyed hair | hair.two_tone=True
+a woman with two-tone hair, half black half blonde | hair.color=black hair.two_tone=True
+a woman of 30, her hair in a claw clip | hair.style=chignon
+a woman with a widow's peak | hair.widows_peak>.5
+a woman with long brown hair and a middle part | hair.part=center
+a French florist with a wavy bob | identity.european=1 hair.style=bob
+the king's cook, 50 | -wears=crown_gold
+a mysterious woman from the royal court, 30 | -wears=crown_gold
+Leader of the boy band, 24, Korean, silver undercut | identity.sex=1 identity.asian=1 hair.color=silver
+Captain of the football team, 18, varsity jacket | -wears=cap_uniform
+Old trucker Earl, 66, long grey ponytail, trucker cap | wears=cap_trucker hair.color=grey -wears=crown_gold
+Bouncer Tank, 35, bald, black suit | hair.style=bald -wears=helmet_combat
+Farm boy, 19, straw hat, dungarees | beard.style=none wears=overalls_denim
+Young stable boy, 19, secretly a prince, golden curls | beard.style=none hair.color=blond/honey -wears=crown_gold
+The rival, 27, smug rich man, slicked back black hair, sharp jawline | beard.style=none expression.mood=smug
+Rival swimmer Lena, 21, blond hair slicked back, navy racing swimsuit | hat.item=none wears=swimsuit_racing
+Shy university student, 20, she wears an oversized grey cardigan and a long skirt | wears=cardigan wears=skirt_full_long -wears=sports_bra
+Madame Odette, 68, elegant widow, long grey skirt | wears=skirt_full_long identity.sex=0
+Jazz singer, 29, woman, 1930s, white gardenia in her hair | wears=hair_flower hair.color=auto
+Jazz singer, 29, woman, 1930s, shimmering silver sequin dress | warns dress.item=gown_fluted/dress_evening
+Wandering swordsman, 30, long black hair half tied up | hair.style=half_up/half_up_bun hair.color=black
+an old man with a walking stick | wears=cane
+an old woman with a basket on her arm | wears=basket
+An archmage, 70, holding a wooden staff, casting a spell | held.item=staff_wood pose.name=magic
+a bard of 27 playing the lute | warns -wears=electric_guitar
+a desert scout, woman, shading her eyes with one hand | pose.name=salute
+Cardinal Moretti, 63, scarlet robes and skullcap | wears=cassock dress.color=#c81d13
+a woman in a white hanfu with a blue sash | wears=hanfu/kimono
+Mother of two, 45, bakery owner, flour on her apron | identity.sex=0
+a girl with a crown braid, 20 | hair.style=crown_braid
+a woman with dreadlocks tied back, 28 | hair.style=long_locs
+a man with a wistful smile | expression.mood=thoughtful
+a boxer polishing a glass | warns
+a woman with a few grey strands in her brown hair | hair.color=brown hair.grey<.4
+a warrior in a red shirt and jeans, no expression at all | expression.mood=neutral
+a man in half skull face paint | face_paint.design=skull
+an old woman with a cane, 80 >> take off her shawl | -wears=scarf_wool
+a man in a leather vest and a shirt >> {"clothes": ["yellow summer dress", "white sneakers"]} | -wears=vest_leather wears=dress_summer
+a proud café owner, 50, man | outfit.look=barista
+the owner of a bookshop, 61, woman | outfit.look=librarian/teacher
+a man with a man bun with shaved sides | hair.style=man_bun hair.fade=undercut
+a man, short curls with faded sides | hair.fade=mid
+{"sex": "male", "age": 23, "clothes": ["striped t-shirt", "open denim shirt", "jeans"]} | wears=tshirt wears=flannel_shirt layer.pattern=solid
+{"sex": "male", "age": 30, "clothes": "white t-shirt, open plaid shirt, jeans"} | wears=flannel_shirt layer.pattern=plaid
+an Indian woman in traditional clothes | outfit.look=sari_red/sari_teal/lehenga_bride/salwar_kameez_her
+a Korean woman in traditional dress | outfit.look=hanbok_her/hanbok_blue
+a Nigerian man in traditional clothes | wears=boubou
+a Saudi man in traditional clothing | wears=thobe
+Survivor, 30, man, short curly hair, cricket bat on his back | warns hair.style=curly_fro/tapered_curls/twa
+A lumberjack, 40, thick beard, axe over his shoulder | wears=axe_battle
+Rock singer, 23, screaming into a microphone | wears=microphone expression.mood=screaming
+K-pop idol Jin-ah, 20, lavender hair | identity.asian=1 hair.color=lavender
+a woman, 32, 1940s, long black satin gown | dress.item=gown_fluted/dress_evening dress.color=#0b0b0c
+a woman, 25, yellow raincoat, blonde hair with pink ends | hair.ombre>.4 hair.color=blond
+a knight with a sword in her hand | identity.sex=0 held.item=sword_long
+a tiefling rogue, a dagger in her hand | identity.sex=0 held.item=dagger
+a mechanic, wrench in her left hand | identity.sex=0 held_left.item=wrench
+# people of other lands, faiths and dances (24 December)
+a mexican mariachi musician | role=mariachi wears=hat_straw_wide wears=doublet
+an argentine gaucho | role=gaucho wears=poncho wears=boots_riding
+a maasai warrior | role=maasai wears=toga identity.african>.9
+an old rabbi with a long grey beard | role=rabbi wears=hat_fedora wears=overcoat beard.style=long
+an imam | role=imam wears=thobe
+a canadian mountie | role=mountie wears=uniform_jacket wears=riding_breeches
+a russian babushka | identity.sex=0 role=babushka wears=headscarf identity.age>60
+a spanish bullfighter | role=matador wears=doublet
+a venetian gondolier | role=gondolier wears=longsleeve
+a beefeater | role=yeoman_warder wears=ruff wears=coat_frock
+a buckingham palace guard | role=grenadier_guard wears=uniform_jacket
+a kung fu master | role=kung_fu_master wears=gi_jacket identity.asian>.9
+a shaolin monk | role=shaolin_monk hair.style=bald/shaved
+a british spitfire pilot | role=early_pilot wears=goggles_forehead
+a female pilot in the 1930s | identity.sex=0 outfit.look=flying_ace
+a beer maid at the Oktoberfest | identity.sex=0 wears=dirndl
+a man at the Oktoberfest | identity.sex=1 outfit.look=lederhosen_him
+a hindu bride | identity.sex=0 outfit.look=lehenga_bride/sari_red
+a rastafarian with long dreadlocks and a beanie | role=reggae_musician hat.item=beanie
+a voodoo priestess | identity.sex=0 role=voodoo_priest wears=hat_turban
+a carnival dancer from Rio | role=samba_dancer
+a catholic cardinal | role=cardinal wears=cassock
+a hasidic jewish man | identity.sex=1 role=hasid wears=hat_fedora
+an irish pub owner | role=bartender identity.european>.9
+a turkish barber shop owner | outfit.look=hairdresser
+a proud bakery owner of 50 | outfit.look=baker identity.age=50
+a chinese empress | identity.sex=0 dress.item=hanfu
+a korean queen | identity.sex=0 dress.item=hanbok
+a maharaja | identity.sex=1 wears=sherwani hat.item=hat_turban_jewel
+a man in a black sherwani and a turban | jacket.item=sherwani wears=salwar hat.item=hat_turban
+a man in a red haori | jacket.item=haori wears=hakama
+a woman in a blue choli | top.item=choli wears=skirt_lehenga
+a soldier with close-cropped grey hair | hair.length<-.3
+an american pioneer woman | identity.sex=0 outfit.look=pioneer_her
+a man in brown breeches and white stockings | bottom.item=breeches tights.item=tights_opaque
+a jockey in riding breeches | bottom.item=riding_breeches wears=helmet_riding
+a man in a tweed jacket | wears=blazer jacket.fabric=tweed
+a man in a corduroy jacket | wears=blazer jacket.fabric=corduroy
+a man in a velvet jacket | wears=blazer jacket.fabric=velvet
+a man in a leather coat | wears=long_coat/leather_coat jacket.fabric=leather
+a man in a puffer vest | wears=vest_puffer
+a man in a white linen shirt | top.fabric=linen top.color=#f4f3f0
+a man in black lace-up boots | wears=boots_combat shoes.fabric=
+a man in a wool sweater | wears=sweater_crew/sweater_cream layer.fabric=
+a woman in a short sequin dress | dress.fabric=sequins
+a medieval queen in a velvet dress | wears=gown_medieval
+a knight in steel armor | wears=armor_plate armor.fabric=
+a woman in a lace blouse | wears=blouse_silk top.fabric=lace_floral
+a woman in a lace dress | dress.fabric=lace_floral outfit.lining=auto
+a woman in a see-through blouse | top.fabric=chiffon outfit.lining=off
+a man in a snakeskin jacket | jacket.fabric=snakeskin
+a 1920s woman in a sparkling dress | wears=dress_flapper dress.fabric=sequins
+a man in a waistcoat | wears=waistcoat wears=dress_shirt/shirt_denim_blue/shirt_henley_grey
+a man in a leather vest | wears=waistcoat_open/vest_leather
+a shirtless man in a leather vest | wears=waistcoat_open/vest_leather top.item=none
+a shirtless biker in a leather jacket | identity.sex=1 wears=leather_jacket top.item=none
+a bare-chested pirate in a red coat | identity.sex=1 top.item=none -wears=shirt_boho jacket.color=#b3161f
+a topless man wearing an open flannel shirt | wears=flannel_shirt top.item=none
+a shirtless boxer | identity.sex=1 top.item=none
+a bare-chested amazon | identity.sex=0
+a shirtless firefighter in suspenders | identity.sex=1 wears=braces top.item=none
+{"fantasy.snake_color": "#aa2222"} | fantasy.snakes=1 hair.style=bald
+the grumpy fishmonger who never smiles, walrus moustache, wellies | expression.mood=stern/angry beard.style=walrus wears=boots_rain
+gaunt, sixty, shaved head, a man | identity.age=60 hair.style=bald/shaved
+a woman of sixty-one, stout | identity.age=61
+thirtyish woman, dirty | identity.age=30
+a man older than fifty but younger than sixty | identity.age=55
+tall man, not older than 35 | identity.age=33
+a cook who has worked here for over 40 years | identity.age>45
+a woman >> younger, mid twenties | identity.age<27
+a woman >> older, in her sixties | identity.age>59
+granny who sells jam, hairnet, thick glasses | identity.age>64 identity.sex=0
+punk grandma with a pink mohawk | identity.age>64 hair.style=mohawk
+best friend character, chubby, pastel pink pigtails, dental braces | identity.age<30 teeth.braces=both
+cold student council president, rimless glasses, looks down on you | identity.age<27 expression.mood=contempt
+a football manager, grey crew cut | hair.style=crew hair.color=gray/grey
+a man, brown crew cut | hair.style=crew hair.color=brown
+ship's engineer: stocky woman, 50, buzzed grey hair | hair.style=buzz
+queue worn down his back, a chinese worker of 1869 | hair.style=single_braid
+a shy lad | expression.mood=shy
+a crazy looking man | expression.mood=crazy
+a drunk man | expression.mood=drunk
+a woman smiling softly | expression.mood=content
+a man in a toga | outfit.look=toga_him wears=toga/sandals_gladiator
+a man in a robe | outfit.look=wizard_robe
+a man in overalls and a red t-shirt | wears=overalls_denim -wears=belt_tools/gloves_work
+a man in a tuxedo | wears=suit_bow_tie/shoes_oxford
+a man in a white tuxedo | wears=tuxedo_white
+a man in a midnight blue tuxedo | jacket.item=jacket_dinner bottom.item=trousers_tuxedo
+a pianist, a man, 1940s, white dinner jacket | jacket.item=jacket_dinner
+a woman in a ballgown | dress.item=gown_ball
+a princess at a ball | wears=gown_ball
+a man in a tailcoat | jacket.item=coat_tails top.item=dress_shirt neckwear.item=bow_tie_silk layer.item=waistcoat
+a butler in a tailcoat | wears=coat_tails -wears=suit_bow_tie wears=trousers_tuxedo
+a man in a morning suit | jacket.item=coat_tails layer.item=waistcoat
+a woman in a duster coat | jacket.item=long_coat
+a man in a straitjacket | top.item=gi_jacket warns
+a woman in a cape dress | dress.item=dress_evening wears=cape_travel
+a railroad worker with a conical hat | hat.item=hat_straw_wide
+a priest with round dark glasses | glasses.item=sunglasses_round/glasses_round_shades
+British Tommy, 1916, Brodie helmet | wears=helmet_brodie identity.sex=1
+a woman in jeans and high tops | shoes.item=sneakers_high
+a hiker in long johns | top.item=longsleeve_blue/longsleeve bottom.item=leggings
+a man with a bandaged arm | bracelet.item=arm_bandage
+a soldier with a bandage round his head | hat.item=headband blood.head>.2
+a nurse, white veil with red cross | bracelet.item=armband_medic
+a dryad with leaves in her hair | hat.item=flower_crown
+a norwegian man in folk costume | layer.item=waistcoat bottom.item=breeches socks.item=socks_knee
+a woman wearing a bunad | layer.item=waistcoat bottom.item=skirt_full_long
+a gunman | held.item=pistol identity.sex=1
+a stone golem overgrown with moss | fantasy.growth=moss
+a cursed pirate, half of his face a skull | fantasy.skull_side=left/right
+a knight in rusted plate | armor.item=armor_plate armor.fabric=rusty
+a man with one eye sewn shut | expression.eyeBlinkLeft=1
+green jacket, no shirt, brown trousers, a woman | jacket.item=jacket_women/denim_jacket/bomber_jacket/windbreaker top.item=none
+a one-eyed pirate | glasses.item=eyepatch/eyepatch_right
+a robot butler, brass | identity.sex=1
+a muscular bald man in a white vest | top.item=tank_top/tank_tight/tank_ribbed
+a woman in a white blouse >> make the blouse sheer black | top.item=blouse_silk top.color=#0b0b0c top.fabric=chiffon
+a man in a tweed suit >> now make it olive | dress.item=suit_slim dress.fabric=tweed dress.color=#5a5c2c
+a woman in a leather jacket and jeans >> make the jacket suede, tan | jacket.item=leather_jacket jacket.fabric=suede jacket.color=#b48a5f
+a woman in jeans and boots >> make them black | bottom.color=#0b0b0c shoes.color=#0b0b0c
+a man with long hair >> make it red | hair.color=red/custom/copper/natural_red/ginger
+a man with a big beard and a red hat >> he has lost his hat | hat.item=none
+a woman >> let her hair grow back, very short | body.height<1
+a woman in a tulle skirt, pastel pink | bottom.fabric=tulle bottom.color=#e9cbd3
+a woman in a mesh top | top.fabric=fishnet
+a woman in a metallic silver skirt | bottom.fabric=lame
+{"hair": {"color": "red", "length": "short"}, "gender": "female"} | hair.style=pixie/bob/crop
+{"gender": "M", "age": [30, 40]} | identity.age=35
+{"clothing": {"upper": "white shirt", "lower": "black jeans", "feet": "red boots", "head": "none"}, "ageRange": "30-40"} | identity.age=35 top.item=dress_shirt hat.item=none shoes.color=#b3161f
+{"outfit": {"torso": {"type": "corset", "color": "black", "material": "leather"}, "legs": {"type": "trousers", "color": "brown"}}} | top.item=top_bodice bottom.color=#5f3c25
+{"description": "a farmer", "negative_prompt": "hat, beard, blurry, extra fingers"} | role=farmer hat.item=none
+{"species": "blue-skinned humanoid", "gender": "female"} | identity.sex=0
+{"hair": "shaved on one side, long on the other", "gender": "female"} | hair.fade=undercut hair.style=long_layered/long_straight/long_wavy
+a woman with a sidecut | hair.style=undercut
+a drunken sailor | expression.mood=drunk role=sailor
+a german soldier in world war two | outfit.look=ww2_field_grey identity.sex=1
+a red army soldier, 1943 | outfit.look=ww2_eastern
+an american GI in world war two | outfit.look=ww2_infantry identity.sex=1
+a soldier of the first world war | outfit.look=ww1_infantry
+a french poilu with a bushy moustache | outfit.look=ww1_infantry
+a queen's guard | outfit.look=grenadier_guard
+a trench soldier with a tin hat | wears=helmet_brodie
+a baker, honey-blonde hair in a messy topknot | outfit.look=baker hair.style=top_knot hat.item=none
+yakuza boss, white suit without a shirt, slicked back hair | hair.style=slick_back hat.item=none bottom.item=trousers_wool jacket.item=jacket_double_breasted
+corpo exec. slick. grey three piece suit, white hair undercut | hair.style=undercut wears=waistcoat wears=jacket_double_breasted expression.mood=smug
+a grey crew cut, a sergeant | hair.style=crew
+a wise king | outfit.look=king expression.mood=thoughtful
+a wise old turtle man | expression.mood=thoughtful warns
+a man conducting an orchestra | outfit.look=white_tie wears=coat_tails
+an orchestra conductor, a man of 60 | outfit.look=white_tie
+a boxer with red boxing gloves | wears=gloves_boxing
+a roman centurion with a galea | wears=helmet_galea
+a pharaoh with a nemes | wears=hat_nemes
+an astronaut with a life support pack | wears=backpack_space
+a queen at her coronation | outfit.look=queen
+a duchess at a banquet | outfit.look=court_lady
+a man at a costume party | identity.sex>0.5
+ww1 soldier | outfit.look=ww1_infantry
+a butler with impeccable posture | pose.slouch<-0.1
+a carpenter with nine fingers | outfit.look=carpenter warns
+a gold digger with a pickaxe in his hand | outfit.look=prospector warns
+a sailor with an orange life jacket | wears=vest_leather/vest_puffer warns
+{"character": {"age": 40, "sex": "female", "outfit": "pirate captain"}} | identity.age=40 outfit.look=pirate_her/pirate_captain
+{"npc": {"age": 62, "job": "shopkeeper", "beard": "handlebar moustache"}} | identity.age=62
+a widow, 45, black mourning dress, veil | wears=dress_victorian wears=veil_black
+jarl, 50s, long hair shaved at the sides | hair.fade=undercut hair.style=long_men/long_layered
+bride, lace dress with long sleeves, veil, loose curls | outfit.look=bride dress.color=#f5f2ea warns
+the bad boy: leather jacket, eyebrow slit, 21 | brows.slits=1 identity.age=21 identity.sex>0.5
+a fisherman | hat.item=auto
+a cowgirl with a messy bun | hair.style=messy_bun hat.item=none
+{"hair": {"type": "box braids", "length": "waist"}, "age": 39, "sex": "female"} | hair.style=box_braids/box_braids_long
+{"hair": {"length": "shoulder", "color": "red"}, "sex": "female"} | hair.style=shoulder_layers/lob/long_bob
+a peasant with boils, sunken eyes | marks.acne>0.8
+a detective with a chrome jaw | face_plate.style=jaw outfit.look=detective
+a survivor who hasn't seen the sun in years | skin.tone=porcelain/pale/very_pale/fair/ivory/auto
+a mechanic with oil stains on his face | outfit.look=mechanic
+a tired doctor, 5 o'clock shadow | beard.style=stubble
+a roman senator, hair combed forward | hair.forward>0.4
+a trucker, orange jumpsuit half undone, sleeves tied round his waist | wears=jumpsuit/coverall/jumpsuit_plain warns
+a referee with a yellow card | outfit.look=referee_him/tracksuit_him warns
+a model with a bold red lip | lipstick.amount>0.3
+a highlander, red kilt, bare legs | bottom.color=#b3161f
+a mall cop turned zombie | fantasy.race=zombie
+an aerobics instructor, big permed blonde hair | hair.style=big_curls
+overalls over a rainbow striped tee, a woman of 25 | top.pattern=retro_stripes wears=overalls_denim
+a man in head-to-toe denim | identity.sex>0.5
+a bridesmaid in sage green velvet | dress.fabric=velvet dress.color=#8c9a7b
+a woman on the beach | outfit.look=beach_her/poolside_her
+a man on the beach | outfit.look=beach_him/deck_him bottom.item=auto
+a woman jogging in the park | outfit.look=marathon_her/gym_her/yoga_her/track_day
+a man walking his dog in winter | outfit.look=winter_coat/winter_him/winter_walk/snow_day_him
+a woman going to a job interview | outfit.look=office_blouse/office_her/blazer_and_jeans/pinstripe_trouser_suit/skirt_suit
+a boxer in the ring | -wears=ring_band
+a soldier with a gun | wears=rifle -wears=pistol
+a man with a diving mask | wears=mask_diving
+a diver with fins | wears=fins_diving
+a man in white tie | wears=coat_tails wears=trousers_tuxedo
+a woman at a masked ball | outfit.look=masquerade_her
+a man at a masked ball | outfit.look=masquerade_him
+a nurse in the snow | outfit.look=nurse
+a woman on the beach in 1920 | outfit.look=flapper/twenties_her/twenties_day_her
+a woman in a red coat in the snow | jacket.color=#b3161f
+a man in bed | outfit.look=pyjamas
+a tired single mum, 34, messy bun, stained hoodie, leggings | hair.style=messy_bun expression.mood=tired
+ice hockey goalie, 25, sweaty hair, missing front teeth | wears=jersey_hockey
+drag queen with huge red wig, sequin gown, dramatic makeup | identity.sex>0.5 wears=dress_evening beard.style=none
+a mummy, bandages, glowing eyes | fantasy.race=ghoul
+undertaker, tall and thin, top hat, black frock coat, pale, 50 | wears=coat_frock wears=hat_top body.height>180
+a hippie, round glasses, tie-dye shirt, flared jeans, 28 | top.pattern=tie_dye wears=flares_patched -wears=shirt_and_tie
+barbershop quartet singer, striped vest, straw boater, waxed moustache | wears=hat_straw_wide wears=waistcoat/waistcoat_open
+a boxer after the fight, split lip, black eye, robe over the shoulders | wears=bathrobe
+magical girl outfit, pink frills, twin tails, age 20 | wears=dress_frill_party identity.age=20
+Frank, 58, has worked here for thirty years | identity.age=58
+a one-eyed orc blacksmith | wears=eyepatch fantasy.race=orc
+a woman of 32, blue jeans, white blouse, a grey blazer >> make the jeans ripped | bottom.torn>0.4 body.muscle<0.5
+a man in a leather jacket and a grey t-shirt >> make the t-shirt tighter and black | top.color=#0b0b0c top.fit<0
+a man in a leather jacket and a grey t-shirt >> put a hoodie under the jacket | layer.item=hoodie jacket.item=leather_jacket
+a man with a full beard >> shave off the beard, keep the moustache | beard.style=moustache
+a woman, brown hair in a ponytail >> dye the hair pink and cut it to chin length | hair.color=pink hair.style=bob
+a woman in a summer dress >> winter version of her | outfit.look=snow_day_her/winter_her/winter_coat
+a man of 45, short beard >> a cyborg version of him | outfit.look=street_metal
+a man of 45, short beard >> bloody and beaten up | bruise.eye_left>0.3 outfit.blood>0.3
+a woman in a blouse, jeans and a blazer >> make the outfit more formal | outfit.look=pinstripe_trouser_suit
+a man in a white shirt >> roll up the sleeves | warns
+a woman with glasses >> remove the glasses and add freckles | glasses.item=none freckles.amount>0.3
+a woman of 40, blonde >> she just came out of the rain | hair.wetness>0.4 outfit.wet>0.3
+an elf ranger, woman, green cloak, bow >> replace the bow with two daggers | held.item=dagger held_left.item=dagger
+a knight in plate armour, 35 >> battle damaged version | outfit.look=knight outfit.dirt>0.2
+a woman in a long blue evening dress >> same dress in emerald velvet | dress.fabric=velvet dress.color=#137a55
+an old man, bald, long grey beard >> give him hair again | -wears=wig hair.style=side_part/short/textured_crop/messy_short/ivy_league/crew/auto
+an old man, grey beard >> deeper wrinkles, sunken eyes, missing tooth | teeth.missing>0.3
+an old man, grey beard >> undo that and make him smile | expression.mood=happy warns
+{"sex": "f", "age": 30, "torso": "leather armor", "legs": "chainmail leggings", "feet": "iron boots", "head": "hood"} | wears=armor_leather
+{"gender": "male", "species": "orc", "armor": "heavy spiked iron armor", "mainHand": "war axe", "offHand": "shield"} | wears=armor_plate held.item=axe_battle
+{"type": "NPC", "occupation": "blacksmith", "age_range": "40-50", "build": "muscular"} | outfit.look=blacksmith
+{"appearance": {"hair": {"color": "black", "style": "short"}}, "sex": "male"} | hair.style=textured_crop/short_crop/buzz/crew_cut/side_part/short_sides hair.color=black
+a red dress with small white flowers | dress.color=#b3161f dress.pattern=floral dress.pattern_color=#f4f3f0
+the leader of a cult | outfit.look=cultist
+the boss of a gang, 50 | outfit.look=mafia_boss
+a member of a street crew | outfit.look=street_durag/street_hoodie/street_gang
+leader of the resistance, 45, scarred | outfit.look=rebel_fighter
+a rescue team member | outfit.look=paramedic
+a team medic | outfit.look=paramedic/field_medic
+a construction crew foreman | outfit.look=site_manager
+the head of security | outfit.look=security_guard
+the head of a crime family | outfit.look=mafia_boss
+a member of a biker gang | outfit.look=biker
+{"description": "**Name:** Kael Durran\n**Age:** 27\n**Build:** lean, wiry\n**Hair:** shoulder-length, dirty blond, tied back\n**Eyes:** pale grey\n**Outfit:** linen shirt, dark trousers, knee-high boots\n**Distinguishing features:** burn scar on the left cheek\n**Personality:** quiet, distrustful"} | identity.age=27 hair.style=low_ponytail/ponytail_low/ponytail wears=boots_knee
+{"description": "## Character: Tova Lindqvist\n\n* **Race**: Human (Norwegian)\n* **Class**: Ranger\n* **Age**: 41\n* **Appearance**: weathered skin, ash blonde hair in a single braid\n* **Clothing**: green hooded cloak, brown leather armour\n* **Weapons**: longbow, hunting knife"} | identity.age=41 outfit.look=wood_ranger/ranger wears=armor_leather
+{"description": "1. Name: Otis Pike\n2. Role: gas station attendant\n3. Age: 55\n4. Look: beer belly, trucker cap, stained tank top, blue jeans, unshaven"} | identity.age=55 outfit.look=mechanic wears=cap_trucker
+Name: Dr. Lena Vogt; Age: 38; Role: virologist; Appearance: thin, pale, short black bob, round glasses; Clothes: white lab coat over a grey turtleneck, dark trousers | identity.age=38 wears=lab_coat_open/lab_coat wears=glasses_round
+a man around 50 | identity.age=50
+a man, around fifty, grey beard | identity.age=50
+an elegant man, nearly sixty, silver hair | identity.age=60
+a nurse in a torn uniform | outfit.look=nurse outfit.torn>0.3
+a policeman in a muddy uniform | outfit.look=police_patrol outfit.mud>0.3
+a sergeant, his uniform is torn and muddy | identity.sex>0.5 outfit.torn>0.3 outfit.mud>0.3
+a paramedic named Dana who was on her night shift when the outbreak began, short dark hair | outfit.look=paramedic identity.sex<0.5
+a boxer with a split eyebrow | scar.forehead>0.3
+a knight, her armour is dented and rusty | identity.sex<0.5 wears=armor_plate warns
+a man in a hard hat | wears=helmet_hardhat
+a construction worker, yellow hard hat, hi-vis vest | wears=helmet_hardhat/helmet_hardhat_white
+a woman >> give her a hard hat | wears=helmet_hardhat
+Zombie variant of a construction worker: hard hat, hi-vis vest, torn jeans | fantasy.race=zombie wears=helmet_hardhat
+a soldier with a plate carrier | wears=armor_vest
+a soldier in camouflage uniform | bottom.pattern=camo_woodland
+{"description": "Please make an NPC for my cozy farming game: Hank, the friendly old carpenter. He is in his late sixties, broad-shouldered, has a bushy grey beard, and always wears a red flannel shirt and suspenders."} | outfit.look=carpenter wears=flannel_shirt identity.age>64
+{"description": "The player's mentor: a blind old monk. Bald, long white beard, simple brown robe, wooden staff. He was once a famous swordsman, and he still carries his old blade on his back."} | outfit.look=monk wears=robe_hooded
+{"description": "Main antagonist of our fantasy RPG. Name: Lady Seraphine Vale. She's a 300 year old vampire who looks about 30: tall, slender, porcelain skin, waist-length black hair, crimson eyes."} | identity.sex<0.5 identity.age=30
+Two characters: 1) a tall knight in silver armor 2) a short red-haired thief in dark leather | role=knight warns
+Name: Nyx; Ethnicity: Vietnamese; Body type: petite; Hairstyle: asymmetrical bob, black with neon green tips | hair.style=asymmetric_bob/asym_bob
+Create a nurse. She is tired. | outfit.look=nurse
+{"description": "a vampire, 30, crimson eyes"} | eyes.color=crimson
+a man in a desert camo jacket | jacket.pattern=camo_desert/camo_woodland
+an orchestra conductor, a woman of 45 | outfit.look=conductor_her
+a farmer, a woman of 50 | outfit.look=farmer/gardener
+Tom is 50, his hair is tied back | hair.style=low_ponytail/ponytail identity.age=50
+a man whose hair is slicked back | hair.style=slick_back/receding_long
+a nurse. Her hair is pulled back tightly | hair.style=low_ponytail/ponytail/slick_back/low_bun/bun_tight
+her black hair is worn loose, a dancer | hair.color=black
+a man, his hair is kept short | hair.style=textured_crop/short_crop/crew/buzz/side_part
+a woman, her hair is worn in a bun | hair.style=low_bun/messy_bun/high_bun/chignon/top_bun

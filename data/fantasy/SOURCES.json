@@ -1,0 +1,26 @@
+[
+ {
+  "files": [
+   "plates.npz"
+  ],
+  "title": "Where scales and tufts of fur sit on the skin",
+  "author": "Humanoid Maker",
+  "licence": "self-made",
+  "url": "",
+  "changes": "computed by tools/build_fantasy.py"
+ },
+ {
+  "files": [
+   "skeleton.npz",
+   "bones_stain.jpg",
+   "bones_form.jpg",
+   "bones_ao.jpg",
+   "bones_normal.jpg"
+  ],
+  "title": "Human Base Meshes (bundle v1.4.1): skeleton",
+  "author": "Blender Studio and the Blender community",
+  "licence": "CC0",
+  "url": "https://www.blender.org/download/demo-files/",
+  "changes": "Bones cut into pieces, simplified for five levels, unwrapped and fitted to this project's own body; normal, shade, form and stain pictures computed by tools/build_skeleton.py. No original file is included."
+ }
+]

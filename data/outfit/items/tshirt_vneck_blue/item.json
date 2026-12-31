@@ -1,0 +1,32 @@
+{
+ "id": "tshirt_vneck_blue",
+ "label": "Fitted V-neck T-shirt",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "casual",
+  "everyday",
+  "sport"
+ ],
+ "ref": "template",
+ "metres": 1.05135,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#2c558b"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "female_casualsuit01",
+ "url": "http://www.makehumancommunity.org/clothes/female_casualsuit01.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+}

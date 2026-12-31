@@ -1,0 +1,74 @@
+{
+ "id": "coat_tails",
+ "label": "Tailcoat",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#15161a"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "satin",
+   "color": "#0e0f12"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#0c0d10"
+  },
+  {
+   "name": "facing",
+   "dye": 2,
+   "fabric": "satin",
+   "color": "#0e0f12"
+  }
+ ],
+ "gap": 0.0035,
+ "tags": [
+  "tailcoat",
+  "tails",
+  "tail coat",
+  "white tie",
+  "dress coat",
+  "swallowtail coat",
+  "butler",
+  "conductor",
+  "magician",
+  "ringmaster",
+  "formal",
+  "evening wear",
+  "opera",
+  "orchestra",
+  "groom",
+  "victorian gentleman",
+  "black tie",
+  "morning coat",
+  "aristocrat"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.42595,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0028,
+ "title": "Tailcoat",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 66356,
+  "2": 19999,
+  "3": 4499,
+  "4": 1299
+ }
+}

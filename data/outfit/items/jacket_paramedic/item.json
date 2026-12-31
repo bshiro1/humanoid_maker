@@ -1,0 +1,39 @@
+{
+ "id": "jacket_paramedic",
+ "label": "Paramedic jacket",
+ "slot": "outer",
+ "tags": [
+  "medic",
+  "rescue",
+  "emergency"
+ ],
+ "ref": "template",
+ "metres": 1.86427,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#f80000",
+  "#d3d3d3",
+  "#b4b4b4"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "nylon"
+  },
+  {
+   "name": "hardware",
+   "fabric": "silver",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "EMT Uniform Jacket",
+ "url": "http://www.makehumancommunity.org/clothes/emt_uniform_jacket.html",
+ "source": "mh-clothes-medical-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

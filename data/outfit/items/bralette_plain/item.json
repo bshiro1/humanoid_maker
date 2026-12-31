@@ -1,0 +1,43 @@
+{
+ "id": "bralette_plain",
+ "label": "Plain bralette",
+ "slot": "underwear_top",
+ "ref": "female",
+ "metres": 0.70183,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "color": "#d9cbbd",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "jersey",
+   "color": "#d0c1b2",
+   "dye": 2
+  }
+ ],
+ "colors": [
+  "#d9cbbd",
+  "#d0c1b2"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "female",
+ "tags": [
+  "bra",
+  "soft",
+  "cotton",
+  "straps"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

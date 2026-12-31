@@ -1,0 +1,55 @@
+{
+ "metres": 0.52052,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "alpha": "alpha.png",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "watch_steel",
+ "label": "Steel wrist watch",
+ "slot": "watch",
+ "tags": [
+  "office",
+  "business",
+  "diver"
+ ],
+ "moves": "rigid",
+ "bone": "left_elbow",
+ "gap": 0.0004,
+ "see_through": true,
+ "colors": [
+  "#f3f7f9",
+  "#c9ccd0"
+ ],
+ "regions": [
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 2
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 1
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 2
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

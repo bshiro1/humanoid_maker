@@ -1,0 +1,37 @@
+{
+ "id": "skirt_full_long",
+ "label": "Long full skirt",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "boho",
+  "peasant"
+ ],
+ "ref": "template",
+ "metres": 1.63432,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#676e6f",
+  "#18191a"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "linen"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Skirt_Full_Long",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_long_full_skirt.html",
+ "source": "mh-clothes-skirts-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2
+ ],
+ "plain_when_dyed": true
+}

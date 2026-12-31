@@ -1,0 +1,70 @@
+{
+ "id": "vest_hivis",
+ "label": "High-visibility vest",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#e4571b"
+  },
+  {
+   "name": "reflective",
+   "dye": 0,
+   "fabric": "satin",
+   "color": "#b9bdc0"
+  },
+  {
+   "name": "zip",
+   "dye": 0,
+   "fabric": "plastic",
+   "color": "#2a2b2e"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#c9481a"
+  }
+ ],
+ "gap": 0.006,
+ "tags": [
+  "high visibility vest",
+  "hi-vis vest",
+  "safety vest",
+  "reflective vest",
+  "warning vest",
+  "worker",
+  "road worker",
+  "construction",
+  "builder",
+  "warehouse",
+  "orange",
+  "yellow",
+  "steward",
+  "marshal"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.40021,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "High-visibility vest",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 49448,
+  "2": 20000,
+  "3": 4500,
+  "4": 1300
+ }
+}

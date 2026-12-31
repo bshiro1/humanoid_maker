@@ -1,0 +1,49 @@
+{
+ "id": "glasses_halfrim",
+ "label": "Half-rim glasses",
+ "slot": "eyewear",
+ "tags": [
+  "office",
+  "elegant"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.001,
+ "see_through": true,
+ "ref": "template",
+ "metres": 0.11695,
+ "maps": {
+  "alpha": "alpha.png",
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#8dc88d",
+  "#0f1321",
+  "#dfe8ee"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "polished_gold"
+  },
+  {
+   "name": "brow",
+   "fabric": "gloss_plastic",
+   "dye": 2
+  },
+  {
+   "name": "lens",
+   "fabric": "glass",
+   "color": "#dfe8ee",
+   "dye": 0
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "spamrakuen",
+ "title": "Sagerfrog's Glasses 03",
+ "url": "http://www.makehumancommunity.org/clothes/sagerfrogs_glasses_03.html",
+ "source": "mh-clothes-glasses-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

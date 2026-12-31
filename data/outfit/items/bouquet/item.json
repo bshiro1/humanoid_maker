@@ -1,0 +1,61 @@
+{
+ "metres": 1.03498,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "bouquet",
+ "label": "Bunch of roses in paper",
+ "slot": "held",
+ "tags": [
+  "bouquet",
+  "flowers",
+  "roses",
+  "bride",
+  "wedding",
+  "valentine",
+  "date",
+  "gift",
+  "florist",
+  "romantic",
+  "bunch",
+  "flower"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "front",
+ "tip": 0.17,
+ "colors": [
+  "#a3182b",
+  "#3c6531",
+  "#e8dfcf"
+ ],
+ "regions": [
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 1
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "poplin",
+   "fabric": "poplin",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

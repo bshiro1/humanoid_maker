@@ -1,0 +1,24 @@
+{
+ "humanoid": 1,
+ "id": "robot_rivet",
+ "name": "Old Rivet",
+ "label": "Rusty veteran robot",
+ "tags": [
+  "scifi",
+  "science-fiction",
+  "robot",
+  "machine",
+  "old"
+ ],
+ "about": "Older than the factory that built it.",
+ "seed": 5,
+ "facts": {
+  "fallback_look": "star_pilot",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "robot",
+  "cyber.body": "veteran"
+ }
+}

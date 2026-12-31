@@ -1,0 +1,57 @@
+{
+ "id": "suit_bow_tie",
+ "label": "Grey suit with bow tie",
+ "slot": "one_piece",
+ "cut": "male",
+ "tags": [
+  "formal",
+  "wedding"
+ ],
+ "ref": "template",
+ "metres": 2.08756,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "colors": [
+  "#2f3032",
+  "#e1e3e5",
+  "#5c5284"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  },
+  {
+   "name": "shirt",
+   "fabric": "poplin",
+   "dye": 2
+  },
+  {
+   "name": "tie",
+   "fabric": "satin",
+   "dye": 3
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Jacket_bowtie_Pants",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_suit_with_jacket_and_bowtie.html",
+ "source": "mh-clothes-suits-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "gives_way": {
+  "top": [
+   "shirt",
+   "tie"
+  ],
+  "neckwear": [
+   "tie"
+  ]
+ },
+ "crisp": true
+}

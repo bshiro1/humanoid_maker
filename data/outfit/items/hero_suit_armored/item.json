@@ -1,0 +1,65 @@
+{
+ "id": "hero_suit_armored",
+ "label": "Hero suit, armoured",
+ "slot": "one_piece",
+ "ref": "male",
+ "metres": 1.82472,
+ "thickness": 0.0018,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "ripstop",
+   "color": "#26292d",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "ripstop",
+   "color": "#1b1d20",
+   "dye": 2
+  },
+  {
+   "name": "plate",
+   "fabric": "plastic",
+   "color": "#59624f",
+   "dye": 2
+  },
+  {
+   "name": "accent",
+   "fabric": "plastic",
+   "color": "#c4622a",
+   "dye": 3
+  },
+  {
+   "name": "flex",
+   "fabric": "rubber",
+   "color": "#17181a",
+   "dye": 0
+  }
+ ],
+ "colors": [
+  "#26292d",
+  "#1b1d20",
+  "#c4622a"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "superhero",
+  "armour",
+  "plates",
+  "costume",
+  "action",
+  "soldier"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work",
+ "layer": 12
+}

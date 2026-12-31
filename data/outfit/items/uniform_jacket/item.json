@@ -1,0 +1,42 @@
+{
+ "id": "uniform_jacket",
+ "label": "Uniform jacket",
+ "slot": "outer",
+ "tags": [
+  "police",
+  "pilot",
+  "conductor",
+  "captain",
+  "security"
+ ],
+ "gap": 0.003,
+ "ref": "template",
+ "metres": 1.46562,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#262b41",
+  "#d4bc71"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  },
+  {
+   "name": "hardware",
+   "fabric": "brass",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "uniform jacket (train driver)",
+ "url": "http://www.makehumancommunity.org/clothes/uniform_jacket_train_driver.html",
+ "source": "mh-clothes-pd-uniform-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

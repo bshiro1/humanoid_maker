@@ -1,0 +1,54 @@
+{
+ "metres": 0.47731,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "sneakers_running",
+ "slot": "shoes",
+ "heel": 0.01,
+ "gap": 0.001,
+ "label": "Running shoes",
+ "tags": [
+  "everyday",
+  "sport",
+  "gym"
+ ],
+ "sole": 0.024,
+ "colors": [
+  "#2a2c31",
+  "#e2572b",
+  "#f1f0ec"
+ ],
+ "regions": [
+  {
+   "name": "athletic_mesh",
+   "fabric": "athletic_mesh",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "jersey",
+   "dye": 1
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 3
+  },
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

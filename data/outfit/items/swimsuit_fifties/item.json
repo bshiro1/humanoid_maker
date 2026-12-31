@@ -1,0 +1,32 @@
+{
+ "id": "swimsuit_fifties",
+ "label": "Fifties swimsuit",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "beach",
+  "retro",
+  "swim"
+ ],
+ "ref": "template",
+ "metres": 1.1753,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#ed0b4b"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Vintage Swimwear1~50s strapless",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_vintage_swimwear150s_strapless.html",
+ "source": "mh-clothes-swimwear-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

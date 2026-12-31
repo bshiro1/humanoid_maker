@@ -1,0 +1,72 @@
+{
+ "id": "thobe",
+ "label": "Thobe",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#f1f0ea"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#f1f0ea"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "pearl",
+   "color": "#f3f0e6"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#dedcd2"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "thobe",
+  "thawb",
+  "dishdasha",
+  "kandura",
+  "arab",
+  "saudi",
+  "emirati",
+  "gulf",
+  "qatari",
+  "sheikh",
+  "muslim",
+  "white robe",
+  "middle eastern",
+  "ankle-length shirt",
+  "jubba",
+  "galabeya"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.92215,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "Thobe",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 66550,
+  "2": 20000,
+  "3": 4500,
+  "4": 1299
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "dress_bodycon",
+ "label": "Bodycon dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "jersey",
+   "color": "#8e1f2f"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "jersey",
+   "color": "#8e1f2f"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "bodycon dress",
+  "bodycon",
+  "tight dress",
+  "stretch dress",
+  "pencil dress",
+  "club dress",
+  "party dress",
+  "clubbing",
+  "night out",
+  "cocktail dress",
+  "figure-hugging",
+  "jersey dress",
+  "midi dress"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.38837,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Bodycon dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 63232,
+  "2": 19999,
+  "3": 4499,
+  "4": 1300
+ }
+}

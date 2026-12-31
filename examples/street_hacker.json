@@ -1,0 +1,21 @@
+{
+ "name": "Street Hacker",
+ "about": "Near future: hoodie, coloured streaks, glasses. Tier 3.",
+ "params": {
+  "age": 23,
+  "sex": "female",
+  "build": "skinny",
+  "hair": "black bob with blue streaks",
+  "eyes": "dark brown",
+  "clothes": {
+   "hoodie": "grey",
+   "bottom": "ripped black jeans",
+   "shoes": "sneakers"
+  },
+  "glasses": "round",
+  "piercing": "nose ring",
+  "face_paint.design": "circuit",
+  "face_paint.color": "#38c8ff",
+  "mood": "focused"
+ }
+}

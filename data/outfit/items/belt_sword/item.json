@@ -1,0 +1,86 @@
+{
+ "metres": 2.79367,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "belt_sword",
+ "label": "Belt with sword",
+ "slot": "belt",
+ "layer": 63,
+ "tags": [
+  "knight",
+  "medieval",
+  "fantasy",
+  "warrior"
+ ],
+ "stiff": [
+  "sword_leather_worn",
+  "sword_steel",
+  "sword_leather",
+  "sword_polished_gold"
+ ],
+ "moves": "cloth",
+ "gap": 0.003,
+ "thickness": 0.003,
+ "see_through": true,
+ "colors": [
+  "#3c2315",
+  "#22150d",
+  "#a3a7ac"
+ ],
+ "regions": [
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "sword_leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  },
+  {
+   "name": "sword_steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "sword_leather",
+   "fabric": "leather",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project",
+ "gives_way": {
+  "robe_wizard": [
+   "leather_worn",
+   "steel"
+  ],
+  "kimono": [
+   "leather_worn",
+   "steel"
+  ],
+  "yukata": [
+   "leather_worn",
+   "steel"
+  ],
+  "hanfu": [
+   "leather_worn",
+   "steel"
+  ]
+ }
+}

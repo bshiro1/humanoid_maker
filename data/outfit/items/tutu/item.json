@@ -1,0 +1,55 @@
+{
+ "metres": 3.0338,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "tutu",
+ "label": "Tutu",
+ "slot": "bottom",
+ "tags": [
+  "tutu",
+  "ballerina",
+  "ballet",
+  "dancer",
+  "dance",
+  "skirt",
+  "tulle",
+  "performance",
+  "stage",
+  "swan",
+  "princess",
+  "fairy"
+ ],
+ "moves": "cloth",
+ "gap": 0.002,
+ "thickness": 0.001,
+ "layer": 34,
+ "stiff": [
+  "tulle"
+ ],
+ "see_through": true,
+ "cut": "female",
+ "over_suit": true,
+ "with": {
+  "one_piece": "leotard"
+ },
+ "colors": [
+  "#eae5e7"
+ ],
+ "regions": [
+  {
+   "name": "tulle",
+   "fabric": "poplin",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

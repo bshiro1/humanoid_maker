@@ -1,0 +1,37 @@
+{
+ "id": "hat_top",
+ "label": "Top hat",
+ "slot": "head",
+ "tags": [
+  "victorian",
+  "magician",
+  "steampunk"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.8655,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#0f0f0f",
+  "#253f82"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "satin"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "tophat1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_tophat1.html",
+ "source": "mh-clothes-hats-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

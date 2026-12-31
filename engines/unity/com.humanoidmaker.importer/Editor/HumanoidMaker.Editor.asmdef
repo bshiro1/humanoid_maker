@@ -1,0 +1,1 @@
+{ "name": "HumanoidMaker.Editor", "rootNamespace": "HumanoidTools.EditorTools", "references": ["HumanoidMaker.Runtime"], "includePlatforms": ["Editor"], "autoReferenced": true }

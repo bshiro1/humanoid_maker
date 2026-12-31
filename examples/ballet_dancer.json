@@ -1,0 +1,18 @@
+{
+ "name": "Ballet Dancer",
+ "about": "Slender, long neck, leotard. Tier 2.",
+ "params": {
+  "age": 24,
+  "sex": "female",
+  "build": "slender",
+  "neck": "long",
+  "legs": "long",
+  "hair": "sleek low bun",
+  "clothes": {
+   "dress": "pink leotard",
+   "shoes": "ballet flats"
+  },
+  "pose": "arms_open",
+  "mood": "relieved"
+ }
+}

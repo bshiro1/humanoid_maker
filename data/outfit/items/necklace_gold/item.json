@@ -1,0 +1,34 @@
+{
+ "metres": 0.11741,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "necklace_gold",
+ "label": "Gold chain",
+ "slot": "necklace",
+ "tags": [
+  "chain",
+  "street"
+ ],
+ "moves": "cloth",
+ "gap": 0.0003,
+ "see_through": true,
+ "colors": [
+  "#d7b062"
+ ],
+ "regions": [
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

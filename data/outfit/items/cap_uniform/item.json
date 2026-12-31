@@ -1,0 +1,40 @@
+{
+ "id": "cap_uniform",
+ "label": "Peaked uniform cap",
+ "slot": "head",
+ "tags": [
+  "police",
+  "pilot",
+  "captain",
+  "conductor",
+  "officer"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.80307,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#252a3f",
+  "#c0ae68"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "uniform cap (train driver)",
+ "url": "http://www.makehumancommunity.org/clothes/uniform_cap_train_driver.html",
+ "source": "mh-clothes-pd-uniform-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

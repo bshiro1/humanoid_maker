@@ -1,0 +1,23 @@
+{
+ "id": "oxford_shoes",
+ "label": "Oxford shoes",
+ "slot": "shoes",
+ "ref": "template",
+ "metres": 0.75829,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#0c0c0c",
+  "#cfcfcf"
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Mindfront",
+ "title": "Shoes Oxford male",
+ "url": "http://www.makehumancommunity.org/clothes/shoes_oxford_male.html",
+ "source": "mh-clothes-footwear-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

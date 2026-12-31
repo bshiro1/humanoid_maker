@@ -1,0 +1,45 @@
+{
+ "id": "headscarf",
+ "label": "Headscarf, tied at the nape",
+ "slot": "head",
+ "ref": "template",
+ "metres": 0.51224,
+ "thickness": 0.0009,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin",
+   "color": "#4a5a7d",
+   "dye": 1
+  },
+  {
+   "name": "edge",
+   "fabric": "poplin",
+   "color": "#e6dcc6",
+   "dye": 2
+  }
+ ],
+ "colors": [
+  "#4a5a7d",
+  "#e6dcc6"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "scarf",
+  "kerchief",
+  "vintage",
+  "summer",
+  "farmer",
+  "cotton"
+ ],
+ "hair": "tuck",
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

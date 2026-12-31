@@ -1,0 +1,51 @@
+{
+ "metres": 6.84913,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "alpha": "alpha.png",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "glasses_rectangle",
+ "label": "Rectangular metal glasses",
+ "slot": "eyewear",
+ "tags": [
+  "office",
+  "business"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0002,
+ "see_through": true,
+ "push": false,
+ "colors": [
+  "#2c2e33",
+  "#eef3f5",
+  "#a39b8a"
+ ],
+ "regions": [
+  {
+   "name": "black_metal",
+   "fabric": "black_metal",
+   "dye": 1
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 3
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

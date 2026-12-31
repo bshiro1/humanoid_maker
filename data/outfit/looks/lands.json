@@ -1,0 +1,1189 @@
+{
+ "mariachi_him": {
+  "label": "Mariachi suit",
+  "for": "male",
+  "tags": [
+   "mexican",
+   "music",
+   "performer",
+   "festive",
+   "traditional"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f3f1ea",
+    "tuck": true
+   },
+   "neckwear": {
+    "item": "bow_tie_silk",
+    "color": "#a3161f"
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#17171a",
+    "color2": "#2b2b31",
+    "color3": "#dcdde1"
+   },
+   "bottom": {
+    "item": "suit_trousers",
+    "color": "#17171a"
+   },
+   "belt": {
+    "item": "belt_western",
+    "color": "#17171a"
+   },
+   "head": {
+    "item": "hat_straw_wide",
+    "color": "#1b191a",
+    "color2": "#cfd0d4"
+   },
+   "shoes": {
+    "item": "boots_cowboy",
+    "color": "#17171a"
+   }
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "mariachi_her": {
+  "label": "Mariachi suit with a long skirt",
+  "for": "female",
+  "tags": [
+   "mexican",
+   "music",
+   "performer",
+   "festive",
+   "traditional"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f3f1ea",
+    "tuck": true
+   },
+   "neckwear": {
+    "item": "bow_tie_silk",
+    "color": "#a3161f"
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#17171a",
+    "color2": "#2b2b31",
+    "color3": "#dcdde1"
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#17171a"
+   },
+   "head": {
+    "item": "hat_straw_wide",
+    "color": "#1b191a",
+    "color2": "#cfd0d4"
+   },
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#17171a"
+   }
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "gaucho_him": {
+  "label": "Gaucho",
+  "for": "any",
+  "tags": [
+   "argentine",
+   "rider",
+   "ranch",
+   "traditional",
+   "south",
+   "american"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#efe8d8"
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#3a2a20"
+   },
+   "outer": {
+    "item": "poncho",
+    "color": "#7a1f22"
+   },
+   "bottom": {
+    "item": "trousers_harem",
+    "color": "#6f6350"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#4a2d1c"
+   },
+   "head": {
+    "item": "hat_wide",
+    "color": "#2a2019"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#3b2618"
+   }
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "maasai_him": {
+  "label": "Red shuka and beads",
+  "for": "any",
+  "tags": [
+   "african",
+   "maasai",
+   "traditional",
+   "herder",
+   "warrior"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "toga",
+    "color": "#a81c1f",
+    "color2": "#7d1518",
+    "color3": "#1b2a5c",
+    "pattern": "tartan",
+    "pattern_color": "#1a1a22"
+   },
+   "necklace": {
+    "item": "necklace_beads"
+   },
+   "bracelet": {
+    "item": "bracelet_leather"
+   },
+   "shoes": {
+    "item": "sandals"
+   }
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "rabbi_him": {
+  "label": "Black coat and hat of a rabbi",
+  "for": "male",
+  "tags": [
+   "jewish",
+   "religious",
+   "formal"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f4f3ef",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "suit_trousers",
+    "color": "#17171a"
+   },
+   "outer": {
+    "item": "overcoat",
+    "color": "#17171a"
+   },
+   "head": {
+    "item": "hat_fedora",
+    "color": "#17171a"
+   },
+   "shoes": {
+    "item": "shoes_oxford",
+    "color": "#17171a"
+   }
+  },
+  "ages": [
+   22,
+   80
+  ]
+ },
+ "imam_him": {
+  "label": "Long white robe and cap",
+  "for": "male",
+  "tags": [
+   "muslim",
+   "religious",
+   "modest"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "thobe",
+    "color": "#f1eee6"
+   },
+   "head": {
+    "item": "hat_turban",
+    "color": "#f1eee6"
+   },
+   "shoes": {
+    "item": "sandals"
+   }
+  },
+  "ages": [
+   25,
+   80
+  ]
+ },
+ "mountie": {
+  "label": "Red tunic of a mounted police officer",
+  "for": "any",
+  "tags": [
+   "canadian",
+   "police",
+   "ceremonial",
+   "uniform"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#d9d2bf",
+    "tuck": true
+   },
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#a3151c"
+   },
+   "bottom": {
+    "item": "riding_breeches",
+    "color": "#1b2233"
+   },
+   "belt": {
+    "item": "belt_leather"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#6a4326"
+   },
+   "head": {
+    "item": "hat_wide",
+    "color": "#7a5a3c",
+    "color2": "#4a3423"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#4f301b"
+   }
+  },
+  "ages": [
+   20,
+   58
+  ]
+ },
+ "babushka_her": {
+  "label": "Headscarf, cardigan and long skirt",
+  "for": "female",
+  "tags": [
+   "slavic",
+   "russian",
+   "village",
+   "grandmother",
+   "old",
+   "traditional"
+  ],
+  "wear": {
+   "top": {
+    "item": "blouse_silk",
+    "color": "#e9e2d2"
+   },
+   "mid": {
+    "item": "cardigan",
+    "color": "#5a4a5c"
+   },
+   "bottom": {
+    "item": "skirt_full_long",
+    "color": "#3d3346"
+   },
+   "outer": {
+    "item": "apron_floral"
+   },
+   "head": {
+    "item": "headscarf",
+    "color": "#a3262c",
+    "color2": "#e8d9b0",
+    "pattern": "roses",
+    "pattern_color": "#e9c66a"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#6a5648"
+   },
+   "shoes": {
+    "item": "boots_ankle",
+    "color": "#2c2320"
+   }
+  },
+  "ages": [
+   45,
+   95
+  ]
+ },
+ "matador_him": {
+  "label": "Suit of lights of a bullfighter",
+  "for": "any",
+  "tags": [
+   "spanish",
+   "performer",
+   "arena",
+   "traditional"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f5f3ee",
+    "tuck": true
+   },
+   "neckwear": {
+    "item": "tie_silk",
+    "color": "#17171a"
+   },
+   "mid": {
+    "item": "doublet",
+    "color": "#8c1526",
+    "color2": "#c9a24a",
+    "color3": "#c9a24a"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#8c1526",
+    "color3": "#c9a24a"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#17171a"
+   },
+   "socks": {
+    "item": "socks_knee",
+    "color": "#e79fb0"
+   },
+   "shoes": {
+    "item": "shoes_loafer_classic",
+    "color": "#17171a"
+   }
+  },
+  "ages": [
+   18,
+   50
+  ]
+ },
+ "gondolier_him": {
+  "label": "Striped shirt of a gondolier",
+  "for": "any",
+  "tags": [
+   "venetian",
+   "italian",
+   "boat",
+   "summer"
+  ],
+  "wear": {
+   "top": {
+    "item": "longsleeve",
+    "color": "#f3f1ea",
+    "pattern": "breton",
+    "pattern_color": "#1f2f55"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#191a1f"
+   },
+   "belt": {
+    "item": "belt_leather_black"
+   },
+   "head": {
+    "item": "hat_straw_wide",
+    "color": "#dcc58e",
+    "color2": "#a3161f"
+   },
+   "shoes": {
+    "item": "shoes_loafer",
+    "color": "#17171a"
+   }
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "hula_her": {
+  "label": "Hula dancer",
+  "for": "female",
+  "tags": [
+   "hawaiian",
+   "polynesian",
+   "dance",
+   "beach",
+   "festive"
+  ],
+  "wear": {
+   "top": {
+    "item": "tube_top",
+    "color": "#a3341f",
+    "pattern": "hibiscus",
+    "pattern_color": "#f3e3b8"
+   },
+   "bottom": {
+    "item": "skirt_tiered",
+    "color": "#8fa653"
+   },
+   "head": {
+    "item": "flower_crown"
+   },
+   "necklace": {
+    "item": "necklace_beads"
+   }
+  },
+  "ages": [
+   18,
+   60
+  ]
+ },
+ "hula_him": {
+  "label": "Hula dancer",
+  "for": "male",
+  "tags": [
+   "hawaiian",
+   "polynesian",
+   "dance",
+   "beach",
+   "festive"
+  ],
+  "wear": {
+   "bottom": {
+    "item": "wrap_hide",
+    "color": "#8c2a1c",
+    "pattern": "hibiscus",
+    "pattern_color": "#f0d9a0"
+   },
+   "head": {
+    "item": "flower_crown"
+   },
+   "necklace": {
+    "item": "necklace_beads"
+   }
+  },
+  "ages": [
+   18,
+   60
+  ]
+ },
+ "temple_dancer_her": {
+  "label": "Classical Indian dancer",
+  "for": "female",
+  "tags": [
+   "indian",
+   "dance",
+   "performer",
+   "temple",
+   "festive"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "sari",
+    "color": "#c2451c",
+    "color2": "#d8ad3f",
+    "color3": "#8c1230"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#c9a24a"
+   },
+   "head": {
+    "item": "hair_flower"
+   },
+   "necklace": {
+    "item": "necklace_gold"
+   },
+   "bracelet": {
+    "item": "bracelet_bangles"
+   },
+   "earrings": {
+    "item": "earrings_drop"
+   }
+  },
+  "ages": [
+   18,
+   60
+  ]
+ },
+ "bollywood_her": {
+  "label": "Glittering lehenga of a film star",
+  "for": "female",
+  "tags": [
+   "indian",
+   "film",
+   "star",
+   "festive",
+   "glamour",
+   "dance"
+  ],
+  "wear": {
+   "top": {
+    "item": "choli",
+    "color": "#a81565"
+   },
+   "bottom": {
+    "item": "skirt_lehenga",
+    "color": "#a81565"
+   },
+   "necklace": {
+    "item": "necklace_gold"
+   },
+   "bracelet": {
+    "item": "bracelet_bangles"
+   },
+   "earrings": {
+    "item": "earrings_drop"
+   },
+   "shoes": {
+    "item": "heels_strap",
+    "color": "#c9a24a"
+   }
+  },
+  "ages": [
+   18,
+   60
+  ]
+ },
+ "yeoman_warder": {
+  "label": "Red coat and ruff of a tower guard",
+  "for": "any",
+  "tags": [
+   "english",
+   "guard",
+   "ceremonial",
+   "history",
+   "tower"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#efe9da"
+   },
+   "neckwear": {
+    "item": "ruff"
+   },
+   "outer": {
+    "item": "coat_frock",
+    "color": "#a3151c",
+    "color2": "#c9a24a",
+    "color3": "#c9a24a"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#17171a"
+   },
+   "bottom": {
+    "item": "breeches",
+    "color": "#a3151c",
+    "color3": "#c9a24a"
+   },
+   "legwear": {
+    "item": "tights_opaque",
+    "color": "#a3151c"
+   },
+   "head": {
+    "item": "hat_wide",
+    "color": "#17161a",
+    "color2": "#a3151c"
+   },
+   "shoes": {
+    "item": "shoes_monk_strap",
+    "color": "#17171a"
+   }
+  },
+  "ages": [
+   30,
+   72
+  ]
+ },
+ "grenadier_guard": {
+  "label": "Red tunic of a palace guard",
+  "for": "any",
+  "tags": [
+   "british",
+   "guard",
+   "ceremonial",
+   "uniform",
+   "palace"
+  ],
+  "wear": {
+   "outer": {
+    "item": "uniform_jacket",
+    "color": "#b0141c"
+   },
+   "bottom": {
+    "item": "uniform_trousers",
+    "color": "#15161b"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#f2f0ea"
+   },
+   "head": "hat_bearskin",
+   "shoes": {
+    "item": "shoes_oxford",
+    "color": "#17171a"
+   }
+  },
+  "ages": [
+   19,
+   45
+  ]
+ },
+ "cossack_him": {
+  "label": "Cossack",
+  "for": "any",
+  "tags": [
+   "ukrainian",
+   "russian",
+   "rider",
+   "steppe",
+   "history",
+   "warrior"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "robe_wizard",
+    "color": "#2a2f45",
+    "color2": "#b0313a"
+   },
+   "bottom": {
+    "item": "trousers_harem",
+    "color": "#7a1f22"
+   },
+   "belt": {
+    "item": "belt_sword"
+   },
+   "head": {
+    "item": "hat_ushanka",
+    "color": "#1a1919",
+    "color2": "#2b2725"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#17171a"
+   }
+  },
+  "ages": [
+   18,
+   65
+  ]
+ },
+ "kung_fu": {
+  "label": "Black kung fu suit",
+  "for": "any",
+  "tags": [
+   "chinese",
+   "martial",
+   "fight",
+   "dojo",
+   "temple"
+  ],
+  "wear": {
+   "top": {
+    "item": "gi_jacket",
+    "color": "#19191d",
+    "color2": "#26262b"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#19191d"
+   },
+   "shoes": {
+    "item": "slippers",
+    "color": "#1c1c20",
+    "color2": "#e9e4d8"
+   }
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "shaolin": {
+  "label": "Shaolin monk",
+  "for": "any",
+  "tags": [
+   "chinese",
+   "martial",
+   "monk",
+   "temple"
+  ],
+  "wear": {
+   "top": {
+    "item": "gi_jacket",
+    "color": "#c4731f",
+    "color2": "#7a3a16"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#c4731f"
+   },
+   "necklace": {
+    "item": "necklace_beads"
+   },
+   "socks": {
+    "item": "socks_knee",
+    "color": "#e6dfcf"
+   },
+   "shoes": {
+    "item": "slippers",
+    "color": "#5d5f66"
+   }
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "shepherd_him": {
+  "label": "Shepherd in a field jacket",
+  "for": "any",
+  "tags": [
+   "farm",
+   "country",
+   "hills",
+   "sheep",
+   "outdoor"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#c9bb98"
+   },
+   "mid": {
+    "item": "sweater_fisherman",
+    "color": "#6d6a55"
+   },
+   "outer": {
+    "item": "field_jacket",
+    "color": "#4b4a33"
+   },
+   "bottom": {
+    "item": "trousers_wool",
+    "color": "#5a4c3a"
+   },
+   "head": {
+    "item": "cap_flat",
+    "color": "#5b5340"
+   },
+   "shoes": {
+    "item": "boots_rain",
+    "color": "#39402e"
+   }
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "reggae_him": {
+  "label": "Reggae musician",
+  "for": "any",
+  "tags": [
+   "jamaican",
+   "caribbean",
+   "music",
+   "relaxed",
+   "summer"
+  ],
+  "wear": {
+   "top": {
+    "item": "tank_top",
+    "color": "#f0ede2"
+   },
+   "mid": {
+    "item": "cardigan",
+    "color": "#3f6b3a",
+    "pattern": "stripes",
+    "pattern_color": "#d6b02c"
+   },
+   "bottom": {
+    "item": "jeans",
+    "color": "#4c5a6b"
+   },
+   "head": {
+    "item": "beanie_slouch",
+    "color": "#3f7a3c",
+    "pattern": "chest_band",
+    "pattern_color": "#c23a2a"
+   },
+   "necklace": {
+    "item": "necklace_beads"
+   },
+   "shoes": {
+    "item": "sandals"
+   }
+  },
+  "ages": [
+   18,
+   70
+  ]
+ },
+ "flying_ace": {
+  "label": "Leather jacket, helmet and goggles of an early pilot",
+  "for": "any",
+  "tags": [
+   "pilot",
+   "history",
+   "ww1",
+   "ww2",
+   "aviator",
+   "adventure"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#b9a88a",
+    "tuck": true
+   },
+   "outer": {
+    "item": "leather_jacket",
+    "color": "#4a2f1e"
+   },
+   "neckwear": {
+    "item": "scarf_wool",
+    "color": "#efe9da"
+   },
+   "bottom": {
+    "item": "riding_breeches",
+    "color": "#7a6a4a"
+   },
+   "belt": {
+    "item": "belt_leather"
+   },
+   "gloves": {
+    "item": "gloves_leather",
+    "color": "#3a2417"
+   },
+   "eyewear": {
+    "item": "goggles_forehead"
+   },
+   "shoes": {
+    "item": "boots_riding",
+    "color": "#33211a"
+   }
+  },
+  "ages": [
+   18,
+   55
+  ]
+ },
+ "lederhosen_him": {
+  "label": "Leather shorts with braces",
+  "for": "any",
+  "tags": [
+   "bavarian",
+   "alpine",
+   "festival",
+   "traditional",
+   "oktoberfest"
+  ],
+  "wear": {
+   "top": {
+    "item": "dress_shirt",
+    "color": "#f3f0e8",
+    "pattern": "gingham",
+    "pattern_color": "#b2202c",
+    "tuck": true
+   },
+   "bottom": {
+    "item": "shorts_bermuda",
+    "color": "#5d3f27",
+    "fabric": "leather_worn"
+   },
+   "belt": {
+    "item": "braces",
+    "color": "#5d3f27"
+   },
+   "head": {
+    "item": "hat_trilby",
+    "color": "#3c4a35"
+   },
+   "socks": {
+    "item": "socks_knee",
+    "color": "#ece4d0"
+   },
+   "shoes": {
+    "item": "shoes_brogue"
+   }
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "midsummer_her": {
+  "label": "White summer dress and flower crown",
+  "for": "female",
+  "tags": [
+   "swedish",
+   "summer",
+   "festival",
+   "spring",
+   "meadow"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "dress_summer",
+    "color": "#f5f2ea"
+   },
+   "head": {
+    "item": "flower_crown"
+   },
+   "shoes": {
+    "item": "flats_bow",
+    "color": "#e9e2d2"
+   }
+  },
+  "ages": [
+   18,
+   50
+  ]
+ },
+ "cardinal_him": {
+  "label": "Red cassock of a cardinal",
+  "for": "male",
+  "tags": [
+   "church",
+   "religious",
+   "catholic"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "cassock",
+    "color": "#a3151c"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#8c1016"
+   },
+   "head": {
+    "item": "hat_skullcap",
+    "color": "#a3151c"
+   },
+   "necklace": {
+    "item": "necklace_gold"
+   },
+   "shoes": {
+    "item": "shoes_derby",
+    "color": "#151517"
+   }
+  },
+  "ages": [
+   45,
+   90
+  ]
+ },
+ "pope_him": {
+  "label": "White cassock of a pope",
+  "for": "male",
+  "tags": [
+   "church",
+   "religious",
+   "catholic"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "cassock",
+    "color": "#f3f0e8"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#efeae0"
+   },
+   "head": {
+    "item": "hat_skullcap",
+    "color": "#f3f0e8"
+   },
+   "necklace": {
+    "item": "necklace_gold"
+   },
+   "shoes": {
+    "item": "shoes_loafer_classic",
+    "color": "#7a1a1c"
+   }
+  },
+  "ages": [
+   50,
+   95
+  ]
+ },
+ "voodoo_her": {
+  "label": "Voodoo priestess",
+  "for": "female",
+  "tags": [
+   "haitian",
+   "caribbean",
+   "magic",
+   "mystic",
+   "swamp"
+  ],
+  "wear": {
+   "top": {
+    "item": "top_tied",
+    "color": "#5a2a6b"
+   },
+   "bottom": {
+    "item": "skirt_tiered",
+    "color": "#3a1f45",
+    "color2": "#7a5a2a"
+   },
+   "head": {
+    "item": "hat_turban",
+    "color": "#5a2a6b"
+   },
+   "necklace": {
+    "item": "necklace_beads"
+   },
+   "bracelet": {
+    "item": "bracelet_bangles"
+   },
+   "earrings": {
+    "item": "earrings_hoops_large"
+   },
+   "shoes": {
+    "item": "sandals"
+   }
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "voodoo_him": {
+  "label": "Voodoo priest",
+  "for": "male",
+  "tags": [
+   "haitian",
+   "caribbean",
+   "magic",
+   "mystic",
+   "swamp"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#2a2028"
+   },
+   "mid": {
+    "item": "waistcoat_open",
+    "color": "#3a1f45"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#1d1a1c"
+   },
+   "head": {
+    "item": "hat_top",
+    "color": "#1a171a",
+    "color2": "#5a2a6b"
+   },
+   "necklace": {
+    "item": "necklace_beads"
+   },
+   "shoes": {
+    "item": "sandals"
+   }
+  },
+  "ages": [
+   18,
+   75
+  ]
+ },
+ "samba_her": {
+  "label": "Glittering costume of a samba dancer",
+  "for": "female",
+  "tags": [
+   "brazilian",
+   "carnival",
+   "dance",
+   "festive",
+   "stage"
+  ],
+  "wear": {
+   "one_piece": {
+    "item": "leotard",
+    "color": "#d9a11f",
+    "fabric": "sequins"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#1f8f5a"
+   },
+   "back": {
+    "item": "wings_feather",
+    "color": "#1f9f6a"
+   },
+   "head": {
+    "item": "tiara"
+   },
+   "necklace": {
+    "item": "necklace_gold"
+   },
+   "bracelet": {
+    "item": "bracelet_cuff_gold"
+   },
+   "earrings": {
+    "item": "earrings_drop"
+   },
+   "shoes": {
+    "item": "heels_strap",
+    "color": "#c9a24a"
+   }
+  },
+  "ages": [
+   18,
+   55
+  ]
+ },
+ "samba_him": {
+  "label": "Samba dancer",
+  "for": "male",
+  "tags": [
+   "brazilian",
+   "carnival",
+   "dance",
+   "festive",
+   "stage"
+  ],
+  "wear": {
+   "top": {
+    "item": "shirt_boho",
+    "color": "#1f8f5a",
+    "color2": "#d9a11f"
+   },
+   "bottom": {
+    "item": "trousers_baggy",
+    "color": "#f3f0e8"
+   },
+   "belt": {
+    "item": "belt_waist",
+    "color": "#d9a11f"
+   },
+   "head": {
+    "item": "hat_fedora",
+    "color": "#f3f0e8",
+    "color2": "#1f8f5a"
+   },
+   "shoes": {
+    "item": "shoes_loafer_classic",
+    "color": "#f3f0e8"
+   }
+  },
+  "ages": [
+   18,
+   60
+  ]
+ }
+}

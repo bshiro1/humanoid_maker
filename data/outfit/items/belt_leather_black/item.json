@@ -1,0 +1,44 @@
+{
+ "metres": 0.34455,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "belt_leather_black",
+ "label": "Black leather belt",
+ "slot": "belt",
+ "tags": [
+  "formal",
+  "office",
+  "business"
+ ],
+ "moves": "cloth",
+ "gap": 0.002,
+ "thickness": 0.003,
+ "see_through": true,
+ "colors": [
+  "#17171a",
+  "#c2c5c9"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "sunglasses_sport",
+ "label": "Sports sunglasses",
+ "slot": "eyewear",
+ "tags": [
+  "cycling",
+  "running"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.001,
+ "see_through": true,
+ "ref": "template",
+ "metres": 0.19888,
+ "maps": {
+  "alpha": "alpha.png",
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#000000",
+  "#2d1100"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "gloss_plastic"
+  },
+  {
+   "name": "lens",
+   "fabric": "glass",
+   "dye": 2
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "Sport-Sunglasses",
+ "url": "http://www.makehumancommunity.org/clothes/sportsunglasses.html",
+ "source": "mh-clothes-pd-triathlon-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "dark_elf_istvar",
+ "name": "Istvar Noct",
+ "label": "Dark elf blademaster",
+ "tags": [
+  "fantasy",
+  "elf",
+  "dark-elf",
+  "drow",
+  "warrior"
+ ],
+ "about": "Sharpens his blades by candlelight and his words by day.",
+ "seed": 6,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "dark_elf"
+ }
+}

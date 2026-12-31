@@ -1,0 +1,24 @@
+{
+ "id": "field_jacket_set",
+ "label": "Field jacket, shirt and jeans",
+ "slot": "one_piece",
+ "ref": "template",
+ "metres": 2.10231,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#40443f",
+  "#40607b",
+  "#1e1a1a"
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "male_casualsuit05",
+ "url": "http://www.makehumancommunity.org/clothes/male_casualsuit05.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,57 @@
+{
+ "metres": 0.34974,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "alpha": "alpha.png",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "mask_diving",
+ "label": "Diving mask",
+ "slot": "eyewear",
+ "tags": [
+  "diving",
+  "scuba",
+  "snorkel",
+  "diver",
+  "underwater",
+  "sea",
+  "frogman"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.001,
+ "colors": [
+  "#d2a81f",
+  "#17181b"
+ ],
+ "regions": [
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 2
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 1
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 0
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 0
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

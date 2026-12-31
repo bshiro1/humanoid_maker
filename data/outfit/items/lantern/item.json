@@ -1,0 +1,74 @@
+{
+ "metres": 0.455,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "alpha": "alpha.png",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "lantern",
+ "label": "Oil lantern",
+ "slot": "held",
+ "tags": [
+  "lantern",
+  "lamp",
+  "light",
+  "oil-lamp",
+  "watchman",
+  "night",
+  "miner",
+  "camping",
+  "storm",
+  "hurricane",
+  "lighthouse",
+  "keeper",
+  "explorer"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "lantern",
+ "tip": 0.4,
+ "colors": [
+  "#3b4844",
+  "#785132",
+  "#6b6d6e"
+ ],
+ "regions": [
+  {
+   "name": "battered_steel",
+   "fabric": "battered_steel",
+   "dye": 1
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 0
+  },
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 2
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 3
+  },
+  {
+   "name": "flame",
+   "fabric": "plastic",
+   "dye": 0,
+   "glow": 5.0
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

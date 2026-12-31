@@ -1,0 +1,36 @@
+{
+ "metres": 0.58386,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "ring_signet",
+ "label": "Signet ring",
+ "slot": "ring",
+ "tags": [
+  "noble",
+  "classic"
+ ],
+ "bone": "left_hand_pinky_1",
+ "gap": 5e-05,
+ "see_through": true,
+ "moves": "rigid",
+ "colors": [
+  "#d8b265"
+ ],
+ "regions": [
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "durag",
+ "label": "Durag",
+ "slot": "head",
+ "ref": "template",
+ "metres": 0.52964,
+ "thickness": 0.0006,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "satin",
+   "color": "#23252d",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "satin",
+   "color": "#23252d",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#23252d"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "wave cap",
+  "satin",
+  "hip hop",
+  "silky",
+  "tied"
+ ],
+ "hair": "tuck",
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

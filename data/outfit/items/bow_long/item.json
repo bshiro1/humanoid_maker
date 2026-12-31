@@ -1,0 +1,66 @@
+{
+ "metres": 0.53206,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "bow_long",
+ "label": "Longbow",
+ "slot": "held_left",
+ "tags": [
+  "bow",
+  "longbow",
+  "archer",
+  "archery",
+  "ranger",
+  "elf",
+  "hunter",
+  "hunting",
+  "medieval",
+  "weapon",
+  "recurve"
+ ],
+ "moves": "rigid",
+ "bone": "left_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "bow",
+ "tip": 0.8,
+ "as": "bow",
+ "colors": [
+  "#7b4c26",
+  "#3a2316",
+  "#d9cfb8"
+ ],
+ "regions": [
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 1
+  },
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 2
+  },
+  {
+   "name": "bone",
+   "fabric": "bone",
+   "dye": 0
+  },
+  {
+   "name": "string",
+   "fabric": "linen",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

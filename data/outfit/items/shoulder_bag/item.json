@@ -1,0 +1,41 @@
+{
+ "id": "shoulder_bag",
+ "label": "Shoulder bag",
+ "slot": "held",
+ "tags": [
+  "handbag",
+  "purse"
+ ],
+ "moves": "rigid",
+ "bone": "hips",
+ "ref": "template",
+ "metres": 0.82942,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#32302d",
+  "#b8bbbe"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather_grain"
+  },
+  {
+   "name": "metal",
+   "fabric": "silver",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "handbag01",
+ "url": "http://www.makehumancommunity.org/clothes/handbag01.html",
+ "source": "mh-accessories-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "carry": "beside"
+}

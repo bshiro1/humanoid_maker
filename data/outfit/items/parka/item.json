@@ -1,0 +1,88 @@
+{
+ "id": "parka",
+ "label": "Parka",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#5a5a45"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#5a5a45"
+  },
+  {
+   "name": "zip",
+   "dye": 0,
+   "fabric": "steel",
+   "color": "#a9adb2"
+  },
+  {
+   "name": "zip_tape",
+   "dye": 0,
+   "fabric": "canvas",
+   "color": "#22252a"
+  },
+  {
+   "name": "cord",
+   "dye": 2,
+   "fabric": "canvas",
+   "color": "#2c2b26"
+  },
+  {
+   "name": "metal",
+   "dye": 0,
+   "fabric": "brass",
+   "color": "#7d6a45"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "plastic",
+   "color": "#2e2c25"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#45432f"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "parka",
+  "winter coat",
+  "hooded",
+  "military",
+  "outdoor",
+  "warm",
+  "coat",
+  "pockets"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.68676,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0032,
+ "title": "Parka",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 81400,
+  "2": 20000,
+  "3": 5418,
+  "4": 1797
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "catgirl_mika",
+ "name": "Mika Arden",
+ "label": "Courier with cat ears",
+ "tags": [
+  "fantasy",
+  "catgirl",
+  "cat-ears",
+  "modern"
+ ],
+ "about": "Always lands on her feet.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "catgirl"
+ }
+}

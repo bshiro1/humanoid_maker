@@ -1,0 +1,43 @@
+{
+ "id": "undershirt",
+ "label": "Undershirt",
+ "slot": "underwear_top",
+ "ref": "male",
+ "metres": 0.95554,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_fine",
+   "color": "#ebeae6",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "jersey",
+   "color": "#e6e5e0",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#ebeae6"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "tank",
+  "vest",
+  "ribbed",
+  "singlet"
+ ],
+ "tuck": true,
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

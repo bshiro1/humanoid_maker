@@ -1,0 +1,24 @@
+{
+ "humanoid": 1,
+ "id": "vampire_adaeze",
+ "name": "Adaeze Noir",
+ "label": "Vampire of the old quarter",
+ "tags": [
+  "villains",
+  "villain",
+  "vampire",
+  "fantasy"
+ ],
+ "about": "Owns the street, sleeps under it.",
+ "seed": 8,
+ "facts": {
+  "fallback_look": "little_black_dress",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "vampire",
+  "identity.african": 1.0,
+  "identity.european": 0.0
+ }
+}

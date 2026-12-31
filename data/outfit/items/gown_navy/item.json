@@ -1,0 +1,34 @@
+{
+ "id": "gown_navy",
+ "label": "Navy evening gown",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "formal",
+  "ball"
+ ],
+ "ref": "template",
+ "metres": 1.62298,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#363c6b",
+  "#000b5f"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "satin"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "Evening gown",
+ "url": "http://www.makehumancommunity.org/clothes/evening_gown.html",
+ "source": "mh-clothes-dresses-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

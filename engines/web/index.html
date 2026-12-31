@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Humanoid Maker in three.js</title>
+<!-- Start a small server, in the folder of Humanoid Maker: ./.venv/Scripts/python.exe -m http.server -d engines/web   (Mac, Linux: .venv/bin/python), and open http://localhost:8000/?model=Mara/Mara.glb
+     More in the address: &clip=walk  &mood=happy  &full (the whole person)  &still (no buttons, no blinking) -->
+<style>html,body{margin:0;height:100%;background:#22252a;color:#eee;font:14px system-ui}canvas{display:block}#p{position:fixed;left:12px;top:12px;display:flex;gap:8px;flex-wrap:wrap;max-width:60ch}select,input,button{font:inherit;padding:5px 8px;border-radius:6px;border:1px solid #555;background:#2f333a;color:inherit}</style>
+<div id="p"><select id="mood" aria-label="Mood"><option value="">neutral</option></select><select id="clip" aria-label="Clip" hidden></select><input id="text" aria-label="Text" value="Hello, nice to meet you."><button id="say">Say</button><label><input type="checkbox" id="look" checked> looks at you</label></div>
+<script type="importmap">{"imports":{"three":"./vendor/build/three.module.js","three/addons/":"./vendor/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { loadHumanoid } from './humanoid.js';
+const ask = new URLSearchParams(location.search), $ = id => document.getElementById(id);
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: ask.has('still') });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.toneMapping = THREE.NeutralToneMapping; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
+document.body.append(renderer.domElement);
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(20, 1, .02, 60), controls = new OrbitControls(camera, renderer.domElement);
+scene.background = new THREE.Color(0x24272c); scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), .04).texture; scene.environmentIntensity = .3;
+const lamp = (x, y, z, c, k) => { const l = new THREE.SpotLight(c, k, 12, .35, .8, 2); l.position.set(x, y, z); l.castShadow = true; l.shadow.mapSize.set(2048, 2048); l.shadow.bias = -.0002; l.shadow.normalBias = .004; l.shadow.radius = 4; scene.add(l, l.target); return l; };
+const h = await loadHumanoid(ask.get('model') ?? 'Humanoid/Humanoid.glb');
+scene.add(h.object); h.object.updateMatrixWorld(true); window.humanoid = h;
+const eyes = h.eyes[0].getWorldPosition(new THREE.Vector3()).setX(0), full = ask.has('full'), c = full ? new THREE.Vector3(0, eyes.y * .53, 0) : eyes.clone().add(new THREE.Vector3(0, -.03, -.02));
+for (const a of [[-1.1, eyes.y + .8, 1.6, 0xfff2e2, 15], [1.7, eyes.y + .1, 1.2, 0xdce9ff, 5], [.7, eyes.y + .7, -1.6, 0xffffff, 12]]) lamp(...a).target.position.copy(full ? c : eyes);
+controls.target.copy(c); camera.position.copy(c).add(full ? new THREE.Vector3(1.5, .3, 6) : new THREE.Vector3(.15, .02, 1.15)); controls.enableDamping = true;
+for (const m of Object.keys(h.moods).filter(m => !m.startsWith('say_'))) $('mood').add(new Option(m.replaceAll('_', ' '), m));
+$('mood').onchange = e => h.setMood(e.target.value); $('say').onclick = () => h.say($('text').value); $('look').onchange = e => h.lookAt(e.target.checked ? camera : null); h.lookAt(camera);
+if (ask.has('mood')) h.setMood($('mood').value = ask.get('mood'), 1, 0);
+if (ask.has('say')) h.setViseme(ask.get('say'), 1);
+if (ask.has('still')) { h.autoBlink = h.livingEyes = false; $('p').hidden = true; $('p').style.display = 'none'; }
+const size = () => { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }; addEventListener('resize', size); size();
+// clips of the file: the one in the address, or a quiet one that repeats, else the first
+const first = h.clips.includes(ask.get('clip')) ? ask.get('clip') : h.clips.find(n => n.startsWith('idle')) ?? h.clips[0];
+if (h.clips.length) { for (const n of h.clips) $('clip').add(new Option(n.replaceAll('_', ' '), n)); $('clip').hidden = false; $('clip').value = first; $('clip').onchange = e => h.play(e.target.value); h.play(first, 0); }
+let last = performance.now(), frames = 0;
+renderer.setAnimationLoop(t => { const dt = Math.max(t - last, 0) / 1000; h.update(dt); h.object.position.set(0, 0, 0); /* a lunge or a roll takes h.object along: here everybody stays before the camera */ last = t; controls.update(); renderer.render(scene, camera); if (++frames === 5) { document.title = 'ready'; window.stats = { calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, textures: renderer.info.memory.textures }; } });
+</script></html>

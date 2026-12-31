@@ -1,0 +1,36 @@
+{
+ "id": "dress_leopard",
+ "label": "Long-sleeved leopard dress",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "party",
+  "print"
+ ],
+ "ref": "template",
+ "metres": 1.37006,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#3b1e0d",
+  "#d2c9a4"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Cut Outs Dress",
+ "url": "http://www.makehumancommunity.org/clothes/cut_outs_dress.html",
+ "source": "mh-clothes-dresses-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "tshirt_cropped_sport",
+ "label": "Cropped sports T-shirt",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "gym",
+  "sport",
+  "dance"
+ ],
+ "ref": "template",
+ "metres": 0.88847,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#2c558d"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "female_sportsuit01",
+ "url": "http://www.makehumancommunity.org/clothes/female_sportsuit01.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+}

@@ -1,0 +1,71 @@
+{
+ "metres": 0.54132,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "mask_gas",
+ "label": "Gas mask with filter",
+ "slot": "mask",
+ "tags": [
+  "gas",
+  "mask",
+  "gasmask",
+  "world",
+  "war",
+  "soldier",
+  "trench",
+  "apocalypse",
+  "wasteland",
+  "chernobyl",
+  "stalker",
+  "hazmat",
+  "toxic",
+  "filter",
+  "military",
+  "riot",
+  "rubber",
+  "post",
+  "apocalyptic"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.001,
+ "hair": "",
+ "colors": [
+  "#353931",
+  "#737679",
+  "#1b2624"
+ ],
+ "regions": [
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 1
+  },
+  {
+   "name": "battered_steel",
+   "fabric": "battered_steel",
+   "dye": 2
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 3
+  },
+  {
+   "name": "webbing",
+   "fabric": "webbing",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

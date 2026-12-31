@@ -1,0 +1,36 @@
+{
+ "id": "hat_knit_fold",
+ "label": "Knitted hat",
+ "slot": "head",
+ "tags": [
+  "winter",
+  "worker",
+  "docker"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.33333,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#a0a8a9"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_knit"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Mindfront (Sweden)",
+ "title": "Knitted_Hat_01",
+ "url": "http://www.makehumancommunity.org/clothes/mindfront_knitted_hat_01.html",
+ "source": "mh-clothes-hats-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

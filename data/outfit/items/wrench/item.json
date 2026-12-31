@@ -1,0 +1,46 @@
+{
+ "metres": 0.19293,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "wrench",
+ "label": "Spanner",
+ "slot": "held",
+ "tags": [
+  "wrench",
+  "spanner",
+  "mechanic",
+  "plumber",
+  "engineer",
+  "tool",
+  "repair",
+  "garage",
+  "worker"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "down",
+ "tip": 0.165,
+ "as": "hammer",
+ "colors": [
+  "#a0a3a8"
+ ],
+ "regions": [
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

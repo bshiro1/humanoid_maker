@@ -1,0 +1,32 @@
+{
+ "id": "trousers_belted",
+ "label": "Black trousers with belt",
+ "slot": "bottom",
+ "cut": "male",
+ "tags": [
+  "office",
+  "evening",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 1.59567,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#1f1f1f"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "twill"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "mens_trouser_f_elv1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_male_trouser.html",
+ "source": "mh-clothes-pants-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

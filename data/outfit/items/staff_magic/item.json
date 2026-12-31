@@ -1,0 +1,70 @@
+{
+ "metres": 0.57874,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "staff_magic",
+ "label": "Magic staff with a crystal",
+ "slot": "held",
+ "tags": [
+  "staff",
+  "wizard",
+  "mage",
+  "sorcerer",
+  "sorceress",
+  "witch",
+  "magic",
+  "crystal",
+  "arcane",
+  "sceptre",
+  "scepter",
+  "rod",
+  "wand",
+  "elf",
+  "priest"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "staff",
+ "tip": 1.17,
+ "colors": [
+  "#2b2e39",
+  "#5cc2fe",
+  "#c6a257"
+ ],
+ "regions": [
+  {
+   "name": "polished_metal",
+   "fabric": "polished_metal",
+   "dye": 1
+  },
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 3
+  },
+  {
+   "name": "crystal",
+   "fabric": "glass",
+   "dye": 2,
+   "glow": 0.7
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

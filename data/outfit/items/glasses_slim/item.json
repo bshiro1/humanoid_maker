@@ -1,0 +1,49 @@
+{
+ "id": "glasses_slim",
+ "label": "Slim rectangular glasses",
+ "slot": "eyewear",
+ "tags": [
+  "office",
+  "teacher"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.001,
+ "see_through": true,
+ "ref": "template",
+ "metres": 0.116,
+ "maps": {
+  "alpha": "alpha.png",
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#531624",
+  "#0f1422",
+  "#dfe8ee"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "gloss_plastic"
+  },
+  {
+   "name": "arms",
+   "fabric": "gloss_plastic",
+   "dye": 3
+  },
+  {
+   "name": "lens",
+   "fabric": "glass",
+   "color": "#dfe8ee",
+   "dye": 0
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "spamrakuen",
+ "title": "Sagerfrog's Glasses 02",
+ "url": "http://www.makehumancommunity.org/clothes/sagerfrogs_glasses_02.html",
+ "source": "mh-clothes-glasses-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

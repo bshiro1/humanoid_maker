@@ -1,0 +1,34 @@
+{
+ "id": "scrubs_top",
+ "label": "Scrub shirt",
+ "slot": "top",
+ "tags": [
+  "surgeon",
+  "doctor",
+  "nurse",
+  "hospital"
+ ],
+ "ref": "template",
+ "metres": 1.85404,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#6097b3"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "WojackOWL",
+ "title": "Scrubs Shirt",
+ "url": "http://www.makehumancommunity.org/clothes/scrubs_shirt.html",
+ "source": "mh-clothes-medical-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

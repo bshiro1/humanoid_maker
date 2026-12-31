@@ -1,0 +1,21 @@
+{
+ "name": "Old Fisherman",
+ "about": "Weathered old man, mostly in plain words. Tier 2.",
+ "params": {
+  "age": 71,
+  "sex": "male",
+  "skin": "weathered tan",
+  "wrinkles.amount": 0.4,
+  "beard": "full grey",
+  "hair": "receding white",
+  "eyes": "pale blue",
+  "clothes": {
+   "layer": "fisherman sweater",
+   "bottom": "grey wool trousers",
+   "shoes": "hiking boots",
+   "hat": "beanie"
+  },
+  "hands.knuckles": 0.5,
+  "mood": "content"
+ }
+}

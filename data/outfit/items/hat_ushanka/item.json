@@ -1,0 +1,60 @@
+{
+ "metres": 4.03023,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_ushanka",
+ "label": "Fur hat with ear flaps",
+ "slot": "head",
+ "tags": [
+  "ushanka",
+  "fur",
+  "hat",
+  "trapper",
+  "russian",
+  "winter",
+  "snow",
+  "arctic",
+  "soviet",
+  "cossack",
+  "siberia",
+  "ear",
+  "flaps",
+  "warm"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#3d4036",
+  "#5d4a3b"
+ ],
+ "regions": [
+  {
+   "name": "coat_wool",
+   "fabric": "coat_wool",
+   "dye": 1
+  },
+  {
+   "name": "fur_short",
+   "fabric": "fur_short",
+   "dye": 2
+  },
+  {
+   "name": "webbing",
+   "fabric": "webbing",
+   "dye": 0
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

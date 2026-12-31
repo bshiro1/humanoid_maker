@@ -1,0 +1,54 @@
+{
+ "id": "dress_bodycon_mini",
+ "label": "Short bodycon dress, sleeveless",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "jersey",
+   "color": "#17181c"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "jersey",
+   "color": "#17181c"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "bodycon dress",
+  "mini dress",
+  "tight dress",
+  "little black dress",
+  "club dress",
+  "party dress",
+  "clubbing",
+  "night out",
+  "short dress",
+  "stretch dress",
+  "sleeveless"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.08521,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Short bodycon dress, sleeveless",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 43136,
+  "2": 19999,
+  "3": 4500,
+  "4": 1300
+ }
+}

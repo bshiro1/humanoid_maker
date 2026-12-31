@@ -1,0 +1,37 @@
+{
+ "id": "wings_fairy",
+ "label": "Fairy wings",
+ "slot": "back",
+ "tags": [
+  "fairy",
+  "fantasy"
+ ],
+ "moves": "rigid",
+ "bone": "spine_3",
+ "see_through": true,
+ "push": false,
+ "ref": "template",
+ "metres": 5.09043,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#666ffc",
+  "#b7c2fb",
+  "#42cdb5"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "georgette"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Static wings5 Fairy Moth1",
+ "url": "http://www.makehumancommunity.org/clothes/static_wings5_fairy_moth1.html",
+ "source": "mh-fantasy-parts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

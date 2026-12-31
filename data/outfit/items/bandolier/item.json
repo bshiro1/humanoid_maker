@@ -1,0 +1,80 @@
+{
+ "metres": 0.64014,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "bandolier",
+ "label": "Bandolier with cartridges",
+ "slot": "belt",
+ "tags": [
+  "bandolier",
+  "bandoleer",
+  "ammo",
+  "ammunition",
+  "belt",
+  "cartridge",
+  "bullets",
+  "revolutionary",
+  "bandit",
+  "guerrilla",
+  "outlaw",
+  "mercenary",
+  "wookiee",
+  "post",
+  "apocalyptic",
+  "western",
+  "hunter",
+  "chest"
+ ],
+ "stiff": [
+  "rounds_brass",
+  "rounds_copper",
+  "loops_leather_worn"
+ ],
+ "moves": "cloth",
+ "gap": 0.003,
+ "thickness": 0.003,
+ "see_through": true,
+ "layer": 63,
+ "colors": [
+  "#593920",
+  "#b69049"
+ ],
+ "regions": [
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  },
+  {
+   "name": "rounds_brass",
+   "fabric": "brass",
+   "dye": 2
+  },
+  {
+   "name": "rounds_copper",
+   "fabric": "copper",
+   "dye": 2
+  },
+  {
+   "name": "loops_leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

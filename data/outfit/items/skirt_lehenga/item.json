@@ -1,0 +1,58 @@
+{
+ "id": "skirt_lehenga",
+ "label": "Lehenga skirt",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "floral_jacquard",
+   "color": "#8c1633"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "floral_jacquard",
+   "color": "#cda349"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "lehenga",
+  "ghagra",
+  "chaniya",
+  "indian skirt",
+  "wide skirt",
+  "embroidered skirt",
+  "bollywood",
+  "south asian",
+  "wedding",
+  "bride",
+  "festive",
+  "navratri",
+  "maxi skirt",
+  "flared"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 2.83799,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Lehenga skirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 42432,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": "sweater_turtle",
+ "label": "Turtleneck sweater",
+ "slot": "mid",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "fisherman_knit",
+   "color": "#d9d2c2"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_knit",
+   "dye": 1,
+   "color": "#d9d2c2"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "turtleneck",
+  "roll neck",
+  "sweater",
+  "knit",
+  "winter",
+  "wool",
+  "elegant"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.33682,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.004,
+ "title": "Turtleneck sweater",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 50176,
+  "2": 19999,
+  "3": 4500,
+  "4": 1299
+ }
+}

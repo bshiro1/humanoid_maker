@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "dwarf_hilda",
+ "name": "Hilda Stonehand",
+ "label": "Dwarf mine forewoman",
+ "tags": [
+  "fantasy",
+  "dwarf",
+  "craft",
+  "miner"
+ ],
+ "about": "Can hear gold through three feet of rock.",
+ "seed": 8,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "dwarf"
+ }
+}

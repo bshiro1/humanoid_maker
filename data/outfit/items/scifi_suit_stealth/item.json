@@ -1,0 +1,67 @@
+{
+ "id": "scifi_suit_stealth",
+ "label": "Stealth suit",
+ "slot": "one_piece",
+ "ref": "male",
+ "metres": 1.79466,
+ "thickness": 0.0017,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "neoprene",
+   "color": "#23272c",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "neoprene",
+   "color": "#131517",
+   "dye": 2
+  },
+  {
+   "name": "panel",
+   "fabric": "ripstop",
+   "color": "#3b434b",
+   "dye": 2
+  },
+  {
+   "name": "flex",
+   "fabric": "rubber",
+   "color": "#121314",
+   "dye": 0
+  },
+  {
+   "name": "light",
+   "fabric": "gloss_plastic",
+   "color": "#d8412f",
+   "dye": 3,
+   "glow": 1.2
+  }
+ ],
+ "colors": [
+  "#23272c",
+  "#131517",
+  "#d8412f"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "sci-fi",
+  "spy",
+  "stealth",
+  "infiltrator",
+  "cyberpunk",
+  "ninja",
+  "tight"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work",
+ "layer": 12
+}

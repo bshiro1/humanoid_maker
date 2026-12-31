@@ -1,0 +1,36 @@
+{
+ "id": "beanie_slouch",
+ "label": "Slouchy beanie, fine knit",
+ "slot": "head",
+ "tags": [
+  "hipster",
+  "winter",
+  "skater"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.50253,
+ "maps": {
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#7f7f7f"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_knit",
+   "color": "#7f7f7f",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "elvs_beanie_slouch",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_slouchy_beanie1.html",
+ "source": "mh-clothes-hats-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

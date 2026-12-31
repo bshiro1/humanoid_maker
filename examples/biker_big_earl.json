@@ -1,0 +1,20 @@
+{
+ "name": "Biker Big Earl",
+ "about": "Heavy man with beard and tattoos. Tier 3.",
+ "params": {
+  "age": 54,
+  "sex": "male",
+  "height": "6'2\"",
+  "weight": "280 lb",
+  "belly.size": 0.7,
+  "beard": "long brown grey",
+  "hair": "long messy",
+  "outfit.look": "biker",
+  "tattoos": [
+   "skull on the right forearm",
+   "anchor on the left forearm"
+  ],
+  "marks.sunburn": 0.3,
+  "mood": "stern"
+ }
+}

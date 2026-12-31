@@ -1,0 +1,54 @@
+{
+ "metres": 6.43179,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_mortarboard",
+ "label": "Graduation cap with tassel",
+ "slot": "head",
+ "tags": [
+  "mortarboard",
+  "graduation",
+  "cap",
+  "graduate",
+  "square",
+  "academic",
+  "student",
+  "university",
+  "college",
+  "scholar",
+  "professor",
+  "tassel",
+  "ceremony"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#17171b",
+  "#c39a3c"
+ ],
+ "regions": [
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 1
+  },
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,67 @@
+{
+ "id": "nightgown",
+ "label": "Nightgown",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#eeeae0"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#eeeae0"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "pearl",
+   "color": "#efeae0"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#e9e6df"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "nightgown",
+  "nightdress",
+  "nightie",
+  "sleepwear",
+  "bedtime",
+  "ghost",
+  "victorian",
+  "sleepwalker",
+  "asylum",
+  "pyjamas",
+  "night shirt"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 2.0307,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0012,
+ "title": "Nightgown",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 55640,
+  "2": 19999,
+  "3": 4499,
+  "4": 1299
+ }
+}

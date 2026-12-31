@@ -1,0 +1,60 @@
+{
+ "id": "sweater_vest",
+ "label": "Sweater vest",
+ "slot": "mid",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "sweater_knit",
+   "color": "#4a5a48"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "rib_knit",
+   "color": "#4a5a48"
+  }
+ ],
+ "gap": 0.0055,
+ "least": 0.008,
+ "tags": [
+  "sweater vest",
+  "knitted vest",
+  "tank top knit",
+  "slipover",
+  "pullunder",
+  "preppy",
+  "golfer",
+  "college",
+  "school",
+  "grandpa",
+  "professor",
+  "argyle",
+  "nerd",
+  "v-neck",
+  "academia"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.15728,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.004,
+ "title": "Sweater vest",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 36256,
+  "2": 20000,
+  "3": 4499,
+  "4": 1300
+ }
+}

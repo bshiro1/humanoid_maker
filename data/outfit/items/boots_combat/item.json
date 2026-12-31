@@ -1,0 +1,67 @@
+{
+ "metres": 0.58878,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "boots_combat",
+ "slot": "shoes",
+ "heel": 0.016,
+ "gap": 0.001,
+ "label": "Combat boots",
+ "tags": [
+  "everyday",
+  "soldier",
+  "punk",
+  "goth",
+  "tactical"
+ ],
+ "shaft": true,
+ "sole": 0.016,
+ "colors": [
+  "#1b1a1a",
+  "#2a2a28",
+  "#171716"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "canvas",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  },
+  {
+   "name": "canvas",
+   "fabric": "canvas",
+   "dye": 1
+  },
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 2
+  },
+  {
+   "name": "black_metal",
+   "fabric": "black_metal",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

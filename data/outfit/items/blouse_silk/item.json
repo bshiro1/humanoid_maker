@@ -1,0 +1,57 @@
+{
+ "id": "blouse_silk",
+ "label": "Silk blouse",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "satin",
+   "color": "#d8c3b4"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "pearl",
+   "color": "#efeae0"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#e9e6df"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "blouse",
+  "silk",
+  "office",
+  "elegant",
+  "business",
+  "satin",
+  "women"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.27961,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.001,
+ "title": "Silk blouse",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 58620,
+  "2": 20000,
+  "3": 4499,
+  "4": 1299
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "earrings_ladybug",
+ "label": "Ladybird ear studs",
+ "slot": "earrings",
+ "tags": [
+  "cute"
+ ],
+ "moves": "parts",
+ "ref": "template",
+ "metres": 0.02457,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#bf0000",
+  "#000000",
+  "#2f0000"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "gloss_plastic"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "culturalibre",
+ "title": "Ladybug earrings",
+ "url": "http://www.makehumancommunity.org/clothes/ladybug_earrings.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

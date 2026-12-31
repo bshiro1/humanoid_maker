@@ -1,0 +1,31 @@
+{
+ "id": "necklace_heart",
+ "label": "Chunky chain with heart",
+ "slot": "necklace",
+ "tags": [
+  "punk",
+  "party"
+ ],
+ "gap": 0.002,
+ "ref": "template",
+ "metres": 0.76637,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#e8e8e8"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "silver"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Chunky Chain~Heart Necklace",
+ "url": "http://www.makehumancommunity.org/clothes/chunky_chainheart_necklace.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

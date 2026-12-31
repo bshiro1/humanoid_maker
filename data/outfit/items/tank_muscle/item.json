@@ -1,0 +1,31 @@
+{
+ "id": "tank_muscle",
+ "label": "Muscle shirt",
+ "slot": "top",
+ "cut": "male",
+ "tags": [
+  "gym",
+  "worker"
+ ],
+ "ref": "template",
+ "metres": 1.10039,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#585858"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "mens_tanks_elvmuscle1f",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_male_muscle_shirt1.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

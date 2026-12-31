@@ -1,0 +1,36 @@
+{
+ "id": "necklace_goth",
+ "label": "Gothic statement necklace",
+ "slot": "necklace",
+ "tags": [
+  "gothic",
+  "vampire"
+ ],
+ "gap": 0.002,
+ "ref": "template",
+ "metres": 0.41019,
+ "maps": {
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#a3a3a3"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "black_metal",
+   "color": "#a3a3a3",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Goth Statement Necklace1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_goth_statement_necklace1.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "beads": {
+  "3": 400,
+  "4": 170
+ }
+}

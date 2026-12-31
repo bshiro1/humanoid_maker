@@ -1,0 +1,19 @@
+{
+ "name": "Desert Nomad",
+ "about": "Sun, wind and a long robe. Tier 3.",
+ "params": {
+  "age": 38,
+  "sex": "male",
+  "ethnicity": "middle eastern",
+  "skin": "tan weathered",
+  "eyes": "amber",
+  "beard": "short black",
+  "clothes": {
+   "dress": "monk habit",
+   "shoes": "sandals"
+  },
+  "dress.color": "#c9b48e",
+  "outfit.dirt": 0.3,
+  "mood": "suspicious"
+ }
+}

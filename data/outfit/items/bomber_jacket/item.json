@@ -1,0 +1,69 @@
+{
+ "id": "bomber_jacket",
+ "label": "Bomber jacket",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "nylon",
+   "color": "#4a5140"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_knit",
+   "dye": 1,
+   "color": "#4a5140"
+  },
+  {
+   "name": "zip",
+   "fabric": "steel",
+   "color": "#a9adb2",
+   "dye": 0
+  },
+  {
+   "name": "zip_tape",
+   "fabric": "canvas",
+   "color": "#22252a",
+   "dye": 0
+  },
+  {
+   "name": "thread",
+   "fabric": "poplin",
+   "color": "#3d4335",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "bomber",
+  "flight jacket",
+  "aviator",
+  "jacket",
+  "streetwear",
+  "casual",
+  "zip"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.36977,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0044,
+ "title": "Bomber jacket",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 71196,
+  "2": 20000,
+  "3": 4499,
+  "4": 1474
+ }
+}

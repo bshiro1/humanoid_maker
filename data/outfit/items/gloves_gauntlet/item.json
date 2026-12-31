@@ -1,0 +1,33 @@
+{
+ "id": "gloves_gauntlet",
+ "label": "Leather gauntlets",
+ "slot": "gloves",
+ "tags": [
+  "medieval",
+  "biker",
+  "fantasy"
+ ],
+ "ref": "template",
+ "metres": 0.62541,
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#3b2a1e"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather_grain",
+   "color": "#3b2a1e",
+   "dye": 1
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Gloves_Medium",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_gloves_medium.html",
+ "source": "mh-clothes-gloves-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

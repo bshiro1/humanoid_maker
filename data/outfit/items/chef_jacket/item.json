@@ -1,0 +1,58 @@
+{
+ "id": "chef_jacket",
+ "label": "Chef's jacket",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#f3f3f0"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "plastic",
+   "color": "#1c1c1e"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#dcdcd6"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "chef",
+  "chef jacket",
+  "cook",
+  "kitchen",
+  "restaurant",
+  "baker",
+  "double-breasted",
+  "white jacket"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.45002,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Chef's jacket",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 70640,
+  "2": 19999,
+  "3": 4499,
+  "4": 1300
+ }
+}

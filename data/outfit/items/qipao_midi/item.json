@@ -1,0 +1,28 @@
+{
+ "id": "qipao_midi",
+ "label": "Qipao, knee length",
+ "slot": "one_piece",
+ "ref": "template",
+ "metres": 1.54012,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#ce1319",
+  "#e06a50",
+  "#f5bf8e"
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "MistressSaeko",
+ "title": "Qipao",
+ "url": "http://www.makehumancommunity.org/clothes/middle_length_qipao.html",
+ "source": "mh-clothes-dresses-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2,
+  3
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "metres": 1.33644,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "belt_gun",
+ "label": "Gun belt",
+ "slot": "belt",
+ "layer": 46,
+ "tags": [
+  "cowboy",
+  "western",
+  "sheriff",
+  "outlaw"
+ ],
+ "stiff": [
+  "gun_cordura",
+  "gun_plastic",
+  "gun_black_metal",
+  "gun_rubber",
+  "gun_leather",
+  "gun_wood",
+  "gun_webbing",
+  "gun_steel",
+  "gun_gloss_plastic",
+  "gun_brass",
+  "gun_silver",
+  "gun_canvas",
+  "gun_suede",
+  "gun_nylon",
+  "gun_feathers",
+  "gun_polished_gold",
+  "gun_leather_worn",
+  "gun_athletic_mesh"
+ ],
+ "moves": "cloth",
+ "gap": 0.003,
+ "thickness": 0.003,
+ "see_through": true,
+ "colors": [
+  "#5b321a",
+  "#5b321a",
+  "#c2c0bc"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "silver",
+   "fabric": "silver",
+   "dye": 3
+  },
+  {
+   "name": "gun_leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "gun_wood",
+   "fabric": "wood",
+   "dye": 2
+  },
+  {
+   "name": "gun_black_metal",
+   "fabric": "black_metal",
+   "dye": 2
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

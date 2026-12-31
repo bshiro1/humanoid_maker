@@ -1,0 +1,42 @@
+{
+ "id": "leggings_leather",
+ "label": "Leather leggings",
+ "slot": "bottom",
+ "ref": "female",
+ "metres": 1.19991,
+ "thickness": 0.001,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "vinyl",
+   "color": "#17171a",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "vinyl",
+   "color": "#17171a",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#17171a"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "leather",
+  "party",
+  "rock",
+  "shiny"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

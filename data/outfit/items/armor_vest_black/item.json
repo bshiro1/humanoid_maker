@@ -1,0 +1,67 @@
+{
+ "metres": 1.4013,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "armor_vest_black",
+ "label": "Black tactical vest",
+ "slot": "armor",
+ "tags": [
+  "police",
+  "guard",
+  "swat",
+  "security"
+ ],
+ "moves": "cloth",
+ "gap": 0.004,
+ "thickness": 0.004,
+ "plates": true,
+ "see_through": true,
+ "colors": [
+  "#1d1f23",
+  "#17181a",
+  "#101113"
+ ],
+ "regions": [
+  {
+   "name": "cordura",
+   "fabric": "cordura",
+   "dye": 1
+  },
+  {
+   "name": "webbing",
+   "fabric": "webbing",
+   "dye": 1
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 2
+  },
+  {
+   "name": "black_metal",
+   "fabric": "black_metal",
+   "dye": 3
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 2
+  },
+  {
+   "name": "canvas",
+   "fabric": "canvas",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

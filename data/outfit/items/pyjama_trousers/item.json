@@ -1,0 +1,59 @@
+{
+ "id": "pyjama_trousers",
+ "label": "Pyjama trousers",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#eef1f5"
+  },
+  {
+   "name": "cord",
+   "dye": 2,
+   "fabric": "satin",
+   "color": "#2f4a78"
+  },
+  {
+   "name": "metal",
+   "dye": 0,
+   "fabric": "steel",
+   "color": "#b9bcc0"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "pyjamas",
+  "pajamas",
+  "sleepwear",
+  "nightwear",
+  "bed",
+  "striped",
+  "loungewear"
+ ],
+ "pattern": "shirt_stripes",
+ "pattern_color": "#7f9cc6",
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.47925,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0016,
+ "title": "Pyjama trousers",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 54120,
+  "2": 20000,
+  "3": 4500,
+  "4": 1521
+ }
+}

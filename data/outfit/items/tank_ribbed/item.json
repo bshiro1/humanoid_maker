@@ -1,0 +1,31 @@
+{
+ "id": "tank_ribbed",
+ "label": "Ribbed tank top",
+ "slot": "top",
+ "cut": "male",
+ "tags": [
+  "gym",
+  "summer"
+ ],
+ "ref": "template",
+ "metres": 1.00884,
+ "maps": {
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#595959"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_knit",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "mens_tanks_elv1f",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_male_tankshirt1.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "Real rib knit instead of the painted one"
+}

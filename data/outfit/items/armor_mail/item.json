@@ -1,0 +1,49 @@
+{
+ "metres": 1.26061,
+ "ref": "male",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "armor_mail",
+ "label": "Mail shirt",
+ "slot": "armor",
+ "tags": [
+  "knight",
+  "medieval",
+  "fantasy",
+  "viking",
+  "warrior"
+ ],
+ "moves": "cloth",
+ "gap": 0.004,
+ "thickness": 0.003,
+ "plates": false,
+ "see_through": true,
+ "colors": [
+  "#8d9095",
+  "#b8995a"
+ ],
+ "regions": [
+  {
+   "name": "chainmail",
+   "fabric": "chainmail",
+   "dye": 1,
+   "color": "#5c6066",
+   "repaint": true
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

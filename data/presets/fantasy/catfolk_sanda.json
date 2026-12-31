@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "catfolk_sanda",
+ "name": "Sanda",
+ "label": "Catfolk wanderer",
+ "tags": [
+  "fantasy",
+  "catfolk",
+  "cat",
+  "beast",
+  "fur"
+ ],
+ "about": "Goes where it is warm.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "catfolk"
+ }
+}

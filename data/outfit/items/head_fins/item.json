@@ -1,0 +1,36 @@
+{
+ "id": "head_fins",
+ "label": "Head fins",
+ "slot": "head",
+ "tags": [
+  "sea",
+  "creature",
+  "mermaid",
+  "fantasy"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "see_through": true,
+ "push": false,
+ "ref": "template",
+ "metres": 0.88417,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#2e312c"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Head Fins 1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_head_fins_1.html",
+ "source": "mh-fantasy-parts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,344 @@
+# what an AI types | what must come out of it (race, sex, role; warns = a word that cannot be done)
+Agent Smith | role=government_agent
+Big Tony, the bouncer | sex=m role=bodyguard
+Captain Sarah Reyes, starship pilot | sex=f role=space_pilot
+Commander Vex, cyborg mercenary | race=cyborg role=mercenary
+Detective Maria Santos, tired, 41 | sex=f role=detective
+Dr. Lena Fischer, 45, marine biologist | sex=f role=scientist
+Elder Mora, village healer, 81 | sex=f role=healer
+Father Brennan | sex=m role=priest
+Father Thomas | sex=m role=priest
+Jarl Bjorn, viking chieftain | role=chieftain
+John Miller, 40, farmer | sex=m role=farmer
+King Aldous III, dying | sex=m role=king
+Lady Ashcombe, 52 | sex=f role=noble
+Lt. Jake Morrow | sex=m role=army_officer
+Marcus "Doc" Hale, 58, grizzled army surgeon with a scar across his nose | sex=m role=surgeon
+Mary Baker, a nurse from Texas | sex=f role=nurse
+Mei Lin, ghost of a drowned bride | sex=f role=bride warns
+Mrs. Eleanor Whitcombe, 72, retired headmistress | sex=f role=professor
+Nurse Joy | role=nurse
+Officer Daniels | role=police_officer
+Old Tom, the lighthouse keeper | sex=m role=fisherman
+Prince Kael of Vharn, a cruel young prince | sex=m role=prince
+Private Ryan | sex=m role=soldier
+Professor Whiskers | role=professor
+Rosa, taco truck owner, 45, cheerful | sex=f role=shopkeeper
+Santa Claus | sex=m role=santa
+Sheriff Colt McCall | sex=m role=sheriff
+Sir Aldric the Bold | sex=m role=knight
+Sir Galen | sex=m role=knight
+Sister Agnes | sex=f role=nun
+Taxi driver from Cairo, 55, bored | role=taxi_driver
+Yuki Tanaka, 27, street racer from Osaka | sex=f role=racing_driver
+Zara, a rogue AI in an android body | race=android sex=f role=rogue
+a girl in a red dress | sex=f
+a goblin merchant with a huge backpack | race=goblin role=merchant
+a hooded figure | role=kidnapper_masked
+a man in black | sex=m
+a mysterious woman in black with red lips | sex=f
+an old asian monk | sex=m role=monk
+cyberpunk girl with neon pink hair | sex=f role=cyberpunk
+football coach | role=coach
+hooded assassin with glowing blue eyes | role=assassin
+old sailor with a white beard | sex=m role=sailor
+the barkeep | role=bartender
+wasteland scavenger girl | sex=f role=wastelander
+woman with hooded green eyes and a hooded sweatshirt | sex=f
+{"character":"space marine","gender":"female"} | sex=f
+{"outfit":"mafia boss","sex":"female"} | sex=f
+{"outfit":"mafia boss"} | sex=m
+{"race":"orc shaman","sex":"female"} | race=orc sex=f
+{"setting":"1920s","sex":"female"} | sex=f
+{"setting":"cyberpunk"} | sex=f
+{"sex":"female","age":30,"uniform":"navy skirt suit"} | sex=f
+{"sex":"female","age":34,"clothes":"navy suit"} | sex=f
+{"sex":"female","age":34,"suit":"navy"} | sex=f
+{"sex":"female","clothes":"black tank top","piercings":"lip ring"} | sex=f
+{"sex":"female","clothes":"black tank top, lip ring"} | sex=f
+{"sex":"female","clothes":"mustard yellow cardigan, brown corduroy skirt"} | sex=f
+{"sex":"female","clothes":"white bodysuit and jeans"} | sex=f
+{"sex":"female","clothes":"white futuristic bodysuit"} | sex=f
+{"sex":"female","clothes":{"dress":"red summer dress","earrings":"large gold hoops"}} | sex=f
+{"sex":"female","hair":{"color":"platinum","style":"pixie"}} | sex=f
+{"sex":"female","race":"elf","clothes":"green elven gown"} | race=elf sex=f warns
+{"sex":"female","race":"elf","clothes":{"dress":"long green gown"}} | race=elf sex=f
+{"sex":"male","age":34,"clothes":"navy suit"} | sex=m
+{"sex":"male","age":60,"occupation":"wizard","beard":"long black"} | sex=m
+{"sex":"male","clothes":"cowboy hat"} | sex=m warns
+{"sex":"male","clothes":"tricorn hat, eye patch, long red coat"} | sex=m warns
+{"sex":"male","clothes":"tricorn hat, long red coat","eyepatch":"left"} | sex=m warns
+{"sex":"male","clothes":"white chef jacket, black apron, checkered trousers"} | sex=m
+{"sex":"male","clothes":"white linen kilt, gold collar, sandals"} | sex=m
+{"sex":"male","clothes":["grey joggers","black hoodie"]} | sex=m
+{"sex":"male","hair":"green mohawk","clothes":"studded leather jacket"} | sex=m warns
+{"sex":"male","hair":"long curly red"} | sex=m
+{"species":"dwarf blacksmith"} | race=dwarf sex=m
+{"species":"elf ranger","sex":"male"} | race=elf sex=m
+{"species":"human","occupation":"wizard"} | sex=m
+{"species":"wizard","sex":"male","beard":"long black"} | sex=m
+Liam O'Connor, 30, firefighter | sex=m role=firefighter
+Jean-Luc Moreau, french chef | sex=m role=chef
+Angus MacLeod, highlander | sex=m role=highlander
+ancient egyptian man | sex=m role=egyptian
+egyptian guard | role=egyptian
+a woman in ancient egypt | sex=f
+{"sex":"male","clothes":"kilt"} | sex=m
+{"sex":"male","ethnicity":"scottish","clothes":"kilt, tweed jacket"} | sex=m
+DJ Kira, 24 | sex=f role=dj
+Master Chen, kung fu master | sex=m role=kung_fu_master
+Queen Elizabeth Vane | sex=f role=queen
+The Baron | sex=m role=noble
+Vito the butcher | sex=m role=butcher
+my grandma | sex=f role=grandmother
+a teacher called Mr. Brown | sex=m role=teacher
+Jane Doe | sex=f warns=1
+Captain Hook-like pirate | role=naval_officer warns=1
+Madame Rouge, fortune teller | sex=f role=fortune_teller
+Sgt. Kowalski | role=sergeant
+Private investigator Sam Spade | sex=m role=detective
+Dr. Strange | role=doctor
+Baroness Von Stein, vampire | race=vampire sex=f role=noble
+Elf king Thalorien | race=elf sex=m role=king
+an orc called Grom | race=orc
+Bob | sex=m warns=1
+"Nova", a sci-fi bounty hunter | sex=f role=bounty_hunter
+NPC shopkeeper | role=shopkeeper
+blacksmith npc for a medieval rpg | role=blacksmith
+main character for a zombie game | role=adventurer
+final boss, demon lord | race=demon role=villain
+enemy soldier | role=soldier
+boss of a cyberpunk gang | role=cyberpunk
+the player character: a young thief | role=rogue
+vampire hunter | role=monster_hunter
+zombie hunter | role=survivor
+demon slayer | role=monster_hunter
+ghost hunter | role=monster_hunter
+monster hunter | role=monster_hunter
+dragon rider | role=dragon_rider
+robot engineer | role=star_engineer
+alien scientist | race=alien role=scientist
+werewolf hunter | role=monster_hunter
+orc shaman | race=orc role=shaman
+half-elf bard | race=elf role=bard
+dwarven king | race=dwarf sex=m role=king
+goblin thief | race=goblin role=rogue
+troll | race=troll
+ice queen | sex=f role=ice_mage
+fire demon | race=demon
+skeleton warrior | race=skeleton role=warrior warns
+necromancer | role=necromancer
+dark lord | sex=m role=black_knight
+evil sorcerer | sex=m role=necromancer
+lich king | race=skeleton sex=m role=king
+undead pirate | race=zombie role=pirate
+zombie nurse | race=zombie role=nurse
+zombie cop | race=zombie role=police_officer
+vampire queen | race=vampire sex=f role=queen
+angel of death | race=angel
+fallen angel | race=angel
+mermaid princess | race=merfolk sex=f role=princess warns
+forest spirit | race=fairy
+fairy queen | race=fairy sex=f role=queen
+frost giant | race=giant
+minotaur | race=wolfkin warns
+centaur | sex=f warns
+cyborg ninja | race=cyborg role=ninja
+android maid | race=android sex=f role=maid
+battle robot | race=robot
+alien ambassador | race=alien sex=m role=politician
+space marine captain | role=space_marine
+teenage superhero | role=superhero
+mutant with green skin | 
+old blind swordsman | sex=m role=warrior
+one-armed veteran | role=veteran
+pregnant woman in her thirties | sex=f
+bald bouncer with a neck tattoo | role=bodyguard
+street kid | role=teenager
+beggar | role=beggar
+blind monk | sex=m role=monk
+refugee mother | sex=f role=refugee
+royal guard, female | sex=f role=castle_guard
+chief of police | role=police_officer
+prison warden | role=prison_guard
+homeless veteran | role=homeless
+ballet dancer | role=ballerina
+sumo wrestler | sex=m role=sumo
+boxer with a broken nose | role=boxer
+MMA fighter | role=mma_fighter
+basketball player | role=basketball_player
+soccer goalkeeper | role=footballer
+skateboarder girl | sex=f role=skater
+surfer dude | sex=m role=surfer
+yoga teacher | role=yoga_teacher
+personal trainer | sex=m role=fitness_trainer
+lifeguard | role=lifeguard
+marathon runner | role=runner
+rock star | role=rock_star
+rapper | role=rapper
+DJ | role=dj
+opera singer | role=opera_singer
+jazz musician | role=jazz_musician
+country singer | role=street_musician
+street artist | role=painter
+fashion designer | role=architect
+supermodel | role=model
+TV host | role=comedian
+news anchor | role=reporter
+weatherman | sex=m role=reporter
+veteran with a prosthetic leg | 
+soldier with a robot arm | role=soldier
+woman with a metal arm | sex=f
+old pirate with a peg leg | role=pirate
+pirate with a hook hand | role=pirate warns
+man with bionic arms | sex=m
+elf dragon rider, female | race=elf sex=f role=dragon_rider
+soccer goalkeeper, female | sex=f role=footballer
+the minotaur | race=wolfkin warns
+female boxer | sex=f role=boxer
+dark angel | race=angel
+ice demon | race=demon
+demon lord | race=demon sex=m role=noble
+Doctor Strange-like sorcerer | sex=m role=doctor warns=1
+blind woman with a cane | sex=f warns
+man in a wheelchair | sex=m warns
+deaf woman with hearing aids | sex=f warns
+dark angel, female | race=angel sex=f
+fire giant | race=giant
+lava golem | 
+ice elemental | 
+mutant | 
+succubus | race=demon
+incubus | race=demon
+gargoyle | race=demon
+harpy | warns
+siren | race=merfolk
+valkyrie | sex=f role=valkyrie
+a minotaur | race=wolfkin warns
+an orc | race=orc
+orc | race=orc
+a troll | race=troll
+lich | race=skeleton
+dwarf | race=dwarf
+a goblin | race=goblin
+mummy | race=ghoul
+ghost of a bride | sex=f role=bride warns
+ghost pirate | role=pirate warns
+elf | race=elf
+an elven archer | race=elf role=ranger
+lizardman | race=lizardfolk sex=m
+werewolf | race=wolfkin
+a man who looks like Brad Pitt | sex=m warns=1
+Kratos-like warrior |  warns=1
+a Lara Croft style adventurer | role=adventurer warns=1
+a man that looks like Santa Claus | sex=m role=santa
+a woman who looks like Marilyn Monroe, red dress | sex=f warns=1
+a Geralt-like monster hunter with white hair |  warns=1
+centaur archer | role=ranger warns
+Victorian style dress on a young woman | sex=f
+a Bob Ross style painter | role=painter warns=1
+Italian-looking man | sex=m
+French style chef | role=chef
+Lena Fischer ist eine alte Frau mit grauen Haaren | sex=f
+an old Fischer | sex=m
+Zoe Koch, 30, police officer | sex=f role=police_officer
+a man who looks like a viking | sex=m role=viking
+a woman who looks like a retired boxer | sex=f role=boxer
+a teacher who looks like a pirate | role=teacher
+old man, looks like a wizard | sex=m role=wizard
+a girl with a face like an angel | sex=f
+elderly woman with kind eyes | sex=f role=grandmother
+a middle eastern woman | sex=f
+a muslim woman | sex=f
+a nun | sex=f role=nun
+a sikh man with a turban | sex=m warns
+a jewish man with a kippah | sex=m warns
+hipster barista with a man bun | sex=m role=barista
+a mad max style warrior | role=warrior
+a Victorian lady | sex=f role=victorian
+a woman in a hijab | sex=f
+fox girl in a kimono | race=catgirl sex=f
+japanese woman in a red kimono with an umbrella | sex=f
+indian bride in a sari | sex=f role=indian_bride
+cyberpunk hacker girl with neon hair | sex=f role=hacker
+bush pilot, 40s, aviator sunglasses | role=bush_pilot
+starship engineer in orange jumpsuit | role=star_engineer
+fighter pilot in a flight suit | role=jet_pilot
+vampire lord | race=vampire sex=m role=noble
+demon queen in black armor | race=demon sex=f role=queen
+elf queen | race=elf sex=f role=queen
+elven prince | race=elf sex=m role=prince
+dark elf assassin | race=dark_elf role=assassin
+dwarf blacksmith | race=dwarf role=blacksmith
+dwarf king | race=dwarf sex=m role=king
+orc warlord | race=orc role=warlord
+goblin merchant | race=goblin sex=m role=merchant
+catgirl waitress | race=catgirl sex=f role=waitress
+catgirl in a school uniform | race=catgirl
+lizardfolk guard | race=lizardfolk role=castle_guard
+dragonborn paladin | race=dragonborn role=crusader
+wolfkin barbarian | race=wolfkin sex=m role=barbarian
+angel in white armor | race=angel
+fairy princess | race=fairy sex=f role=princess
+robot butler | race=robot sex=m role=butler
+android policewoman | race=android sex=f role=police_officer
+cyborg mercenary | race=cyborg role=mercenary
+zombie soldier | race=zombie role=soldier
+skeleton king | race=skeleton sex=m role=king warns
+ghost bride | sex=f role=bride warns
+gladiator with a scar on the chest | sex=m role=gladiator warns
+barbarian woman with a wolf fur cape | sex=f role=barbarian warns
+woman in a black bodysuit | sex=f
+woman wearing a white bodysuit and jeans | sex=f
+man in grey joggers and a hoodie | sex=m
+woman in a wedding dress | sex=f
+man in a black tuxedo with a bow tie | sex=m warns
+woman in a long red evening gown and heels | sex=f
+cowboy with a cowboy hat, poncho and boots | sex=m role=cowboy warns
+muslim woman with a hijab | sex=f
+sikh man with a turban | sex=m warns
+arab sheikh | sex=m role=sheikh
+geisha | sex=f role=geisha
+native american chief | role=plains
+mongol warrior | role=steppe_rider
+aztec warrior | role=warrior
+egyptian pharaoh | role=pharaoh
+cleopatra | sex=f role=pharaoh_queen
+viking king | sex=m role=king
+roman emperor | sex=m role=senator_roman
+medieval executioner | role=executioner
+plague doctor | role=plague_doctor
+post-apocalyptic survivor with a gas mask | role=survivor warns
+raider boss in the wasteland | role=raider
+space pirate | role=smuggler
+space princess | sex=f role=princess
+galactic bounty hunter | role=bounty_hunter
+mech pilot | role=space_pilot
+modern vampire queen | race=vampire sex=f role=queen
+demon queen | race=demon sex=f role=queen
+tiefling prince | race=tiefling sex=m role=prince
+orc chieftain | race=orc sex=f role=chieftain
+halfling farmer | race=halfling role=farmer
+gnome alchemist | race=gnome role=alchemist
+troll warrior | race=troll role=warrior
+space prince | sex=m role=prince
+man in a school uniform | sex=m
+african king | sex=m role=african_chief
+chieftain | role=chieftain
+zombie king | race=zombie sex=m role=king
+angel queen | race=angel sex=f role=queen
+merfolk king | race=merfolk sex=m role=king
+dark elf queen | race=dark_elf sex=f role=queen
+wolfkin warlord | race=wolfkin role=warlord
+faun bard | role=bard
+ice golem | 
+dragon girl | sex=f
+bunny girl waitress | race=catgirl sex=f role=waitress
+wolf girl in a hoodie and jeans | race=catgirl sex=f
+medusa | warns
+witch | sex=f role=witch
+flapper | sex=f role=flapper
+village woman | sex=f role=villager
+steampunk lady | sex=f role=steampunk
+cyberpunk street samurai | role=cyberpunk
+mma fighter | role=mma_fighter

@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "dragonborn_kazra",
+ "name": "Kazra Emberscale",
+ "label": "Dragonborn knight",
+ "tags": [
+  "fantasy",
+  "dragonborn",
+  "dragon",
+  "scales",
+  "warrior"
+ ],
+ "about": "Her oath is older than her armour.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "dragonborn"
+ }
+}

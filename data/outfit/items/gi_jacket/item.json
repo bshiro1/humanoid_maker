@@ -1,0 +1,58 @@
+{
+ "id": "gi_jacket",
+ "label": "Martial arts jacket with belt",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "canvas",
+   "color": "#efede5"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "twill",
+   "color": "#17171a"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "gi",
+  "karate",
+  "judo",
+  "martial arts",
+  "martial artist",
+  "dojo",
+  "black belt",
+  "sensei",
+  "jiu jitsu",
+  "aikido",
+  "taekwondo",
+  "kung fu",
+  "keikogi",
+  "fighter"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.64278,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.003,
+ "title": "Martial arts jacket with belt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 56522,
+  "2": 20000,
+  "3": 4407,
+  "4": 1240
+ }
+}

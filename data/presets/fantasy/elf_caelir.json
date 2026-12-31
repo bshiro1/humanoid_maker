@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "elf_caelir",
+ "name": "Caelir Dawnmere",
+ "label": "High elf lord",
+ "tags": [
+  "fantasy",
+  "high-elf",
+  "elf",
+  "elegant",
+  "noble"
+ ],
+ "about": "Has outlived four kings and two languages.",
+ "seed": 3,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "high_elf"
+ }
+}

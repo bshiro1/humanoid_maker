@@ -1,0 +1,26 @@
+{
+ "humanoid": 1,
+ "name": "Sergeant Harrow",
+ "seed": 1469388918,
+ "params": {
+  "identity.sex": 1.0,
+  "identity.age": 41.0,
+  "identity.european": 1.0,
+  "body.height": 188.0,
+  "body.bmi": 27.0,
+  "body.muscle": 1.0,
+  "shoulders.width": 0.65,
+  "back.lats": 0.5,
+  "waist.width": -0.15,
+  "belly.abs": 0.4,
+  "nose.crooked": 0.4,
+  "nose.broken": 0.6,
+  "hair.style": "messy_medium",
+  "hair.color": "black",
+  "beard.style": "stubble",
+  "beard.color": "black",
+  "outfit.look": "man_at_arms",
+  "armor.item": "armor_plate",
+  "expression.mood": "stern"
+ }
+}

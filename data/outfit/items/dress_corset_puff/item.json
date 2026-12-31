@@ -1,0 +1,35 @@
+{
+ "id": "dress_corset_puff",
+ "label": "Dress with laced bodice",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "medieval",
+  "peasant",
+  "tavern"
+ ],
+ "ref": "template",
+ "metres": 1.75177,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#b9a1bd",
+  "#000000"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "linen"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "MistressSaeko",
+ "title": "Puff Shoulder Dress",
+ "url": "http://www.makehumancommunity.org/clothes/puff_shoulder_dress.html",
+ "source": "mh-clothes-dresses-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

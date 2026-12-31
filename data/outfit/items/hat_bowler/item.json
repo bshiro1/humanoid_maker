@@ -1,0 +1,35 @@
+{
+ "id": "hat_bowler",
+ "label": "Bowler hat",
+ "slot": "head",
+ "tags": [
+  "victorian",
+  "british",
+  "steampunk"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.9055,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#1f2222"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "felt"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "culturalibre",
+ "title": "cl_bowler_hat",
+ "url": "http://www.makehumancommunity.org/clothes/culturalibre_cl_bowler_hat.html",
+ "source": "mh-clothes-hats-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

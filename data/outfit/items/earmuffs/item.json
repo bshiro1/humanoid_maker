@@ -1,0 +1,53 @@
+{
+ "metres": 0.30462,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "earmuffs",
+ "label": "Fluffy ear muffs",
+ "slot": "head",
+ "tags": [
+  "earmuffs",
+  "ear-muffs",
+  "muffs",
+  "warmers",
+  "winter",
+  "snow",
+  "cold",
+  "fluffy",
+  "plush",
+  "ski",
+  "cute"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0005,
+ "push": false,
+ "see_through": true,
+ "colors": [
+  "#e8e1d7",
+  "#a9adb2"
+ ],
+ "regions": [
+  {
+   "name": "fur_short",
+   "fabric": "fur_short",
+   "dye": 1
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

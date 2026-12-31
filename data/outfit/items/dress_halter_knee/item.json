@@ -1,0 +1,56 @@
+{
+ "id": "dress_halter_knee",
+ "label": "Knee-length halter dress",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#7a1c2b"
+  },
+  {
+   "name": "skirt",
+   "dye": 1,
+   "fabric": "georgette",
+   "color": "#7a1c2b"
+  }
+ ],
+ "gap": 0.0022,
+ "tags": [
+  "halter dress",
+  "halter neck",
+  "silk dress",
+  "cocktail dress",
+  "evening",
+  "party dress",
+  "summer dress",
+  "open back",
+  "backless",
+  "knee-length",
+  "date night",
+  "elegant",
+  "flowing"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.4157,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "Knee-length halter dress",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 37994,
+  "2": 19999,
+  "3": 4499,
+  "4": 1299
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "metres": 0.95188,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "briefcase",
+ "label": "Leather briefcase",
+ "slot": "held",
+ "tags": [
+  "briefcase",
+  "attache",
+  "case",
+  "office",
+  "lawyer",
+  "detective",
+  "businessman",
+  "businesswoman",
+  "salaryman",
+  "banker",
+  "agent",
+  "spy",
+  "work-bag",
+  "doctor"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "hang",
+ "tip": 0.335,
+ "colors": [
+  "#4a2817",
+  "#af8945"
+ ],
+ "regions": [
+  {
+   "name": "leather_grain",
+   "fabric": "leather_grain",
+   "dye": 1
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 2
+  },
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "bike_shorts",
+ "label": "Bike shorts",
+ "slot": "bottom",
+ "ref": "female",
+ "metres": 1.1373,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra",
+   "color": "#1f2126",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "lycra",
+   "color": "#1f2126",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#1f2126"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "sport",
+  "cycling",
+  "gym",
+  "shorts"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

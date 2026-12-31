@@ -1,0 +1,54 @@
+{
+ "metres": 0.25087,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hammer",
+ "label": "Claw hammer",
+ "slot": "held",
+ "tags": [
+  "hammer",
+  "claw",
+  "carpenter",
+  "builder",
+  "worker",
+  "craftsman",
+  "repair",
+  "handyman",
+  "tool",
+  "blacksmith"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "down",
+ "tip": 0.225,
+ "as": "hammer",
+ "colors": [
+  "#9e713b",
+  "#7b7e83"
+ ],
+ "regions": [
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 1
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

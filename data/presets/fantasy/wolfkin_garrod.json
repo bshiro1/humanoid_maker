@@ -1,0 +1,24 @@
+{
+ "humanoid": 1,
+ "id": "wolfkin_garrod",
+ "name": "Garrod",
+ "label": "Wolfkin pack leader",
+ "tags": [
+  "fantasy",
+  "wolfkin",
+  "wolf",
+  "werewolf",
+  "beast",
+  "fur"
+ ],
+ "about": "Eats last, sleeps last.",
+ "seed": 4,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "wolfkin"
+ }
+}

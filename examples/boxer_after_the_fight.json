@@ -1,0 +1,24 @@
+{
+ "name": "Boxer After The Fight",
+ "about": "Injuries: broken nose, bruises, split lip, sweat. Tier 2.",
+ "params": {
+  "age": 29,
+  "sex": "male",
+  "build": "muscular",
+  "hair": "buzz cut",
+  "nose.broken": 0.6,
+  "ears.battered": 0.6,
+  "bruises": [
+   "left eye",
+   "jaw"
+  ],
+  "lips": "split",
+  "marks.sweat": 0.8,
+  "clothes": [
+   "black shorts",
+   "red fighting gloves"
+  ],
+  "pose": "fists",
+  "mood": "effort"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "balaclava",
+ "label": "Balaclava",
+ "slot": "mask",
+ "ref": "template",
+ "metres": 0.52589,
+ "thickness": 0.0014,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "color": "#1b1c1f",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#1b1c1f"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "ski mask",
+  "winter",
+  "military",
+  "robber",
+  "motorcycle"
+ ],
+ "hair": "hide",
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

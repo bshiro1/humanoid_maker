@@ -1,0 +1,32 @@
+{
+ "id": "ring_wedding_set",
+ "label": "Diamond ring and wedding band",
+ "slot": "ring",
+ "tags": [
+  "wedding"
+ ],
+ "moves": "parts",
+ "ref": "template",
+ "metres": 0.1197,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#cbb345",
+  "#9ed47c"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "polished_gold"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Diamond Ring and Wedding Band",
+ "url": "http://www.makehumancommunity.org/clothes/diamond_ring_and_wedding_band.html",
+ "source": "mh-clothes-jewelry-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

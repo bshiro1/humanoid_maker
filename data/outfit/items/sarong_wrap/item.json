@@ -1,0 +1,40 @@
+{
+ "id": "sarong_wrap",
+ "label": "Sarong wrap",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "beach",
+  "summer"
+ ],
+ "see_through": true,
+ "ref": "template",
+ "metres": 1.36716,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#98b132",
+  "#824a9d",
+  "#49a8ac"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "georgette"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Sarong Cover up1",
+ "url": "http://www.makehumancommunity.org/clothes/sarong_cover_up1.html",
+ "source": "mh-clothes-swimwear-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2,
+  3
+ ],
+ "plain_when_dyed": true
+}

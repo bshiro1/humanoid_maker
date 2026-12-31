@@ -1,0 +1,44 @@
+{
+ "id": "helmet_timetrial",
+ "label": "Time trial helmet",
+ "slot": "head",
+ "tags": [
+  "cycling",
+  "triathlon",
+  "sport"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.50874,
+ "maps": {
+  "alpha": "alpha.png",
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#ef0f16",
+  "#272727",
+  "#ffffff"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "gloss_plastic"
+  },
+  {
+   "name": "visor",
+   "fabric": "glass",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "BikeHelmet",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_bicycle_helmet_time_trial_aero_helmet.html",
+ "source": "mh-clothes-helmets-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

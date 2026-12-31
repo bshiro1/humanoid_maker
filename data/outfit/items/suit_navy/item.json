@@ -1,0 +1,63 @@
+{
+ "id": "suit_navy",
+ "label": "Navy suit with tie",
+ "slot": "one_piece",
+ "cut": "male",
+ "tags": [
+  "business",
+  "formal",
+  "agent"
+ ],
+ "ref": "template",
+ "metres": 1.97204,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "colors": [
+  "#1a2135",
+  "#1f1f1f",
+  "#bfd7e2"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  },
+  {
+   "name": "hardware",
+   "fabric": "plastic",
+   "dye": 0
+  },
+  {
+   "name": "shirt",
+   "fabric": "poplin",
+   "dye": 2
+  },
+  {
+   "name": "tie",
+   "fabric": "satin",
+   "dye": 3
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Suit3",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_male_suit_3.html",
+ "source": "mh-clothes-suits-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "gives_way": {
+  "top": [
+   "shirt",
+   "tie"
+  ],
+  "neckwear": [
+   "tie"
+  ]
+ },
+ "crisp": true
+}

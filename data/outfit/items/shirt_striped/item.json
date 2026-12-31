@@ -1,0 +1,40 @@
+{
+ "id": "shirt_striped",
+ "label": "Striped shirt",
+ "slot": "top",
+ "cut": "male",
+ "tags": [
+  "casual",
+  "everyday",
+  "office"
+ ],
+ "ref": "template",
+ "metres": 1.55338,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#1e1a1a",
+  "#7e6f72",
+  "#8d122e"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "male_casualsuit03",
+ "url": "http://www.makehumancommunity.org/clothes/male_casualsuit03.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set",
+ "printed": [
+  2,
+  3
+ ]
+}

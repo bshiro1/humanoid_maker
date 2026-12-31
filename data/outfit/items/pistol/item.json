@@ -1,0 +1,63 @@
+{
+ "metres": 0.29279,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "pistol",
+ "label": "Pistol",
+ "slot": "held",
+ "tags": [
+  "pistol",
+  "gun",
+  "handgun",
+  "sidearm",
+  "police",
+  "detective",
+  "agent",
+  "soldier",
+  "gangster",
+  "spy",
+  "weapon",
+  "firearm",
+  "blaster"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "trigger",
+ "carry": "gun",
+ "tip": 0.16,
+ "as": "pistol",
+ "colors": [
+  "#2b2d31",
+  "#26272a",
+  "#a3a7ac"
+ ],
+ "regions": [
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 2
+  },
+  {
+   "name": "black_metal",
+   "fabric": "black_metal",
+   "dye": 1
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

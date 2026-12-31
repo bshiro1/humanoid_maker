@@ -1,0 +1,25 @@
+{
+ "humanoid": 1,
+ "name": "Odile Maret",
+ "seed": 1693681367,
+ "params": {
+  "identity.sex": 0.0,
+  "identity.age": 76.0,
+  "identity.european": 1.0,
+  "body.bmi": 22.5,
+  "skin.texture": 0.5,
+  "wrinkles.amount": 0.6,
+  "hair.style": "low_bun",
+  "hair.color": "white",
+  "outfit.look": "healer",
+  "shoes.item": "boots_chelsea",
+  "shoes.color": "#5f3c25",
+  "dress.item": "gown_medieval",
+  "dress.color": "#5a6636",
+  "neckwear.item": "scarf_wool",
+  "neckwear.color": "#808285",
+  "jacket.item": "none",
+  "expression.mood": "friendly",
+  "expression.strength": 0.6
+ }
+}

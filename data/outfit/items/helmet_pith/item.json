@@ -1,0 +1,38 @@
+{
+ "id": "helmet_pith",
+ "label": "Pith helmet",
+ "slot": "head",
+ "tags": [
+  "explorer",
+  "colonial",
+  "safari"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.86119,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#89856c",
+  "#070404"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "linen"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "DredNicolson",
+ "title": "pith_helmet",
+ "url": "http://www.makehumancommunity.org/clothes/drednicolson_pith_helmet.html",
+ "source": "mh-clothes-helmets-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

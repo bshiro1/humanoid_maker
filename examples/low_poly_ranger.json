@@ -1,0 +1,17 @@
+{
+ "name": "Low Poly Ranger",
+ "about": "Made for tier 5: the low_poly controls shape the little figure.",
+ "params": {
+  "age": 24,
+  "sex": "female",
+  "hair": "brown ponytail",
+  "clothes": [
+   "green tunic",
+   "brown leggings",
+   "brown boots"
+  ],
+  "low_poly.style": "adventure",
+  "low_poly.head_size": 0.3,
+  "low_poly.triangles": 2000
+ }
+}

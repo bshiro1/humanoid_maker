@@ -1,0 +1,59 @@
+{
+ "metres": 0.18965,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "dagger",
+ "label": "Dagger",
+ "slot": "held",
+ "tags": [
+  "dagger",
+  "knife",
+  "rogue",
+  "thief",
+  "assassin",
+  "dirk",
+  "stiletto",
+  "blade",
+  "weapon",
+  "short"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "down",
+ "tip": 0.285,
+ "as": "sword",
+ "colors": [
+  "#392416",
+  "#b1b4b9"
+ ],
+ "regions": [
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 2
+  },
+  {
+   "name": "battered_steel",
+   "fabric": "battered_steel",
+   "dye": 2
+  },
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

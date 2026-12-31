@@ -1,0 +1,25 @@
+{
+ "humanoid": 1,
+ "id": "catfolk_nyra",
+ "name": "Nyra",
+ "label": "Panther of the night guard",
+ "tags": [
+  "fantasy",
+  "catfolk",
+  "cat",
+  "panther",
+  "beast",
+  "fur",
+  "guard"
+ ],
+ "about": "The last thing thieves do not see.",
+ "seed": 2,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "catfolk"
+ }
+}

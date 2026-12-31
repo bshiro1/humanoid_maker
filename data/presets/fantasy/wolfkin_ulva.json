@@ -1,0 +1,24 @@
+{
+ "humanoid": 1,
+ "id": "wolfkin_ulva",
+ "name": "Ulva",
+ "label": "Wolfkin tracker",
+ "tags": [
+  "fantasy",
+  "wolfkin",
+  "wolf",
+  "werewolf",
+  "beast",
+  "fur"
+ ],
+ "about": "Follows a trail three days old, in the rain.",
+ "seed": 7,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "wolfkin"
+ }
+}

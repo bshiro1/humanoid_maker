@@ -1,0 +1,72 @@
+{
+ "id": "sherwani",
+ "label": "Sherwani",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "floral_jacquard",
+   "color": "#efe4c9"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "brushed_gold",
+   "color": "#caa24c"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#cdb98a"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "floral_jacquard",
+   "color": "#b48a3a"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "sherwani",
+  "achkan",
+  "indian",
+  "pakistani",
+  "groom",
+  "wedding",
+  "bollywood",
+  "nehru",
+  "south asian",
+  "mughal",
+  "prince",
+  "maharaja",
+  "festive",
+  "knee-length coat",
+  "diwali",
+  "eid"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.76847,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0026,
+ "title": "Sherwani",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 80116,
+  "2": 19999,
+  "3": 4500,
+  "4": 1299
+ }
+}

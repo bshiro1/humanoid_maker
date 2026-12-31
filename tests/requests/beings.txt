@@ -1,0 +1,58 @@
+# Beings and their colours. text | race= skin= colour= sex= (colour of the coat, the scales or the skin: white black grey red brown yellow green blue purple) | words that may be warned about
+a tiger woman in armour | race=catfolk skin=fur colour=brown sex=f |
+a white tiger man | race=catfolk skin=fur colour=white sex=m |
+a lioness warrior | race=catfolk skin=fur colour=brown sex=f |
+a snow leopard man | race=catfolk skin=fur sex=m |
+a black panther man in a suit | race=catfolk skin=fur colour=black sex=m |
+a cheetah girl | race=catgirl sex=f |
+a wolf man in a leather jacket | race=wolfkin skin=fur sex=m |
+a black wolf man | race=wolfkin skin=fur colour=black sex=m |
+a wolf man with white fur | race=wolfkin skin=fur colour=white sex=m |
+a wolf girl | race=catgirl sex=f |
+a husky man | race=wolfkin skin=fur sex=m |
+an anthropomorphic fox in a suit | race=foxfolk skin=fur |
+an arctic fox woman | race=foxfolk skin=fur colour=white sex=f |
+a raccoon thief | race=foxfolk skin=fur |
+a squirrel girl | race=catgirl sex=f |
+a bunny girl | race=catgirl sex=f |
+a cow girl with horns | race=catgirl sex=f |
+a cowgirl in jeans | race=none sex=f |
+a polar bear man | skin=fur colour=white sex=m |
+a bear warrior | skin=fur colour=brown |
+a minotaur | skin=fur sex=m | hooves
+a red minotaur | skin=fur colour=red sex=m | hooves
+a white minotaur | skin=fur colour=white sex=m | hooves
+a lizard woman | race=lizardfolk skin=scales sex=f |
+a lizard man with red scales | race=lizardfolk skin=scales colour=red sex=m |
+a crocodile warrior | race=lizardfolk |
+a white dragonborn | race=dragonborn skin=scales colour=white |
+a red dragonborn woman | race=dragonborn skin=scales colour=red sex=f |
+an eagle warrior | race=none |
+a raven queen | race=none sex=f |
+a lioness | race=catfolk skin=fur sex=f |
+a black dragonborn knight | race=dragonborn skin=scales colour=black |
+a blue dragonborn with golden eyes | race=dragonborn skin=scales colour=blue |
+a green orc in armour | race=orc colour=green |
+an orc with grey skin | race=orc colour=grey |
+a red demon | race=demon colour=red |
+a blue elf | race=elf colour=blue |
+a dark elf | race=dark_elf |
+a purple alien | race=alien colour=purple |
+a blue goblin | race=goblin colour=blue |
+a green goblin with yellow eyes | race=goblin colour=green |
+a red goblin | race=goblin colour=red |
+a green troll | race=troll colour=green |
+a blue troll | race=troll colour=blue |
+a golden robot | race=robot colour=yellow |
+a robot painted red | race=robot colour=red |
+a robot with blue plates | race=robot colour=blue |
+a shark man | race=merfolk colour=grey sex=m |
+a kitsune | race=foxfolk skin=fur |
+a man with blue skin | race=none colour=blue sex=m |
+a woman with green skin | race=none colour=green sex=f |
+a golden angel | race=angel |
+a blue fairy | race=fairy |
+a black goat demon | race=demon colour=black |
+a wolf demon | race=wolfkin skin=fur |
+a snake demoness | race=demon skin=scales sex=f |
+a demoness in a red dress | race=demon sex=f |

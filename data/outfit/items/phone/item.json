@@ -1,0 +1,62 @@
+{
+ "metres": 0.21096,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "phone",
+ "label": "Mobile phone",
+ "slot": "held",
+ "tags": [
+  "phone",
+  "smartphone",
+  "cellphone",
+  "mobile",
+  "cell",
+  "telephone",
+  "texting",
+  "selfie",
+  "screen"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "phone",
+ "carry": "phone",
+ "as": "phone",
+ "colors": [
+  "#1b1c20",
+  "#3b3d42"
+ ],
+ "regions": [
+  {
+   "name": "black_metal",
+   "fabric": "black_metal",
+   "dye": 2
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 1
+  },
+  {
+   "name": "screen",
+   "fabric": "glass",
+   "dye": 0,
+   "glow": 1.2
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 0
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

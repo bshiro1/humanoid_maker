@@ -1,0 +1,211 @@
+# Requests as they are written for pictures: words about the picture and the place are left out, what somebody does becomes a pose or a motion. text | pose= role= race= sex= motion= wears= age> control>
+a woman with red hair, at night | 
+a woman with red hair, at dawn | 
+a woman with red hair, at sunset | 
+a woman with red hair, in the morning | 
+a woman with red hair, during the day | 
+a woman with red hair, under the moonlight | 
+a woman with red hair, in the dark | 
+a woman with red hair, in the rain | 
+a woman with red hair, in the snow | 
+a woman with red hair, in the fog | 
+a woman with red hair, in a forest | 
+a woman with red hair, in a tavern | 
+a woman with red hair, in a city street | 
+a woman with red hair, on a beach | 
+a woman with red hair, in space | 
+a woman with red hair, in front of a castle | 
+a woman with red hair, in unreal engine | 
+a woman with red hair, unreal engine 5 | 
+a woman with red hair, rendered in octane | 
+a woman with red hair, octane render | 
+a woman with red hair, for unity | 
+a woman with red hair, unity engine | 
+a woman with red hair, made in blender | 
+a woman with red hair, 8k | 
+a woman with red hair, 4k | 
+a woman with red hair, uhd | 
+a woman with red hair, hdr | 
+a woman with red hair, high resolution | 
+a woman with red hair, highly detailed | 
+a woman with red hair, ultra detailed | 
+a woman with red hair, extremely detailed face | 
+a woman with red hair, photorealistic | 
+a woman with red hair, hyperrealistic | 
+a woman with red hair, realistic | 
+a woman with red hair, ultra realistic | 
+a woman with red hair, cinematic | 
+a woman with red hair, cinematic lighting | 
+a woman with red hair, studio lighting | 
+a woman with red hair, soft lighting | 
+a woman with red hair, dramatic lighting | 
+a woman with red hair, volumetric light | 
+a woman with red hair, rim light | 
+a woman with red hair, depth of field | 
+a woman with red hair, bokeh | 
+a woman with red hair, sharp focus | 
+a woman with red hair, masterpiece | 
+a woman with red hair, best quality | 
+a woman with red hair, award winning photo | 
+a woman with red hair, trending on artstation | 
+a woman with red hair, concept art | 
+a woman with red hair, character design | 
+a woman with red hair, character concept | 
+a woman with red hair, full body | 
+a woman with red hair, full body shot | 
+a woman with red hair, portrait | 
+a woman with red hair, close up | 
+a woman with red hair, close-up portrait | 
+a woman with red hair, headshot | 
+a woman with red hair, white background | 
+a woman with red hair, plain grey background | 
+a woman with red hair, no background | 
+a woman with red hair, front view | 
+a woman with red hair, side view | 
+a woman with red hair, three quarter view | 
+a woman with red hair, 3d model | 
+a woman with red hair, 3d render | 
+a woman with red hair, game character | 
+a woman with red hair, game ready | 
+a woman with red hair, rigged | 
+a woman with red hair, low poly | 
+a woman with red hair, high poly | 
+a woman with red hair, npc | 
+a woman with red hair, main character | 
+a woman with red hair, protagonist | 
+a woman with red hair, female lead | 
+a woman with red hair, side character | 
+a woman with red hair, for a horror game | 
+a woman with red hair, for a mobile game | 
+a woman with red hair, for my rpg | 
+a woman with red hair, vr ready | 
+a woman with red hair, AAA quality | 
+a woman with red hair, stylized | 
+a woman with red hair, anime style | 
+a woman with red hair, pixar style | 
+a woman with red hair, cartoon | 
+a woman with red hair, natural skin texture | 
+a woman with red hair, visible pores | 
+a woman with red hair, skin pores | 
+a woman with red hair, subsurface scattering | 
+a woman with red hair, 85mm lens | 
+a woman with red hair, shot on film | 
+a woman with red hair, vogue photo | 
+a woman with red hair, editorial | 
+a woman with red hair, documentary style | 
+a woman with red hair, looking at the camera | 
+a woman with red hair, looking away | 
+a woman with red hair, facing left | 
+a woman with red hair, facing the viewer | 
+a woman with red hair, smiling at the camera | 
+a woman with red hair, walking down the street | pose=walk
+a woman with red hair, sitting on a bench | pose=sit
+a woman with red hair, running from zombies | pose=run
+a woman with red hair, leaning against a wall | 
+a woman with red hair, holding a cup of coffee | wears=cup_coffee
+a woman with red hair, holding a phone | wears=phone
+a woman with red hair, holding a gun | wears=pistol
+a woman with red hair, riding a horse | pose=sit
+a woman with red hair, drinking coffee | pose=drink
+a woman with red hair, smoking | 
+a woman with red hair, crying | 
+a woman with red hair, laughing out loud | 
+a woman with red hair, talking on the phone | pose=phone_call
+a woman with red hair, reading a book | pose=read
+a woman with red hair, playing guitar | 
+a woman with red hair, singing | pose=microphone
+a woman with red hair, cooking | 
+a woman with red hair, fighting | pose=fists
+a woman with red hair, sleeping | pose=lie_side
+a woman with red hair, praying | pose=prayer
+a woman with red hair, thinking | pose=thinking
+a woman with red hair, waving | pose=wave
+a woman with red hair, pointing at the viewer | pose=point
+a woman with red hair, kneeling | pose=kneel
+a woman with red hair, lying on the ground | pose=lie_back
+a woman with red hair, crouching | pose=crouch
+a woman with red hair, jumping | pose=jump
+a woman with red hair, dancing | pose=dance
+a woman with red hair, saluting | pose=salute
+a woman with red hair, with crossed arms | pose=arms_crossed
+a woman with red hair, arms folded | pose=arms_crossed
+a woman with red hair, hands in pockets | pose=hands_in_pockets
+a woman with red hair, hands behind her back | pose=hands_behind_back
+a woman with red hair, thumbs up | pose=thumbs_up
+a woman with red hair, looking over her shoulder | pose=look_back
+a woman with red hair, t-pose | pose=t_pose
+a woman with red hair, a-pose | pose=a_pose
+a woman with red hair, idle pose | 
+a woman with red hair, action pose | pose=fists
+a woman with red hair, dynamic pose | 
+a woman with red hair, heroic pose | pose=hero
+a woman with red hair, weighing 60 kg | 
+a woman with red hair, 1.70 m tall | 
+a woman with red hair, 5'7" tall | 
+a woman with red hair, about 30 | 
+a woman with red hair, in her thirties | 
+a woman with red hair, of Irish descent | 
+a woman with red hair, with Irish roots | 
+a woman with red hair, mixed race | 
+a woman with red hair, from a rich family | 
+a woman with red hair, who has seen a lot | 
+a woman with red hair, with a dark past | 
+a woman with red hair, kind-hearted | 
+a woman with red hair, hard life | 
+a woman with red hair, name is Anna | 
+a woman with red hair, called Anna | 
+a woman with red hair, named Anna | 
+a woman, half Korean |
+cinematic portrait of an old fisherman with a white beard, dramatic lighting, 85mm, 8k | role=fisherman age>60
+A photo of a young woman holding a cup of coffee, brown hair in a bun, wearing a green sweater, cozy cafe background | wears=cup_coffee wears=sweater_crew/sweater_cream/sweater_turtle
+3d model of a medieval knight, game ready, unreal engine 5 | role=knight
+waving at the camera | pose=wave
+full body shot of a cyberpunk girl standing in a neon street at night, pink hair, black jacket | role=cyberpunk
+Maya, a 30 year old nurse | role=nurse sex=f
+a street musician playing guitar on a busy street | role=street_musician
+a night guard at night | role=security_guard
+a stage magician on stage | role=magician
+a walking zombie | pose=walk race=zombie
+a dancing girl in a red dress | pose=dance wears=dress_shift/dress_summer/dress_keyhole/dress_halter_belted
+a singing bard | pose=arms_open role=bard
+a man with a light beard and warm brown eyes, soft lighting |
+a woman in front of a white wall looking at the viewer, freckles |
+a man who cycles | role=cyclist
+a man who works in a hospital | role=nurse
+a woman who teaches children | role=teacher
+a girl swimming in the sea | motion=swim wears=swimsuit
+a soldier crawling through the mud | role=soldier motion=crawl
+a thief climbing a wall | role=rogue motion=climb_wall
+a man falling from a building | motion=fall
+a woman sleeping in bed | pose=lie_side wears=pyjama_top
+a homeless man sleeping on a bench | pose=lie_side role=homeless
+a man in a field jacket | wears=field_jacket pose=relaxed
+a woman in a garden party dress |
+a woman in a sky blue dress | wears=dress_shift/dress_summer/dress_keyhole/dress_halter_belted
+a woman in a satin dress | pose=relaxed
+a man in a kitchen apron |
+a firefighter in a burning house | role=firefighter
+a man at a bar in a black shirt |
+a woman in a blush dress | wears=dress_shift/dress_summer/dress_keyhole/dress_halter_belted
+a woman in a fire engine red dress | wears=dress_shift/dress_summer/dress_keyhole/dress_halter_belted
+a man with blood on his shirt | outfit.blood>.3 sex=m
+a painter with paint on her clothes | role=painter sex=f outfit.dirt>.3
+a man in mud covered boots | outfit.mud>.3
+an angelic warrior | race=angel role=warrior
+a demonic knight | race=demon role=knight
+a robotic butler | race=robot role=butler
+a reptilian guard | race=lizardfolk
+an archangel | race=angel
+an infected | race=zombie
+a shop npc | role=shopkeeper
+an enemy npc | role=bandit
+blacksmith npc for a medieval rpg | role=blacksmith
+a croupier | role=croupier
+a neighbour, retired soldier | role=veteran
+a chef who looks like a movie star | role=chef
+a woman with a tattoo of a rose on the shoulder | pose=relaxed
+a girl in running shoes | pose=relaxed wears=sneakers_running
+Heather, 30, nurse | role=nurse sex=f
+a woman called Pearl in a blue dress | wears=dress_shift/dress_summer/dress_keyhole/dress_halter_belted
+a woman with strawberry blonde hair, in a field |
+a man with honey eyes and honey blond hair |

@@ -1,0 +1,41 @@
+{
+ "id": "microphone",
+ "label": "Microphone",
+ "slot": "held",
+ "tags": [
+  "singer",
+  "stage"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "ref": "template",
+ "metres": 0.21083,
+ "maps": {
+  "alpha": "alpha.png",
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#222222",
+  "#bbb7b3",
+  "#bbb7b3"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "plastic"
+  },
+  {
+   "name": "grille",
+   "fabric": "steel",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "microphone",
+ "url": "http://www.makehumancommunity.org/clothes/microphone.html",
+ "source": "mh-accessories-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

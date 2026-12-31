@@ -1,0 +1,69 @@
+{
+ "id": "doublet",
+ "label": "Doublet",
+ "slot": "mid",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "velvet",
+   "color": "#5a1524"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "brushed_gold",
+   "color": "#c9a24a"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#4a101c"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "floral_jacquard",
+   "color": "#b08d3c"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "doublet",
+  "noble",
+  "king",
+  "prince",
+  "royal",
+  "renaissance",
+  "medieval",
+  "tudor",
+  "jacket",
+  "nobleman",
+  "lord",
+  "courtier",
+  "fantasy"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.45229,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0026,
+ "title": "Doublet",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 77688,
+  "2": 19999,
+  "3": 4500,
+  "4": 1299
+ }
+}

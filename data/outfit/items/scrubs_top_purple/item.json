@@ -1,0 +1,33 @@
+{
+ "id": "scrubs_top_purple",
+ "label": "Nurse's tunic",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "nurse",
+  "doctor",
+  "hospital"
+ ],
+ "ref": "template",
+ "metres": 1.59334,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#715492"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "callharvey3d",
+ "title": "Harvey_Female_scrubtop2",
+ "url": "http://www.makehumancommunity.org/clothes/harveyfemalescrubtop2.html",
+ "source": "mh-clothes-medical-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

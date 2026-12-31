@@ -1,0 +1,35 @@
+{
+ "metres": 0.78954,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "earrings_hoops",
+ "label": "Gold hoops",
+ "slot": "earrings",
+ "tags": [
+  "hoop",
+  "creole"
+ ],
+ "moves": "parts",
+ "gap": 0.0,
+ "push": false,
+ "see_through": true,
+ "colors": [
+  "#d8b265"
+ ],
+ "regions": [
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

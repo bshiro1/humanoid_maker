@@ -1,0 +1,43 @@
+{
+ "id": "glasses_round_shades",
+ "label": "Round tinted glasses",
+ "slot": "eyewear",
+ "tags": [
+  "1960s",
+  "hippie",
+  "steampunk"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.001,
+ "see_through": true,
+ "ref": "template",
+ "metres": 0.82263,
+ "maps": {
+  "alpha": "alpha.png",
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#756523",
+  "#50401f"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "polished_gold"
+  },
+  {
+   "name": "lens",
+   "fabric": "glass",
+   "dye": 2
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Round Glasses - Leopard",
+ "url": "http://www.makehumancommunity.org/clothes/round_glasses_leopard.html",
+ "source": "mh-clothes-glasses-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

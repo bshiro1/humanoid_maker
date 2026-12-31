@@ -1,0 +1,36 @@
+{
+ "id": "gloves_long",
+ "label": "Long evening gloves",
+ "slot": "gloves",
+ "ref": "template",
+ "metres": 0.99519,
+ "thickness": 0.0006,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "satin",
+   "color": "#17161a",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#17161a"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "tags": [
+  "gloves",
+  "evening",
+  "elegant",
+  "opera",
+  "long"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

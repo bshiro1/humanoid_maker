@@ -1,0 +1,55 @@
+{
+ "id": "blazer",
+ "label": "Blazer",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#2c3448"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "plastic",
+   "color": "#2a2420"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#1d2230"
+  }
+ ],
+ "gap": 0.0035,
+ "tags": [
+  "blazer",
+  "suit jacket",
+  "formal",
+  "business",
+  "sport coat",
+  "lapels"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.35228,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0026,
+ "title": "Blazer",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 77956,
+  "2": 19999,
+  "3": 4500,
+  "4": 1300
+ }
+}

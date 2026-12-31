@@ -1,0 +1,32 @@
+{
+ "id": "tshirt_camo",
+ "label": "Camouflage T-shirt",
+ "slot": "top",
+ "tags": [
+  "army",
+  "hunter"
+ ],
+ "ref": "template",
+ "metres": 1.08493,
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#5d6141"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "DredNicolson",
+ "title": "short_tail_camo_tee",
+ "url": "http://www.makehumancommunity.org/clothes/drednicolson_short-tail_camo_tee.html",
+ "source": "mh-clothes-shirts-ccby",
+ "changes": "Sharp camouflage instead of the smeared picture, relief straightened",
+ "pattern": "camo_woodland"
+}

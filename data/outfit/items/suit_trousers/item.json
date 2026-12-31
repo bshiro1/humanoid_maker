@@ -1,0 +1,56 @@
+{
+ "id": "suit_trousers",
+ "label": "Suit trousers",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#2c3448"
+  },
+  {
+   "name": "buttons",
+   "fabric": "plastic",
+   "color": "#2a2420",
+   "dye": 3
+  },
+  {
+   "name": "thread",
+   "fabric": "poplin",
+   "color": "#1d2230",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "suit",
+  "trousers",
+  "formal",
+  "business",
+  "dress pants",
+  "pants"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.4361,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Suit trousers",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 56714,
+  "2": 20000,
+  "3": 4500,
+  "4": 1300
+ }
+}

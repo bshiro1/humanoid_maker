@@ -1,0 +1,62 @@
+{
+ "id": "polo_shirt",
+ "label": "Polo shirt",
+ "slot": "top",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "pique",
+   "color": "#27465f"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_fine",
+   "dye": 1,
+   "color": "#27465f"
+  },
+  {
+   "name": "buttons",
+   "fabric": "pearl",
+   "color": "#efeae0",
+   "dye": 3
+  },
+  {
+   "name": "thread",
+   "fabric": "poplin",
+   "color": "#e9e6df",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "polo",
+  "collar",
+  "smart casual",
+  "golf",
+  "pique",
+  "short sleeve"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.17636,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Polo shirt",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 61564,
+  "2": 20000,
+  "3": 4500,
+  "4": 1299
+ }
+}

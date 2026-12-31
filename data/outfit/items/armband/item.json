@@ -1,0 +1,48 @@
+{
+ "metres": 0.40211,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "armband",
+ "label": "Armband",
+ "slot": "bracelet",
+ "tags": [
+  "armband",
+  "captain",
+  "team",
+  "football",
+  "soccer",
+  "steward",
+  "security",
+  "guard",
+  "mourning",
+  "leader"
+ ],
+ "moves": "cloth",
+ "gap": 0.0018,
+ "thickness": 0.0013,
+ "colors": [
+  "#23408f",
+  "#f1efe8"
+ ],
+ "regions": [
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project",
+ "crisp": true
+}

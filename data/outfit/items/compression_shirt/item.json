@@ -1,0 +1,50 @@
+{
+ "id": "compression_shirt",
+ "label": "Compression shirt",
+ "slot": "top",
+ "ref": "male",
+ "metres": 1.09863,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra",
+   "color": "#1d2733",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "lycra",
+   "color": "#141c26",
+   "dye": 2
+  },
+  {
+   "name": "panel",
+   "fabric": "pique",
+   "color": "#2b3b4e",
+   "dye": 3
+  }
+ ],
+ "colors": [
+  "#1d2733",
+  "#141c26",
+  "#2b3b4e"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "sport",
+  "gym",
+  "training",
+  "tight"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

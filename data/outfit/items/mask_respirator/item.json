@@ -1,0 +1,32 @@
+{
+ "id": "mask_respirator",
+ "label": "Respirator mask",
+ "slot": "mask",
+ "tags": [
+  "worker",
+  "pandemic"
+ ],
+ "gap": 0.003,
+ "ref": "template",
+ "metres": 0.55844,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#d6d4d2"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "felt"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Covid Mask1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_covid_mask1.html",
+ "source": "mh-clothes-medical-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

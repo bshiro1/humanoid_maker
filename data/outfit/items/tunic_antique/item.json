@@ -1,0 +1,63 @@
+{
+ "id": "tunic_antique",
+ "label": "Tunic, knee-long",
+ "slot": "one_piece",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#cdbb98"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "linen",
+   "color": "#cdbb98"
+  },
+  {
+   "name": "belt",
+   "dye": 2,
+   "fabric": "canvas",
+   "color": "#6b4a2c"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "tunic",
+  "roman",
+  "greek",
+  "ancient",
+  "antique",
+  "medieval",
+  "peasant",
+  "servant",
+  "gladiator",
+  "worker",
+  "citizen",
+  "history"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.7384,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0018,
+ "title": "Tunic, knee-long",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 57688,
+  "2": 20000,
+  "3": 4500,
+  "4": 1651
+ },
+ "ropes": true
+}

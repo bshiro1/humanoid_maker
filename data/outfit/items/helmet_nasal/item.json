@@ -1,0 +1,41 @@
+{
+ "id": "helmet_nasal",
+ "label": "Nasal helmet",
+ "slot": "head",
+ "tags": [
+  "medieval",
+  "norman",
+  "knight"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 1.0,
+ "maps": {},
+ "colors": [
+  "#74777b"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "steel",
+   "color": "#74777b"
+  },
+  {
+   "name": "trim",
+   "dye": 1,
+   "fabric": "steel",
+   "color": "#686b70"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "Unknown",
+ "title": "casco_templario",
+ "url": "http://www.makehumancommunity.org/clothes/javherre_casco_caballero_templario_templar_knight_helmet.html",
+ "source": "mh-clothes-helmets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "crisp": true
+}

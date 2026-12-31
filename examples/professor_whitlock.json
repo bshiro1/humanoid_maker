@@ -1,0 +1,20 @@
+{
+ "name": "Professor Whitlock",
+ "about": "Thin old scholar with glasses. Tier 3.",
+ "params": {
+  "age": 68,
+  "sex": "male",
+  "build": "slim",
+  "posture": "stooped",
+  "hair": "thinning white",
+  "beard": "white van dyke",
+  "glasses": "round",
+  "eyebrows": "bushy",
+  "nose": "long",
+  "clothes": {
+   "dress": "slim suit"
+  },
+  "tie": "burgundy",
+  "mood": "thoughtful"
+ }
+}

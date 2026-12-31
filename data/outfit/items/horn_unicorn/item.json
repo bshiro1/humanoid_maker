@@ -1,0 +1,33 @@
+{
+ "id": "horn_unicorn",
+ "label": "Unicorn horn",
+ "slot": "head",
+ "tags": [
+  "fantasy",
+  "fairy"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "push": false,
+ "ref": "template",
+ "metres": 0.16672,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#525252"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "pearl"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Unicorn horn 1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_unicorn_horn_1.html",
+ "source": "mh-fantasy-parts-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

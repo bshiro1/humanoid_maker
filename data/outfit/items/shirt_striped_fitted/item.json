@@ -1,0 +1,40 @@
+{
+ "id": "shirt_striped_fitted",
+ "label": "Fitted striped shirt",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "office",
+  "casual",
+  "everyday"
+ ],
+ "ref": "template",
+ "metres": 1.31787,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#1e1a1a",
+  "#7d6e71",
+  "#8b132d"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "poplin"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "female_elegantsuit01",
+ "url": "http://www.makehumancommunity.org/clothes/female_elegantsuit01.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set",
+ "printed": [
+  2,
+  3
+ ]
+}

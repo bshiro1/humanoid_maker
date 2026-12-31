@@ -1,0 +1,51 @@
+{
+ "metres": 0.27859,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hair_ribbon",
+ "label": "Hair ribbon with a bow",
+ "slot": "head",
+ "tags": [
+  "hair",
+  "ribbon",
+  "bow",
+  "satin",
+  "school",
+  "girl",
+  "doll",
+  "retro",
+  "fifties",
+  "ponytail",
+  "anime",
+  "princess",
+  "victorian"
+ ],
+ "tie": true,
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "hair": "on",
+ "push": false,
+ "colors": [
+  "#a3202f"
+ ],
+ "regions": [
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project",
+ "crisp": true
+}

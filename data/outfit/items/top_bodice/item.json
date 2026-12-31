@@ -1,0 +1,33 @@
+{
+ "id": "top_bodice",
+ "label": "Laced bodice top",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "gothic",
+  "steampunk"
+ ],
+ "ref": "template",
+ "metres": 0.75964,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#262626"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Bodice_style_top",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_bodice-style_top.html",
+ "source": "mh-clothes-shirts-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "softened": true
+}

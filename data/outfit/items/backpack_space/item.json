@@ -1,0 +1,104 @@
+{
+ "metres": 1.39506,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "backpack_space",
+ "label": "Life-support pack of an astronaut",
+ "slot": "back",
+ "tags": [
+  "astronaut",
+  "space",
+  "spacesuit",
+  "life-support",
+  "oxygen",
+  "moon",
+  "mars",
+  "eva",
+  "cosmonaut",
+  "orbit"
+ ],
+ "stiff": [
+  "pack_nylon",
+  "pack_plastic",
+  "pack_steel",
+  "pack_rubber",
+  "pack_glass",
+  "unit_nylon",
+  "unit_plastic",
+  "unit_steel",
+  "unit_rubber",
+  "unit_glass"
+ ],
+ "moves": "cloth",
+ "gap": 0.002,
+ "thickness": 0.002,
+ "see_through": true,
+ "colors": [
+  "#e4e3de",
+  "#a4a8ac",
+  "#a8312a"
+ ],
+ "regions": [
+  {
+   "name": "pack_nylon",
+   "fabric": "nylon",
+   "dye": 1
+  },
+  {
+   "name": "pack_plastic",
+   "fabric": "plastic",
+   "dye": 2
+  },
+  {
+   "name": "pack_steel",
+   "fabric": "steel",
+   "dye": 2
+  },
+  {
+   "name": "pack_rubber",
+   "fabric": "rubber",
+   "dye": 0
+  },
+  {
+   "name": "unit_nylon",
+   "fabric": "nylon",
+   "dye": 1
+  },
+  {
+   "name": "unit_plastic",
+   "fabric": "plastic",
+   "dye": 2
+  },
+  {
+   "name": "unit_glass",
+   "fabric": "glass",
+   "dye": 0
+  },
+  {
+   "name": "unit_steel",
+   "fabric": "steel",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 2
+  },
+  {
+   "name": "nylon",
+   "fabric": "nylon",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

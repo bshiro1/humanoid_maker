@@ -1,0 +1,50 @@
+{
+ "metres": 0.15364,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "watch_smart",
+ "label": "Smart watch",
+ "slot": "watch",
+ "tags": [
+  "sport",
+  "modern",
+  "fitness"
+ ],
+ "moves": "rigid",
+ "bone": "left_elbow",
+ "gap": 0.0004,
+ "see_through": true,
+ "colors": [
+  "#1d1f23",
+  "#07080a",
+  "#2a2c30"
+ ],
+ "regions": [
+  {
+   "name": "black_metal",
+   "fabric": "black_metal",
+   "dye": 3
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 2
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

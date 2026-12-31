@@ -1,0 +1,32 @@
+{
+ "id": "trousers_tuxedo",
+ "label": "Tuxedo trousers",
+ "slot": "bottom",
+ "cut": "male",
+ "tags": [
+  "formal",
+  "evening"
+ ],
+ "ref": "template",
+ "metres": 1.27546,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#262628"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Suit_Dinner_Jacket",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_suit_with_dinner_jacket.html",
+ "source": "mh-clothes-suits-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+}

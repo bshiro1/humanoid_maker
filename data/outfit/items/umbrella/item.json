@@ -1,0 +1,37 @@
+{
+ "id": "umbrella",
+ "label": "Umbrella",
+ "slot": "held",
+ "tags": [
+  "rain"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "see_through": true,
+ "ref": "template",
+ "metres": 2.97197,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#6e6e6e",
+  "#000000"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "nylon"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Umbrella 1 by Elv",
+ "url": "http://www.makehumancommunity.org/clothes/umbrella_1_by_elv.html",
+ "source": "mh-accessories-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "hand": "grip",
+ "carry": "umbrella",
+ "tip": 0.101
+}

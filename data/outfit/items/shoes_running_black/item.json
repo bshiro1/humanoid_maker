@@ -1,0 +1,34 @@
+{
+ "id": "shoes_running_black",
+ "label": "Black running shoes",
+ "slot": "shoes",
+ "tags": [
+  "sport",
+  "running"
+ ],
+ "ref": "template",
+ "metres": 0.54413,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "heel": 0.0,
+ "colors": [
+  "#25252b",
+  "#e3dfd8",
+  "#736928"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "nylon"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "Running Shoes 01",
+ "url": "http://www.makehumancommunity.org/clothes/running_shoes_01.html",
+ "source": "mh-clothes-footwear-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

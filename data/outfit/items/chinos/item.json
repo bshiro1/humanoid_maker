@@ -1,0 +1,56 @@
+{
+ "id": "chinos",
+ "label": "Chinos",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "twill",
+   "color": "#b59f7e"
+  },
+  {
+   "name": "buttons",
+   "fabric": "plastic",
+   "color": "#6b5a45",
+   "dye": 3
+  },
+  {
+   "name": "thread",
+   "fabric": "poplin",
+   "color": "#cbb894",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "chinos",
+  "trousers",
+  "pants",
+  "smart casual",
+  "khaki",
+  "cotton"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.44687,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Chinos",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 54346,
+  "2": 20000,
+  "3": 4500,
+  "4": 1299
+ }
+}

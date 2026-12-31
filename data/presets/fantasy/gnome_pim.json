@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "gnome_pim",
+ "name": "Pim Tinderwick",
+ "label": "Gnome tinkerer",
+ "tags": [
+  "fantasy",
+  "gnome",
+  "small",
+  "craft"
+ ],
+ "about": "Half of his inventions work. The other half explode.",
+ "seed": 5,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "gnome"
+ }
+}

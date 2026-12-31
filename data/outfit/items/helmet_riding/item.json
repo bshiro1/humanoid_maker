@@ -1,0 +1,35 @@
+{
+ "id": "helmet_riding",
+ "label": "Riding helmet",
+ "slot": "head",
+ "tags": [
+  "horse",
+  "equestrian"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.65468,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#3a3b3b"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "nubuck"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "riding_helmet",
+ "url": "http://www.makehumancommunity.org/clothes/punkduck_riding_helmet.html",
+ "source": "mh-clothes-helmets-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

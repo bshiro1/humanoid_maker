@@ -1,0 +1,32 @@
+{
+ "id": "trousers_disco",
+ "label": "Shiny disco trousers",
+ "slot": "bottom",
+ "cut": "female",
+ "tags": [
+  "1970s",
+  "party"
+ ],
+ "ref": "template",
+ "metres": 1.29501,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#222626"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "satin"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "elvs_disco_pant1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_disco_pants_skinny.html",
+ "source": "mh-clothes-pants-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

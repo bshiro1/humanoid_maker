@@ -1,0 +1,43 @@
+{
+ "id": "head_mirror",
+ "label": "Doctor's head mirror",
+ "slot": "head",
+ "tags": [
+  "doctor",
+  "vintage"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.60485,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#ededed",
+  "#313032",
+  "#252321"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "polished_metal"
+  },
+  {
+   "name": "band",
+   "fabric": "leather",
+   "dye": 0
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "punkduck",
+ "title": "Head Mirror",
+ "url": "http://www.makehumancommunity.org/clothes/head_mirror.html",
+ "source": "mh-clothes-medical-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

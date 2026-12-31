@@ -1,0 +1,37 @@
+{
+ "id": "qipao_dragon",
+ "label": "Qipao with golden dragon",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "asian",
+  "festive"
+ ],
+ "ref": "template",
+ "metres": 2.30474,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#e54f3d",
+  "#745014"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "floral_jacquard"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Fashion Stylized Qipoa1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_fashion_stylized_qipoa1.html",
+ "source": "mh-clothes-dresses-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2
+ ]
+}

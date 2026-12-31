@@ -1,0 +1,63 @@
+{
+ "id": "hoodie",
+ "label": "Hoodie",
+ "slot": "mid",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "fleece",
+   "color": "#7f858c"
+  },
+  {
+   "name": "rib",
+   "fabric": "rib_knit",
+   "dye": 1,
+   "color": "#7f858c"
+  },
+  {
+   "name": "cord",
+   "fabric": "canvas",
+   "color": "#e4e1da",
+   "dye": 2
+  },
+  {
+   "name": "metal",
+   "fabric": "steel",
+   "color": "#b9bcc0",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "hoodie",
+  "sweater",
+  "casual",
+  "hooded",
+  "pullover",
+  "streetwear",
+  "pocket"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.56283,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.004,
+ "title": "Hoodie",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 62312,
+  "2": 19999,
+  "3": 4498,
+  "4": 1885
+ }
+}

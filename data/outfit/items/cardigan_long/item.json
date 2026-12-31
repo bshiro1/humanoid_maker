@@ -1,0 +1,33 @@
+{
+ "id": "cardigan_long",
+ "label": "Long open cardigan",
+ "slot": "outer",
+ "cut": "female",
+ "tags": [
+  "casual",
+  "cosy",
+  "autumn"
+ ],
+ "ref": "template",
+ "metres": 1.73017,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#90a6a9"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_knit"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Mindfront (Sweden)",
+ "title": "F_Cardigan_Long_Open_Front",
+ "url": "http://www.makehumancommunity.org/clothes/mindfront_cardigan_long_open_front.html",
+ "source": "mh-clothes-longsleeve-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

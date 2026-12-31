@@ -1,0 +1,342 @@
+aviator sunglasses|sunglasses_aviator
+aviators|sunglasses_aviator
+sunglasses|sunglasses_square
+round sunglasses|sunglasses_round glasses_round_shades
+black square sunglasses|sunglasses_square
+sporty sunglasses|sunglasses_sport
+glasses|glasses_classic
+round glasses|glasses_round
+thick black glasses|glasses_classic glasses_square
+reading glasses|glasses_halfrim
+safety goggles|goggles_safety
+swimming goggles|goggles_swim
+jumpsuit|jumpsuit
+orange jumpsuit|jumpsuit
+flight suit|jumpsuit
+coveralls|jumpsuit
+blue coveralls|jumpsuit
+boiler suit|jumpsuit
+yellow hazmat suit|jumpsuit
+overalls|overalls_denim
+denim overalls|overalls_denim
+fur coat|overcoat
+m:fur coat|overcoat
+long black coat|long_coat
+black coat|long_coat overcoat
+wool coat|overcoat
+beige trench coat|trench_coat
+black leather trench coat|trench_coat
+winter coat|parka
+parka|parka
+puffer jacket|puffer_jacket
+red puffer jacket|puffer_jacket
+raincoat|raincoat
+yellow raincoat|raincoat
+peacoat|coat_pea
+lab coat|lab_coat lab_coat_open
+white lab coat|lab_coat lab_coat_open
+open lab coat|lab_coat_open
+leather jacket|leather_jacket
+m:black leather jacket|leather_jacket
+brown leather jacket|leather_jacket
+biker jacket|leather_jacket
+brown leather bomber jacket|bomber_jacket
+bomber jacket|bomber_jacket
+denim jacket|denim_jacket
+varsity jacket|jacket_varsity
+m:jacket|bomber_jacket denim_jacket windbreaker field_jacket
+windbreaker|windbreaker
+track jacket|track_jacket
+navy blazer|blazer
+m:blazer|blazer
+suit jacket|blazer
+military jacket|field_jacket
+green army jacket|field_jacket
+black suit|suit_women_pinstripe suit_slim
+m:black suit|suit_slim suit_black
+m:navy suit|suit_navy
+m:grey pinstripe suit|suit_double_breasted
+m:suit and tie|suit_navy
+m:tuxedo|suit_bow_tie
+m:black tuxedo|suit_bow_tie
+m:white tuxedo|tuxedo_white
+skirt suit|suit_skirt
+pantsuit|suit_women_pinstripe suit_women_colour
+white shirt|dress_shirt
+m:white dress shirt|dress_shirt
+blue button up shirt|dress_shirt
+m:denim shirt|shirt_denim_blue dress_shirt
+flannel shirt|flannel_shirt
+red plaid flannel shirt|flannel_shirt
+hawaiian shirt|dress_shirt
+polo shirt|polo_shirt
+t-shirt|tshirt
+black t-shirt|tshirt
+m:white tee|tshirt tshirt_white
+oversized t-shirt|tshirt_oversized
+v-neck t-shirt|tshirt_vneck
+long sleeve shirt|longsleeve
+striped long sleeve shirt|longsleeve
+white tank top|tank_top tank_tight
+m:black tank top|tank_top
+crop top|crop_top
+black crop top|crop_top
+tube top|tube_top
+off-shoulder top|top_offshoulder
+silk blouse|blouse_silk
+white blouse|blouse_silk
+turtleneck|turtleneck_tight
+black turtleneck|turtleneck_tight
+sweater|sweater_crew sweater_cream sweater_turtle
+red wool sweater|sweater_crew sweater_red
+turtleneck sweater|sweater_turtle
+cable knit sweater|sweater_cream sweater_crew sweater_fisherman
+cardigan|cardigan
+hoodie|hoodie
+grey hoodie|hoodie
+zip-up hoodie|hoodie_zip
+sweatshirt|sweatshirt_crew
+m:vest|waistcoat vest_leather
+m:waistcoat|waistcoat
+tactical vest|armor_vest_black
+bulletproof vest|armor_vest_black
+kevlar vest|armor_vest_black
+jeans|jeans jeans_tight jeans_skinny_blue jeans_classic jeans_belted
+blue jeans|jeans jeans_tight jeans_skinny_blue jeans_classic jeans_belted
+black jeans|jeans jeans_classic jeans_tight jeans_skinny_blue jeans_belted
+ripped jeans|jeans
+skinny jeans|jeans_skinny_blue
+m:skinny jeans|jeans jeans_washed
+grey baggy jeans|jeans_grimy jeans jeans_grey
+leather pants|chinos leggings_leather
+black pants|chinos
+khaki pants|chinos
+cargo pants|cargo_pants
+black cargo pants|cargo_pants
+sweatpants|sweatpants
+grey sweatpants|sweatpants joggers
+joggers|joggers
+dress pants|suit_trousers
+suit trousers|suit_trousers
+leggings|leggings
+black leggings|leggings
+leather leggings|leggings_leather
+yoga pants|leggings
+shorts|cargo_shorts
+m:black shorts|cargo_shorts
+denim shorts|denim_shorts shorts_denim_dark
+cargo shorts|cargo_shorts
+m:basketball shorts|swim_shorts_blue
+running shorts|swim_shorts_blue
+m:swim trunks|swim_shorts_blue
+skirt|skirt_business skirt_midi skirt_pleated skirt_gored
+black pencil skirt|skirt_business
+pleated skirt|skirt_pleated
+plaid skirt|skirt_plaid_red skirt_plaid_teal
+long skirt|skirt_full_long
+midi skirt|skirt_midi
+black miniskirt|skirt_mini_denim
+denim skirt|skirt_denim_washed skirt_mini_denim
+kilt|kilt
+m:kilt|kilt
+m:tartan kilt|kilt
+dress|dress_shift dress_summer dress_keyhole dress_halter_belted
+red dress|dress_shift dress_summer dress_keyhole dress_halter_belted
+little black dress|dress_shift
+summer dress|dress_summer
+sundress|dress_summer
+floral sundress|dress_summer
+white dress|dress_shift dress_summer
+long red evening gown|gown_fluted dress_evening
+red evening dress|dress_evening
+ball gown|gown_ball gown_fluted gown_navy
+black cocktail dress|dress_lace_panel dress_shift
+wedding dress|SET
+white wedding dress|gown_fluted
+nightgown|nightgown
+silk robe|robe_wizard bathrobe
+bathrobe|bathrobe
+pajamas|SET
+wizard robe|robe_wizard
+black robe|robe_wizard
+monk robe|monk_habit
+kimono|kimono
+red kimono|kimono
+toga|toga
+swimsuit|swimsuit
+red one-piece swimsuit|swimsuit swimsuit_orange
+bikini|bikini_bandeau
+black bikini|bikini_bandeau
+bodysuit|catsuit
+tight black bodysuit|catsuit
+catsuit|catsuit
+wetsuit|wetsuit
+space suit|scifi_fighter
+sci-fi armor|armor_scifi_plates
+power armor|armor_scifi_plates
+superhero suit|hero_suit_classic
+racing suit|racing_suit racing_overall
+scrubs|SET
+armor|armor_plate
+plate armor|armor_plate
+steel plate armor|armor_plate
+leather armor|armor_leather
+chainmail|armor_mail
+breastplate|armor_cuirass
+boots|boots_chelsea boots_ankle boots_knee boots_combat boots_hiking
+black boots|boots_combat
+brown leather boots|boots_chelsea boots_ankle
+combat boots|boots_combat
+knee high boots|boots_knee boots_riding
+cowboy boots|boots_cowboy
+hiking boots|boots_hiking
+rain boots|boots_rain
+work boots|boots_combat
+shoes|shoes_flats shoes_derby shoes_loafer shoes_maryjane shoes_oxford
+m:shoes|shoes_derby shoes_oxford shoes_loafer
+m:black dress shoes|shoes_oxford oxford_shoes
+sneakers|sneakers_low sneakers_running sneakers_high
+white sneakers|sneakers_low
+running shoes|sneakers_running
+high tops|sneakers_high
+heels|heels_pump
+red high heels|heels_pump
+black stilettos|heels_pump
+strappy heels|heels_strap
+sandals|sandals
+flip flops|flip_flops
+loafers|shoes_loafer shoes_loafer_classic
+ballet flats|shoes_flats flats_suede
+slippers|slippers
+m:hat|hat_fedora
+fedora|hat_fedora
+cowboy hat|hat_cowboy
+baseball cap|cap_baseball
+red cap|cap_baseball
+beanie|beanie
+black beanie|beanie
+wool hat|beanie
+straw hat|hat_straw_wide
+top hat|hat_top
+beret|hat_beret
+turban|hat_turban
+hijab|hijab
+headscarf|headscarf
+bandana|headscarf
+helmet|helmet_combat_black
+army helmet|helmet_army_net helmet_steel
+motorcycle helmet|helmet_motorcycle
+bike helmet|helmet_timetrial
+knight helmet|helmet_great
+viking helmet|helmet_viking
+hard hat|helmet_hardhat
+crown|crown_gold
+tiara|tiara
+hood|hood_monk
+headphones|headphones
+headset|headset
+headband|headband
+flower crown|flower_crown
+ski mask|balaclava
+balaclava|balaclava
+gas mask|mask_gas
+surgical mask|mask_medical_flat
+face mask|mask_medical_flat
+m:gloves|gloves_leather
+leather gloves|gloves_leather
+fingerless gloves|gloves_fingerless
+boxing gloves|gloves_boxing
+gauntlets|gloves_gauntlet
+opera gloves|gloves_long
+tie|tie_red
+red tie|tie_red
+bow tie|bow_tie_silk
+belt|belt_leather
+black leather belt|belt_leather_black belt_leather
+tool belt|belt_tools
+utility belt|belt_duty
+sash|belt_waist
+corset|top_bodice
+socks|socks_crew
+knee socks|socks_knee
+thigh highs|socks_knee
+tights|tights_opaque
+black stockings|tights_opaque
+fishnet stockings|tights_opaque
+necklace|necklace_pendant
+gold chain|necklace_gold
+silver chain|necklace_curb
+pearl necklace|necklace_pearl
+choker|choker_lace
+dog tags|necklace_tags
+hoop earrings|earrings_hoops
+earrings|earrings_hoops
+stud earrings|earrings_studs
+ring|ring_band
+wedding ring|ring_band
+bracelet|bracelet_leather
+watch|watch_steel
+gold watch|watch_steel
+backpack|backpack
+messenger bag|bag_messenger
+handbag|shoulder_bag
+cape|cape_travel
+black cape|cape_travel
+red cape|cape_red
+cloak|cape_travel
+fur cape|cape_fur
+quiver|quiver
+wings|wings_feather wings_fairy
+apron|apron_leather
+white apron|apron_leather
+m:bare chest|NONE
+spacesuit|scifi_fighter
+astronaut suit|scifi_fighter
+pendant|necklace_pendant
+signet ring|ring_signet
+tricorn|hat_fedora hat_tricorn tricorn
+black tricorn|hat_fedora hat_tricorn tricorn
+stetson|fishing_hat hat_cowboy
+white stetson|fishing_hat hat_cowboy
+ushanka|hat_sherpa hat_ushanka
+kepi|cap_uniform
+fez|fez hat_fez
+cravat|bow_tie_silk cravat
+sweater vest|sweater_vest
+hi vis vest|vest_hivis
+life jacket|vest_puffer
+bracers|gloves_gauntlet
+vambraces|gloves_gauntlet
+sombrero|hat_straw_wide
+bowler hat|hat_bowler
+flat cap|cap_flat
+bucket hat|fishing_hat
+witch hat|hat_witch
+santa hat|hat_santa
+veil|veil_black
+leg warmers|leg_warmers
+riding boots|boots_riding
+puffer vest|vest_puffer
+hazmat suit|jumpsuit
+prison jumpsuit|jumpsuit
+leotard|leotard
+bell bottoms|flares_ruffled
+pencil skirt|skirt_business
+karate gi|SET
+tracksuit|SET
+pyjamas|SET
+football kit|SET
+tricorn hat|hat_tricorn
+turban with a jewel|hat_turban_jewel hat_turban
+plague doctor mask|mask_plague
+eye patch|eyepatch
+right eyepatch|eyepatch_right
+doublet|doublet
+chef jacket|chef_jacket
+half apron with frills|apron_frilled
+hospital gown|hospital_gown
+pyjamas|pyjama_top
+kurta|kurta
+gilet|vest_puffer
+military beret|hat_beret_military
+wide brimmed hat|hat_wide hat_straw_wide

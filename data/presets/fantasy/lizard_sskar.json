@@ -1,0 +1,23 @@
+{
+ "humanoid": 1,
+ "id": "lizard_sskar",
+ "name": "Sskar",
+ "label": "Lizardfolk hunter",
+ "tags": [
+  "fantasy",
+  "lizardfolk",
+  "reptile",
+  "scales",
+  "hunter"
+ ],
+ "about": "Can sit still for two days.",
+ "seed": 3,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 1.0,
+  "fantasy.race": "lizardfolk"
+ }
+}

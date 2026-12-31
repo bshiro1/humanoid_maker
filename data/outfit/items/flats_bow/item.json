@@ -1,0 +1,35 @@
+{
+ "id": "flats_bow",
+ "label": "Ballet flats with bows",
+ "slot": "shoes",
+ "cut": "female",
+ "tags": [
+  "romantic"
+ ],
+ "ref": "template",
+ "metres": 0.47819,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "heel": 0.0,
+ "colors": [
+  "#aa355e",
+  "#ba815a",
+  "#292929"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "satin"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MargaretToigo",
+ "title": "Ballet Flats with Bows",
+ "url": "http://www.makehumancommunity.org/clothes/ballet_flats_with_bows.html",
+ "source": "mh-clothes-footwear-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

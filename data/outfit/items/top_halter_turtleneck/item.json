@@ -1,0 +1,33 @@
+{
+ "id": "top_halter_turtleneck",
+ "label": "Halter turtleneck top",
+ "slot": "top",
+ "cut": "female",
+ "tags": [
+  "party",
+  "elegant"
+ ],
+ "ref": "template",
+ "metres": 0.8149,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#d176c8",
+  "#4e1a49"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_knit"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Turtleneck_Halter",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_turtleneck_halter_top.html",
+ "source": "mh-clothes-shirts-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

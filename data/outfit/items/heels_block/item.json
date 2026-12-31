@@ -1,0 +1,54 @@
+{
+ "metres": 0.40458,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "heels_block",
+ "slot": "shoes",
+ "heel": 0.052,
+ "gap": 0.001,
+ "label": "Block-heel pumps",
+ "tags": [
+  "everyday",
+  "elegant",
+  "business"
+ ],
+ "cut": "female",
+ "sole": 0.004,
+ "colors": [
+  "#5a2232",
+  "#d8bd9c"
+ ],
+ "regions": [
+  {
+   "name": "suede",
+   "fabric": "suede",
+   "dye": 1
+  },
+  {
+   "name": "lining",
+   "fabric": "leather",
+   "dye": 2
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 1
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "helmet_corinthian",
+ "label": "Corinthian helmet",
+ "slot": "head",
+ "tags": [
+  "greek",
+  "spartan",
+  "ancient"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.003,
+ "hair": "tuck",
+ "ref": "template",
+ "metres": 0.89066,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#f1c74e",
+  "#9e8030"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "brass"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "grinsegold",
+ "title": "Corinthian_helmet",
+ "url": "http://www.makehumancommunity.org/clothes/grinsegold_corinthian_helmet.html",
+ "source": "mh-clothes-helmets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

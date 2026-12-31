@@ -1,0 +1,61 @@
+{
+ "metres": 1.76478,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "headphones",
+ "label": "Headphones",
+ "slot": "head",
+ "tags": [
+  "music",
+  "modern",
+  "casual"
+ ],
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0005,
+ "push": false,
+ "see_through": true,
+ "colors": [
+  "#d9d5cc",
+  "#b58a52",
+  "#a9adb2"
+ ],
+ "regions": [
+  {
+   "name": "padded_leather",
+   "fabric": "padded_leather",
+   "dye": 1
+  },
+  {
+   "name": "plastic",
+   "fabric": "plastic",
+   "dye": 1
+  },
+  {
+   "name": "gloss_plastic",
+   "fabric": "gloss_plastic",
+   "dye": 2
+  },
+  {
+   "name": "athletic_mesh",
+   "fabric": "athletic_mesh",
+   "dye": 1
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

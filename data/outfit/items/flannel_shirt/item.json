@@ -1,0 +1,58 @@
+{
+ "id": "flannel_shirt",
+ "label": "Flannel shirt, open",
+ "slot": "mid",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "madras",
+   "color": "#9a4a40"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "pearl",
+   "color": "#efeae0"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#e9e6df"
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "flannel",
+  "lumberjack",
+  "checked shirt",
+  "plaid",
+  "open shirt",
+  "grunge",
+  "casual",
+  "layer"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.43448,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.002,
+ "title": "Flannel shirt, open",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 73868,
+  "2": 19999,
+  "3": 4500,
+  "4": 1299
+ }
+}

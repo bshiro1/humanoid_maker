@@ -1,0 +1,19 @@
+{
+ "name": "Vr Avatar Mika",
+ "about": "For a VRM or VR avatar at tier 3: clear face, friendly mood, neutral pose.",
+ "params": {
+  "age": 22,
+  "sex": "female",
+  "ethnicity": "japanese",
+  "hair": "pastel pink long bob",
+  "eyes": "violet",
+  "eyes.size": 0.3,
+  "makeup": "k-beauty",
+  "clothes": {
+   "hoodie": "white",
+   "skirt": "plaid",
+   "shoes": "high top sneakers"
+  },
+  "mood": "friendly"
+ }
+}

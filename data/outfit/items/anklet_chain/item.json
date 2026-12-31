@@ -1,0 +1,33 @@
+{
+ "id": "anklet_chain",
+ "label": "Ankle chain",
+ "slot": "bracelet",
+ "tags": [
+  "summer",
+  "beach"
+ ],
+ "gap": 0.0005,
+ "ref": "template",
+ "metres": 0.11176,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#b59f68"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "polished_gold"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Circle Chain Anklet1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_circle_chain_anklet1.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

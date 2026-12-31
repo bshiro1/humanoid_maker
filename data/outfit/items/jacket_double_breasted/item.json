@@ -1,0 +1,42 @@
+{
+ "id": "jacket_double_breasted",
+ "label": "Double-breasted jacket",
+ "slot": "outer",
+ "cut": "male",
+ "tags": [
+  "business",
+  "formal"
+ ],
+ "ref": "template",
+ "metres": 1.29321,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "colors": [
+  "#33354c",
+  "#2b2d40"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  },
+  {
+   "name": "hardware",
+   "fabric": "plastic",
+   "dye": 0
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Suit_Double_Breasted",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_male_double-breasted_suit.html",
+ "source": "mh-clothes-suits-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set",
+ "crisp": true
+}

@@ -1,0 +1,40 @@
+{
+ "id": "tunic_viking",
+ "label": "Viking tunic with mail",
+ "slot": "one_piece",
+ "tags": [
+  "viking",
+  "warrior",
+  "barbarian",
+  "medieval"
+ ],
+ "gap": 0.003,
+ "ref": "template",
+ "metres": 1.57609,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#282524",
+  "#302f27"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather_worn"
+  },
+  {
+   "name": "mail",
+   "fabric": "chainmail",
+   "dye": 0
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "RehmanPolanski",
+ "title": "Tunic Viking",
+ "url": "http://www.makehumancommunity.org/clothes/tunic_viking.html",
+ "source": "mh-clothes-viking-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

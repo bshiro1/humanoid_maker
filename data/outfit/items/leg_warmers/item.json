@@ -1,0 +1,32 @@
+{
+ "id": "leg_warmers",
+ "label": "Leg warmers",
+ "slot": "socks",
+ "tags": [
+  "1980s",
+  "dance",
+  "winter"
+ ],
+ "ref": "template",
+ "metres": 0.74293,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#eeeeee"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_knit"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Leg_Warmer_Socks",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_leg_warmer_socks.html",
+ "source": "mh-clothes-socks-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

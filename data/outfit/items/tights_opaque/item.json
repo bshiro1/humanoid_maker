@@ -1,0 +1,50 @@
+{
+ "id": "tights_opaque",
+ "label": "Opaque tights",
+ "slot": "legwear",
+ "ref": "female",
+ "metres": 1.28898,
+ "thickness": 0.0005,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra",
+   "color": "#1b1b20",
+   "dye": 1
+  },
+  {
+   "name": "band",
+   "fabric": "jersey",
+   "color": "#1b1b20",
+   "dye": 1
+  },
+  {
+   "name": "sole",
+   "fabric": "jersey",
+   "color": "#1b1b20",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#1b1b20"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "tights",
+  "legwear",
+  "opaque",
+  "everyday",
+  "elegant",
+  "winter"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

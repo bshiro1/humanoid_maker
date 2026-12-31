@@ -1,0 +1,33 @@
+{
+ "id": "dress_green_knit",
+ "label": "Sleeveless knit dress",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "elegant",
+  "autumn"
+ ],
+ "ref": "template",
+ "metres": 1.29845,
+ "maps": {
+  "alpha": "alpha.png",
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#0b5940"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_knit"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs simple fashion dress2",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_simple_fashion_dress2.html",
+ "source": "mh-clothes-dresses-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

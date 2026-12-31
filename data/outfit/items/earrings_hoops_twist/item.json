@@ -1,0 +1,32 @@
+{
+ "id": "earrings_hoops_twist",
+ "label": "Large twisted hoops",
+ "slot": "earrings",
+ "tags": [
+  "party"
+ ],
+ "moves": "parts",
+ "ref": "template",
+ "metres": 0.10451,
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#e9c06a"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "polished_gold",
+   "color": "#e9c06a",
+   "dye": 1
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Twisty Hoops1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_twisty_hoops1.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

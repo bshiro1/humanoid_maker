@@ -1,0 +1,52 @@
+{
+ "id": "speed_suit",
+ "label": "Speed suit",
+ "slot": "one_piece",
+ "ref": "male",
+ "metres": 1.76937,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra",
+   "color": "#1d3f8f",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "lycra",
+   "color": "#12254f",
+   "dye": 2
+  },
+  {
+   "name": "limb",
+   "fabric": "pique",
+   "color": "#e6483c",
+   "dye": 3
+  }
+ ],
+ "colors": [
+  "#1d3f8f",
+  "#12254f",
+  "#e6483c"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "skating",
+  "cycling",
+  "bobsleigh",
+  "sport",
+  "aerodynamic"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work",
+ "layer": 12
+}

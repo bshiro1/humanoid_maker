@@ -1,0 +1,47 @@
+{
+ "metres": 0.38572,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_skullcap",
+ "label": "Skullcap",
+ "slot": "head",
+ "tags": [
+  "skullcap",
+  "zucchetto",
+  "kippah",
+  "yarmulke",
+  "kufi",
+  "pope",
+  "cardinal",
+  "bishop",
+  "priest",
+  "rabbi",
+  "jewish",
+  "catholic",
+  "clergy"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#8c1319"
+ ],
+ "regions": [
+  {
+   "name": "satin",
+   "fabric": "satin",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

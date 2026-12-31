@@ -1,0 +1,57 @@
+{
+ "id": "sweatpants",
+ "label": "Sweatpants",
+ "slot": "bottom",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "fleece",
+   "color": "#3a3d42"
+  },
+  {
+   "name": "cord",
+   "fabric": "canvas",
+   "color": "#e4e1da",
+   "dye": 2
+  },
+  {
+   "name": "metal",
+   "fabric": "steel",
+   "color": "#b9bcc0",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0018,
+ "tags": [
+  "sweatpants",
+  "loungewear",
+  "gym",
+  "casual",
+  "comfortable",
+  "open hem",
+  "pants"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.48323,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0036,
+ "title": "Sweatpants",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 54120,
+  "2": 20000,
+  "3": 4499,
+  "4": 1509
+ }
+}

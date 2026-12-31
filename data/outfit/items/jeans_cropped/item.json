@@ -1,0 +1,31 @@
+{
+ "id": "jeans_cropped",
+ "label": "Worn cropped jeans",
+ "slot": "bottom",
+ "tags": [
+  "survivor",
+  "casual"
+ ],
+ "ref": "template",
+ "metres": 1.21763,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#171e2c"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "denim_dark"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Zombie killer Jeans",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_zombie_killer_jeans.html",
+ "source": "mh-clothes-elvs-casual-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

@@ -1,0 +1,52 @@
+{
+ "metres": 0.33748,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "sandals_strappy",
+ "slot": "shoes",
+ "heel": 0.0,
+ "gap": 0.001,
+ "label": "Leather strap sandals",
+ "tags": [
+  "everyday",
+  "summer",
+  "beach",
+  "boho",
+  "ancient"
+ ],
+ "see_through": true,
+ "sole": 0.009,
+ "colors": [
+  "#8a5a34",
+  "#aa7f55",
+  "#3a2618"
+ ],
+ "regions": [
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 3
+  },
+  {
+   "name": "rubber",
+   "fabric": "rubber",
+   "dye": 3
+  },
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

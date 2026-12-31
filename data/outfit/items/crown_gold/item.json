@@ -1,0 +1,58 @@
+{
+ "metres": 0.4316,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "crown_gold",
+ "label": "Golden crown with stones",
+ "slot": "head",
+ "tags": [
+  "king",
+  "queen",
+  "royal",
+  "medieval",
+  "fantasy"
+ ],
+ "hair": "",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.002,
+ "see_through": true,
+ "colors": [
+  "#d8b35c",
+  "#1b4f9c",
+  "#5e1022"
+ ],
+ "regions": [
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 1
+  },
+  {
+   "name": "glass",
+   "fabric": "glass",
+   "dye": 2
+  },
+  {
+   "name": "pearl",
+   "fabric": "pearl",
+   "dye": 3
+  },
+  {
+   "name": "velvet",
+   "fabric": "velvet",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

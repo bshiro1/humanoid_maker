@@ -1,0 +1,55 @@
+{
+ "metres": 1.12753,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "basket",
+ "label": "Wicker basket",
+ "slot": "held",
+ "tags": [
+  "basket",
+  "wicker",
+  "picnic",
+  "market",
+  "farmer",
+  "peasant",
+  "shopping",
+  "harvest",
+  "gathering",
+  "berries",
+  "village",
+  "flower-girl"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "hang",
+ "tip": 0.345,
+ "colors": [
+  "#8a6335",
+  "#c9918a"
+ ],
+ "regions": [
+  {
+   "name": "straw",
+   "fabric": "straw",
+   "dye": 1
+  },
+  {
+   "name": "linen",
+   "fabric": "linen",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

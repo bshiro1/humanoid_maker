@@ -1,0 +1,58 @@
+{
+ "id": "wetsuit",
+ "label": "Wetsuit",
+ "slot": "one_piece",
+ "ref": "male",
+ "metres": 1.79153,
+ "thickness": 0.0032,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "neoprene",
+   "color": "#16181c",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "neoprene",
+   "color": "#101114",
+   "dye": 2
+  },
+  {
+   "name": "arms",
+   "fabric": "neoprene",
+   "color": "#2b5f86",
+   "dye": 3
+  },
+  {
+   "name": "knees",
+   "fabric": "rubber",
+   "color": "#1a1b1d",
+   "dye": 0
+  }
+ ],
+ "colors": [
+  "#16181c",
+  "#101114",
+  "#2b5f86"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "any",
+ "tags": [
+  "diving",
+  "surf",
+  "swimming",
+  "neoprene",
+  "sea"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work",
+ "layer": 12
+}

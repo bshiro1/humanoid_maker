@@ -1,0 +1,81 @@
+{
+ "id": "windbreaker",
+ "label": "Windbreaker",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "ripstop",
+   "color": "#c9cdc9"
+  },
+  {
+   "name": "rib",
+   "fabric": "ripstop",
+   "dye": 1,
+   "color": "#c9cdc9"
+  },
+  {
+   "name": "zip",
+   "fabric": "steel",
+   "color": "#a9adb2",
+   "dye": 0
+  },
+  {
+   "name": "zip_tape",
+   "fabric": "canvas",
+   "color": "#22252a",
+   "dye": 0
+  },
+  {
+   "name": "accent",
+   "fabric": "ripstop",
+   "color": "#27565c",
+   "dye": 2
+  },
+  {
+   "name": "cord",
+   "fabric": "canvas",
+   "color": "#23262b",
+   "dye": 2
+  },
+  {
+   "name": "metal",
+   "fabric": "steel",
+   "color": "#50555b",
+   "dye": 0
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "windbreaker",
+  "rain jacket",
+  "outdoor",
+  "running",
+  "hooded",
+  "nylon",
+  "sport"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.47045,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0016,
+ "title": "Windbreaker",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 80142,
+  "2": 19999,
+  "3": 4500,
+  "4": 2040
+ }
+}

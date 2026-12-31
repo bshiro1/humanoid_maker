@@ -1,0 +1,35 @@
+{
+ "id": "field_jacket",
+ "label": "Field jacket",
+ "slot": "outer",
+ "cut": "male",
+ "tags": [
+  "casual",
+  "army",
+  "hunter",
+  "everyday"
+ ],
+ "gap": 0.003,
+ "ref": "template",
+ "metres": 1.52874,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#3f433e"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "twill"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MakeHuman community",
+ "title": "male_casualsuit05",
+ "url": "http://www.makehumancommunity.org/clothes/male_casualsuit05.html",
+ "source": "mh-system-assets-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail, split from a larger set"
+}

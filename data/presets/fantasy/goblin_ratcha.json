@@ -1,0 +1,22 @@
+{
+ "humanoid": 1,
+ "id": "goblin_ratcha",
+ "name": "Ratcha",
+ "label": "Goblin scout",
+ "tags": [
+  "fantasy",
+  "goblin",
+  "small",
+  "thief"
+ ],
+ "about": "Small enough for any window.",
+ "seed": 2,
+ "facts": {
+  "fallback_look": "viking",
+  "thumb": "head"
+ },
+ "params": {
+  "identity.sex": 0.0,
+  "fantasy.race": "goblin"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "metres": 0.70143,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "helmet_galea",
+ "label": "Roman helmet with a red crest",
+ "slot": "head",
+ "tags": [
+  "roman",
+  "galea",
+  "legionary",
+  "centurion",
+  "legion",
+  "caesar",
+  "gladiator",
+  "praetorian",
+  "ancient",
+  "antique",
+  "rome",
+  "helmet",
+  "crest",
+  "history",
+  "imperial"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#8b8f95",
+  "#b58f45",
+  "#8f191c"
+ ],
+ "regions": [
+  {
+   "name": "polished_metal",
+   "fabric": "polished_metal",
+   "dye": 1
+  },
+  {
+   "name": "leather",
+   "fabric": "leather",
+   "dye": 0
+  },
+  {
+   "name": "brass",
+   "fabric": "brass",
+   "dye": 2
+  },
+  {
+   "name": "feathers",
+   "fabric": "feathers",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

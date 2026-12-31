@@ -1,0 +1,40 @@
+{
+ "id": "dress_sixties",
+ "label": "Sixties dress",
+ "slot": "one_piece",
+ "cut": "female",
+ "tags": [
+  "retro",
+  "1960s",
+  "hippie"
+ ],
+ "ref": "template",
+ "metres": 1.85984,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#02180c",
+  "#18740c",
+  "#797096"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "jersey"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs simple 60s Dress1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_simple_60s_dress1.html",
+ "source": "mh-clothes-dresses-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "printed": [
+  2,
+  3
+ ]
+}

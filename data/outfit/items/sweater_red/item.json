@@ -1,0 +1,31 @@
+{
+ "id": "sweater_red",
+ "label": "Red knitted sweater",
+ "slot": "mid",
+ "tags": [
+  "casual",
+  "winter"
+ ],
+ "ref": "template",
+ "metres": 1.42305,
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#682119"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "rib_knit"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Mindfront (Sweden)",
+ "title": "Knitted_Sweater_02",
+ "url": "http://www.makehumancommunity.org/clothes/mindfront_knitted_sweater_02.html",
+ "source": "mh-clothes-longsleeve-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

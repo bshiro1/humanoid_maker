@@ -1,0 +1,31 @@
+{
+ "id": "earrings_pearl_drop",
+ "label": "Long pearl earrings",
+ "slot": "earrings",
+ "tags": [
+  "wedding",
+  "elegant"
+ ],
+ "moves": "parts",
+ "ref": "template",
+ "metres": 0.04402,
+ "maps": {
+  "color": "color.jpg",
+  "ao": "ao.png"
+ },
+ "colors": [
+  "#e9e7e7"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "pearl"
+  }
+ ],
+ "licence": "CC-BY-3.0",
+ "author": "punkduck",
+ "title": "Pearl-chain earrings",
+ "url": "http://www.makehumancommunity.org/clothes/pearlchain_earrings.html",
+ "source": "mh-clothes-jewelry-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

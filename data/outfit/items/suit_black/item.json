@@ -1,0 +1,60 @@
+{
+ "id": "suit_black",
+ "label": "Black suit with tie",
+ "slot": "one_piece",
+ "cut": "male",
+ "tags": [
+  "business",
+  "formal",
+  "funeral",
+  "bodyguard",
+  "agent"
+ ],
+ "ref": "template",
+ "metres": 2.11197,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "colors": [
+  "#373737",
+  "#e1e1e1",
+  "#b16f36"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "stretch"
+  },
+  {
+   "name": "shirt",
+   "fabric": "poplin",
+   "dye": 2
+  },
+  {
+   "name": "tie",
+   "fabric": "satin",
+   "dye": 3
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "MRT",
+ "title": "Jacket_Tie_Pants",
+ "url": "http://www.makehumancommunity.org/clothes/toigo_male_suit_tie_and_jacket.html",
+ "source": "mh-clothes-suits-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail",
+ "gives_way": {
+  "top": [
+   "shirt",
+   "tie"
+  ],
+  "neckwear": [
+   "tie"
+  ]
+ },
+ "crisp": true
+}

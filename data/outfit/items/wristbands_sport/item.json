@@ -1,0 +1,35 @@
+{
+ "id": "wristbands_sport",
+ "label": "Sports wristbands",
+ "slot": "bracelet",
+ "tags": [
+  "tennis",
+  "gym"
+ ],
+ "gap": 0.001,
+ "ref": "template",
+ "metres": 0.36776,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "colors": [
+  "#d4d4d4",
+  "#455186",
+  "#a72b2b"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "terry"
+  }
+ ],
+ "licence": "CC0-1.0",
+ "author": "culturalibre",
+ "title": "Wristbands",
+ "url": "http://www.makehumancommunity.org/clothes/wristbands.html",
+ "source": "mh-clothes-jewelry-cc0",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

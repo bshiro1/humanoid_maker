@@ -1,0 +1,56 @@
+{
+ "metres": 1.51792,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "hat_nemes",
+ "label": "Striped head cloth of a pharaoh",
+ "slot": "head",
+ "tags": [
+  "nemes",
+  "pharaoh",
+  "egyptian",
+  "egypt",
+  "ancient",
+  "nile",
+  "tutankhamun",
+  "tomb",
+  "cobra",
+  "uraeus",
+  "headdress",
+  "head-cloth",
+  "history"
+ ],
+ "hair": "hide",
+ "moves": "cloth",
+ "gap": 0.003,
+ "thickness": 0.002,
+ "layer": 68,
+ "colors": [
+  "#cca243",
+  "#26457c",
+  "#c39638"
+ ],
+ "regions": [
+  {
+   "name": "linen",
+   "fabric": "linen",
+   "dye": 1
+  },
+  {
+   "name": "polished_gold",
+   "fabric": "polished_gold",
+   "dye": 3
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

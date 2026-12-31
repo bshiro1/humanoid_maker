@@ -1,0 +1,36 @@
+{
+ "id": "sandals_blue",
+ "label": "Strap sandals",
+ "slot": "shoes",
+ "cut": "male",
+ "tags": [
+  "summer",
+  "beach"
+ ],
+ "see_through": true,
+ "ref": "template",
+ "metres": 0.61122,
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "heel": 0.0,
+ "colors": [
+  "#195279",
+  "#73aad0"
+ ],
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "leather_worn"
+  }
+ ],
+ "licence": "CC-BY-4.0",
+ "author": "Elvaerwyn",
+ "title": "Elvs Male Flip Flop Sandals1",
+ "url": "http://www.makehumancommunity.org/clothes/elvs_male_flip_flop_sandals1.html",
+ "source": "mh-clothes-footwear-ccby",
+ "changes": "refitted to a new body, new uv layout, new levels of detail"
+}

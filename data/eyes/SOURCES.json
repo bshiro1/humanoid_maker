@@ -1,0 +1,10 @@
+[
+  {
+    "files": [],
+    "title": "Eyes: no bundled files",
+    "author": "Humanoid Maker",
+    "licence": "self-made",
+    "url": "",
+    "changes": "Iris, white of the eye, vessels, lenses and artificial eyes are computed at run time by hm/eyes from random numbers. No photograph or outside model is included. Reference photographs were only looked at."
+  }
+]

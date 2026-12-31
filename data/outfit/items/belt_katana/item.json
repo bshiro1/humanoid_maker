@@ -1,0 +1,90 @@
+{
+ "metres": 2.27487,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png",
+  "normal3": "normal3.png",
+  "normal4": "normal4.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "belt_katana",
+ "label": "Katana in a sash",
+ "slot": "belt",
+ "tags": [
+  "katana",
+  "samurai",
+  "sword",
+  "japanese",
+  "japan",
+  "ronin",
+  "swordsman",
+  "ninja",
+  "warrior",
+  "sash",
+  "obi",
+  "history"
+ ],
+ "stiff": [
+  "sword_vinyl",
+  "sword_twill",
+  "sword_brass",
+  "sword_black_metal"
+ ],
+ "moves": "cloth",
+ "gap": 0.003,
+ "thickness": 0.003,
+ "see_through": true,
+ "layer": 63,
+ "colors": [
+  "#2a2932",
+  "#1f2a44",
+  "#17120f"
+ ],
+ "regions": [
+  {
+   "name": "linen",
+   "fabric": "linen",
+   "dye": 1
+  },
+  {
+   "name": "sword_vinyl",
+   "fabric": "vinyl",
+   "dye": 3
+  },
+  {
+   "name": "sword_brass",
+   "fabric": "brass",
+   "dye": 0
+  },
+  {
+   "name": "sword_twill",
+   "fabric": "twill",
+   "dye": 2
+  },
+  {
+   "name": "sword_black_metal",
+   "fabric": "black_metal",
+   "dye": 0
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project",
+ "crisp": true,
+ "gives_way": {
+  "kimono": [
+   "linen"
+  ],
+  "yukata": [
+   "linen"
+  ],
+  "hanfu": [
+   "linen"
+  ]
+ }
+}

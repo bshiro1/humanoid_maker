@@ -1,0 +1,73 @@
+{
+ "metres": 0.54472,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "mask": "mask.png",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "spear",
+ "label": "Spear",
+ "slot": "held",
+ "tags": [
+  "spear",
+  "lance",
+  "pike",
+  "javelin",
+  "hoplite",
+  "spartan",
+  "viking",
+  "guard",
+  "tribal",
+  "hunter",
+  "halberd",
+  "polearm",
+  "weapon",
+  "trident"
+ ],
+ "moves": "rigid",
+ "bone": "right_hand",
+ "push": false,
+ "hand": "grip",
+ "carry": "staff",
+ "tip": 1.14,
+ "colors": [
+  "#785132",
+  "#3a2416",
+  "#a8abb0"
+ ],
+ "regions": [
+  {
+   "name": "wood",
+   "fabric": "wood",
+   "dye": 1
+  },
+  {
+   "name": "steel",
+   "fabric": "steel",
+   "dye": 3
+  },
+  {
+   "name": "battered_steel",
+   "fabric": "battered_steel",
+   "dye": 3
+  },
+  {
+   "name": "leather_worn",
+   "fabric": "leather_worn",
+   "dye": 2
+  },
+  {
+   "name": "twill",
+   "fabric": "twill",
+   "dye": 2
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

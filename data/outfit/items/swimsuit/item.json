@@ -1,0 +1,42 @@
+{
+ "id": "swimsuit",
+ "label": "Swimsuit",
+ "slot": "one_piece",
+ "ref": "female",
+ "metres": 0.93815,
+ "thickness": 0.0008,
+ "gap": 0.00032,
+ "shell": true,
+ "creases": 0.12,
+ "regions": [
+  {
+   "name": "main",
+   "fabric": "lycra",
+   "color": "#1c5f73",
+   "dye": 1
+  },
+  {
+   "name": "trim",
+   "fabric": "lycra",
+   "color": "#1c5f73",
+   "dye": 1
+  }
+ ],
+ "colors": [
+  "#1c5f73"
+ ],
+ "maps": {
+  "normal": "normal.jpg",
+  "ao": "ao.jpg"
+ },
+ "cut": "female",
+ "tags": [
+  "swimwear",
+  "beach",
+  "pool",
+  "summer"
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "title": "own work"
+}

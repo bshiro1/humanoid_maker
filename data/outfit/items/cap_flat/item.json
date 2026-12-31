@@ -1,0 +1,47 @@
+{
+ "metres": 0.5751,
+ "ref": "template",
+ "maps": {
+  "color": "color.jpg",
+  "normal": "normal.jpg",
+  "ao": "ao.png"
+ },
+ "shell": true,
+ "subdiv": 0,
+ "id": "cap_flat",
+ "label": "Flat cap",
+ "slot": "head",
+ "tags": [
+  "flat",
+  "cap",
+  "ivy",
+  "worker",
+  "1930s",
+  "twenties",
+  "peaky",
+  "newsboy",
+  "shepherd",
+  "country",
+  "golf",
+  "driver",
+  "tweed"
+ ],
+ "hair": "tuck",
+ "moves": "rigid",
+ "bone": "head",
+ "gap": 0.0015,
+ "colors": [
+  "#5b5348"
+ ],
+ "regions": [
+  {
+   "name": "tweed",
+   "fabric": "tweed",
+   "dye": 1
+  }
+ ],
+ "licence": "Apache-2.0",
+ "author": "Humanoid Maker",
+ "url": "",
+ "changes": "made for this project"
+}

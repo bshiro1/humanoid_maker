@@ -1,0 +1,62 @@
+{
+ "id": "apron_frilled",
+ "label": "Frilled half apron",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "poplin",
+   "color": "#f5f3ee"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "poplin",
+   "color": "#f5f3ee"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#e2dfd8"
+  }
+ ],
+ "gap": 0.003,
+ "layer": 48,
+ "see_through": true,
+ "tags": [
+  "apron",
+  "half apron",
+  "waitress",
+  "maid",
+  "frilled",
+  "white",
+  "diner",
+  "cafe",
+  "housekeeper",
+  "victorian"
+ ],
+ "ref": "female",
+ "moves": "cloth",
+ "metres": 1.87714,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.0014,
+ "title": "Frilled half apron",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 23940,
+  "2": 17954,
+  "3": 4499,
+  "4": 1300
+ }
+}

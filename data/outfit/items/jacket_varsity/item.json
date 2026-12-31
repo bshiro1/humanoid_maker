@@ -1,0 +1,81 @@
+{
+ "id": "jacket_varsity",
+ "label": "Varsity jacket",
+ "slot": "outer",
+ "regions": [
+  {
+   "name": "main",
+   "dye": 1,
+   "fabric": "coat_wool",
+   "color": "#1f3a5f"
+  },
+  {
+   "name": "rib",
+   "dye": 1,
+   "fabric": "rib_knit",
+   "color": "#1f3a5f"
+  },
+  {
+   "name": "accent",
+   "dye": 2,
+   "fabric": "leather",
+   "color": "#e9e3d3"
+  },
+  {
+   "name": "stripe",
+   "dye": 2,
+   "fabric": "rib_knit",
+   "color": "#e9e3d3"
+  },
+  {
+   "name": "buttons",
+   "dye": 3,
+   "fabric": "plastic",
+   "color": "#e9e3d3"
+  },
+  {
+   "name": "thread",
+   "dye": 0,
+   "fabric": "poplin",
+   "color": "#17304f"
+  }
+ ],
+ "gap": 0.0025,
+ "tags": [
+  "varsity jacket",
+  "letterman jacket",
+  "letterman",
+  "college jacket",
+  "baseball jacket",
+  "football player",
+  "jock",
+  "high school",
+  "quarterback",
+  "american",
+  "leather sleeves",
+  "streetwear",
+  "team jacket"
+ ],
+ "ref": "male",
+ "moves": "cloth",
+ "metres": 1.33123,
+ "maps": {
+  "normal3": "normal3.png",
+  "normal4": "normal4.png",
+  "normal": "normal.png",
+  "ao": "ao.jpg"
+ },
+ "shell": true,
+ "thickness": 0.004,
+ "title": "Varsity jacket",
+ "author": "Humanoid Maker",
+ "licence": "Apache-2.0",
+ "url": "",
+ "changes": "own work: sewn and draped by tools/sew",
+ "triangles": {
+  "1": 60820,
+  "2": 19999,
+  "3": 4500,
+  "4": 1299
+ }
+}
